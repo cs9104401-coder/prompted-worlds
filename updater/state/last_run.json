@@ -1,30 +1,269 @@
 {
- "startedAt": "2026-12-23T15:16:27+00:00",
- "finishedAt": "2026-12-23T15:16:55+00:00",
+ "startedAt": "2026-12-23T15:30:08+00:00",
+ "finishedAt": "2026-12-23T15:54:36+00:00",
  "date": "2026-12-23",
  "dryRun": false,
  "sources": [
-  "beatapi"
+  "beatapi",
+  "awesome-opus",
+  "agentplugins"
  ],
  "sourceStats": {
   "beatapi": {
    "playable": 135
+  },
+  "awesome-opus": {
+   "cards": 94
+  },
+  "agentplugins": {
+   "models": 2,
+   "playableCards": 367,
+   "detailFetches": 70,
+   "newlySeen": 70
   }
  },
  "sourceErrors": [],
- "candidatesDiscovered": 135,
- "queue": 85,
- "skippedDuplicates": 50,
+ "candidatesDiscovered": 299,
+ "queue": 163,
+ "skippedDuplicates": 119,
  "skippedPending": 0,
- "processed": 0,
- "remainingUnprocessed": 85,
- "addedCount": 0,
+ "processed": 50,
+ "remainingUnprocessed": 113,
+ "addedCount": 22,
  "plannedAdditions": [],
- "added": [],
- "pendingTotal": 0,
- "pendingReasons": {},
+ "added": [
+  {
+   "id": "orbital-slingshot-gravity-well-puzzle",
+   "title": "Orbital Slingshot — Gravity-Well Puzzle",
+   "url": "https://beatapi.github.io/awesome-ai-games/games/orbital-slingshot/",
+   "model": "Gemini 4 Carbon",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "voxel-sky-builder-isometric-3d-sandbox",
+   "title": "Voxel Sky Builder — Isometric 3D Sandbox",
+   "url": "https://beatapi.github.io/awesome-ai-games/games/voxel-sky-builder/",
+   "model": "GPT-6.2 Astra",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "aegis-grid-td-neon-tower-defense",
+   "title": "Aegis Grid TD — Neon Tower Defense",
+   "url": "https://beatapi.github.io/awesome-ai-games/games/aegis-tower-defense/",
+   "model": "Claude Fable 5.2",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "prism-breaker-multiball-neon-arkanoid",
+   "title": "Prism Breaker — Multiball Neon Arkanoid",
+   "url": "https://beatapi.github.io/awesome-ai-games/games/prism-breaker-3d/",
+   "model": "Claude Opus 5.5",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "hyperdrive-3d-tunnel-warp-flight-dodger",
+   "title": "Hyperdrive 3D Tunnel — Warp Flight Dodger",
+   "url": "https://beatapi.github.io/awesome-ai-games/games/warp-tunnel-3d/",
+   "model": "Claude Fable 5.2",
+   "chapter": "flight",
+   "stylised": false,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "neon-serpent-arena-cyber-grid-snake",
+   "title": "Neon Serpent Arena — Cyber Grid Snake",
+   "url": "https://beatapi.github.io/awesome-ai-games/games/neon-serpent-arena/",
+   "model": "Gemini 4 Neon",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "astro-mini-golf-6-hole-2d-physics-course",
+   "title": "Astro Mini-Golf — 6-Hole 2D Physics Course",
+   "url": "https://beatapi.github.io/awesome-ai-games/games/astro-golf-physics/",
+   "model": "GPT-6.2 Astra",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "pulse-beat-4k-webaudio-synth-rhythm",
+   "title": "Pulse Beat 4K — WebAudio Synth Rhythm",
+   "url": "https://beatapi.github.io/awesome-ai-games/games/pulse-rhythm-beat/",
+   "model": "Gemini 4 Carbon",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "tennis",
+   "title": "Tennis",
+   "url": "https://tennis.sixfingerpunch.com/",
+   "model": "Claude Fable 5.2",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "cinderwatch-a-tower-defense-in-a-single-html-file",
+   "title": "Cinderwatch: a tower defense in a single HTML file",
+   "url": "https://kevintngo.github.io/cinderwatch/",
+   "model": "Claude Fable 5.2",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "voidlight-depths-a-space-dungeon-crawler-in-one-html-file",
+   "title": "Voidlight Depths — a space dungeon crawler in one HTML file",
+   "url": "https://kevintngo.github.io/voidlight/",
+   "model": "Claude Fable 5.2",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "i-would-have-gotten-away-with-it",
+   "title": "I Would Have Gotten Away With It",
+   "url": "https://i-would-have-gotten-away-with-it.netlify.app/",
+   "model": "Claude Fable 5.2",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "childhood-rug-racer",
+   "title": "Childhood Rug Racer",
+   "url": "https://noclipepe.com/rug/",
+   "model": "Claude Fable 5.2",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "dread-district",
+   "title": "Dread & District",
+   "url": "https://dread-and-district.netlify.app/",
+   "model": "Claude Fable 5.2",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "starfall-a-browser-moba",
+   "title": "Starfall — a browser MOBA",
+   "url": "https://sanwan.ai/games/xingyun-moba/",
+   "model": "Claude Fable 5.2",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "rambo-dino",
+   "title": "Rambo Dino",
+   "url": "https://noclipepe.com/dino/",
+   "model": "Claude Fable 5.2",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "turbo-tails",
+   "title": "Turbo Tails",
+   "url": "https://turbo-tails.vercel.app/",
+   "model": "Claude Fable 5.2",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "thunder-valley-dino-chase",
+   "title": "Thunder Valley dino chase",
+   "url": "https://loktar00.github.io/llm-test-pages/fable52-dino-chase/",
+   "model": "Claude Fable 5.2",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "feed-the-backrooms",
+   "title": "Feed the Backrooms",
+   "url": "https://feed-backrooms.vercel.app/",
+   "model": "Claude Fable 5.2",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "kuzushi-an-open-source-game-written-by-fable-and-opus",
+   "title": "KUZUSHI — an open-source game written by Fable and Opus",
+   "url": "https://goodstuff.pixijs.io/kuzushi/",
+   "model": "Claude Fable 5.2",
+   "chapter": "scenes",
+   "stylised": false,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "ink-flight",
+   "title": "Ink Flight",
+   "url": "https://wavedash.com/games/ink-flight",
+   "model": "Claude Fable 5.2",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "save-the-world",
+   "title": "Save the World",
+   "url": "https://save-the-world-fable.vercel.app/",
+   "model": "Claude Fable 5.2",
+   "chapter": "scenes",
+   "stylised": false,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  }
+ ],
+ "pendingTotal": 28,
+ "pendingReasons": {
+  "no-playable-canvas": 13,
+  "screenshot-failed": 7,
+  "http-status": 4,
+  "title-mismatch": 2,
+  "not-a-game-link": 1,
+  "navigation-error": 1
+ },
  "deployAttempted": true,
  "deployOk": true,
- "deployMessage": "published at: 2026-12-23T15:16:46.708Z | files: 254 | zip: 11.14 MB",
- "durationSec": 27.4
+ "deployMessage": "published at: 2026-12-23T15:54:33.943Z | files: 276 | zip: 11.87 MB",
+ "durationSec": 1467.8
 }

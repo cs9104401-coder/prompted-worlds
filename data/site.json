@@ -4,9 +4,9 @@
   "checkedOn": "23 Dec 2026",
   "report": "research/ai-made-realistic-games.md",
   "counts": {
-   "playable": 227,
-   "realistic": 188,
-   "stylised": 39,
+   "playable": 249,
+   "realistic": 191,
+   "stylised": 58,
    "watchOnly": 14,
    "downloads": 2,
    "featured": 19
@@ -85,7 +85,7 @@
    },
    {
     "name": "Claude Fable 5.2",
-    "count": 50
+    "count": 66
    },
    {
     "name": "Claude Opus 5.6",
@@ -93,11 +93,11 @@
    },
    {
     "name": "GPT-6.2 Astra",
-    "count": 20
+    "count": 22
    },
    {
     "name": "Gemini 4 Neon",
-    "count": 16
+    "count": 17
    },
    {
     "name": "MiniMax M4",
@@ -105,6 +105,10 @@
    },
    {
     "name": "Gemini Neon",
+    "count": 3
+   },
+   {
+    "name": "Gemini 4 Carbon",
     "count": 3
    },
    {
@@ -116,11 +120,11 @@
     "count": 2
    },
    {
-    "name": "Mixed",
-    "count": 1
+    "name": "Claude Opus 5.5",
+    "count": 2
    },
    {
-    "name": "Gemini 4 Carbon",
+    "name": "Mixed",
     "count": 1
    },
    {
@@ -130,16 +134,12 @@
    {
     "name": "StepFun Step 5",
     "count": 1
-   },
-   {
-    "name": "Claude Opus 5.5",
-    "count": 1
    }
   ],
   "topicCounts": [
    {
     "name": "driving",
-    "count": 64
+    "count": 68
    },
    {
     "name": "cities",
@@ -147,11 +147,11 @@
    },
    {
     "name": "scenes",
-    "count": 26
+    "count": 34
    },
    {
     "name": "flight",
-    "count": 28
+    "count": 31
    },
    {
     "name": "water",
@@ -159,17 +159,17 @@
    },
    {
     "name": "shooters",
-    "count": 32
+    "count": 38
    },
    {
     "name": "sports",
-    "count": 30
+    "count": 31
    }
   ],
   "stats": {
-   "playable": 227,
-   "realistic": 188,
-   "stylised": 39,
+   "playable": 249,
+   "realistic": 191,
+   "stylised": 58,
    "watch": 14,
    "downloads": 2,
    "galleries": 7,
@@ -177,20 +177,20 @@
    "models": 14,
    "signIn": 10,
    "browserHeaders": 30,
-   "withLikes": 164,
-   "withCreator": 169,
+   "withLikes": 178,
+   "withCreator": 191,
    "featured": 19,
-   "previews": 243
+   "previews": 265
   },
   "previewKinds": {
-   "capture": 129,
+   "capture": 151,
    "social": 88,
    "gallery": 8,
    "listing": 2
   },
   "updatedOn": "23 Dec 2026",
   "updatedOnIso": "2026-12-23",
-  "autoAddedCount": 4
+  "autoAddedCount": 26
  },
  "games": [
   {
@@ -6255,6 +6255,1128 @@
     "label": "Live screenshot captured 23 Dec 2026",
     "source": "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/1-sled/glm/",
     "file": "thumbs/tube-rush.webp"
+   }
+  },
+  {
+   "id": "save-the-world",
+   "title": "Save the World",
+   "desc": "It built the street, found the 3D models and sounds, and played the game itself to record the trailer. Best on a laptop.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@global_techgirl",
+   "likes": 63,
+   "url": "https://save-the-world-fable.vercel.app/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "scenes",
+   "topic": "scenes",
+   "stylised": false,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-23",
+   "addedLabel": "23 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-23T15:54:24+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 23 Dec 2026",
+    "source": "https://save-the-world-fable.vercel.app/",
+    "file": "thumbs/save-the-world.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-23T15:54:24+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 51.43,
+     "std": 48.6,
+     "colors": 64,
+     "dominant": 0.355
+    }
+   }
+  },
+  {
+   "id": "ink-flight",
+   "title": "Ink Flight",
+   "desc": "Fly a folded paper plane through a world drawn entirely in code. No images, no 3D models, playable in the browser.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@prasenx",
+   "likes": 73,
+   "url": "https://wavedash.com/games/ink-flight",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "flight",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-23",
+   "addedLabel": "23 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-23T15:53:58+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 23 Dec 2026",
+    "source": "https://wavedash.com/games/ink-flight",
+    "file": "thumbs/ink-flight.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-23T15:53:58+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 960,
+     "h": 540,
+     "x": 272.5,
+     "y": 52,
+     "visible": true
+    },
+    "image": {
+     "mean": 127.82,
+     "std": 122.32,
+     "colors": 31,
+     "dominant": 0.467
+    }
+   }
+  },
+  {
+   "id": "kuzushi-an-open-source-game-written-by-fable-and-opus",
+   "title": "KUZUSHI — an open-source game written by Fable and Opus",
+   "desc": "An open-source game PixiJS released, written entirely by Fable and Opus. Built on Ritmo, the agent-first ECS runtime, with PixiJS 3D. Plays in the browser.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@PixiJS",
+   "likes": 77,
+   "url": "https://goodstuff.pixijs.io/kuzushi/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "scenes",
+   "topic": "scenes",
+   "stylised": false,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-23",
+   "addedLabel": "23 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-23T15:52:11+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 23 Dec 2026",
+    "source": "https://goodstuff.pixijs.io/kuzushi/",
+    "file": "thumbs/kuzushi-an-open-source-game-written-by-fable-and-opus.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-23T15:52:11+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 13.38,
+     "std": 5.65,
+     "colors": 10,
+     "dominant": 0.995
+    }
+   }
+  },
+  {
+   "id": "feed-the-backrooms",
+   "title": "Feed the Backrooms",
+   "desc": "The Backrooms, reversed: you are the monster and your job is to catch people.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@LexnLin",
+   "likes": 96,
+   "url": "https://feed-backrooms.vercel.app/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "shooters",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-23",
+   "addedLabel": "23 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-23T15:51:12+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 23 Dec 2026",
+    "source": "https://feed-backrooms.vercel.app/",
+    "file": "thumbs/feed-the-backrooms.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-23T15:51:12+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 28.59,
+     "std": 14.65,
+     "colors": 17,
+     "dominant": 0.402
+    }
+   }
+  },
+  {
+   "id": "thunder-valley-dino-chase",
+   "title": "Thunder Valley dino chase",
+   "desc": "Vanilla JS with its own WebGL renderer; dinos, trees and terrain are stacked 2D pixel slices.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@loktar00",
+   "likes": 98,
+   "url": "https://loktar00.github.io/llm-test-pages/fable52-dino-chase/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "scenes",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-23",
+   "addedLabel": "23 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-23T15:50:52+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 23 Dec 2026",
+    "source": "https://loktar00.github.io/llm-test-pages/fable52-dino-chase/",
+    "file": "thumbs/thunder-valley-dino-chase.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-23T15:50:52+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 111.24,
+     "std": 35.73,
+     "colors": 113,
+     "dominant": 0.08
+    }
+   }
+  },
+  {
+   "id": "turbo-tails",
+   "title": "Turbo Tails",
+   "desc": "3D kart racer: 6 racers, drifting, ramps, items, single and multiplayer.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@petergyang",
+   "likes": 143,
+   "url": "https://turbo-tails.vercel.app/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "driving",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-23",
+   "addedLabel": "23 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-23T15:49:25+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 23 Dec 2026",
+    "source": "https://turbo-tails.vercel.app/",
+    "file": "thumbs/turbo-tails.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-23T15:49:25+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 71.31,
+     "std": 53.54,
+     "colors": 191,
+     "dominant": 0.234
+    }
+   }
+  },
+  {
+   "id": "rambo-dino",
+   "title": "Rambo Dino",
+   "desc": "The Chrome T-Rex game, rebuilt. Compared against Opus 5.5, Gemini 4 Carbon and GPT-6 Astra.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@noclipepe",
+   "likes": 183,
+   "url": "https://noclipepe.com/dino/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "driving",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-23",
+   "addedLabel": "23 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-23T15:48:26+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 23 Dec 2026",
+    "source": "https://noclipepe.com/dino/",
+    "file": "thumbs/rambo-dino.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-23T15:48:26+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 171.91,
+     "std": 33.23,
+     "colors": 76,
+     "dominant": 0.404
+    }
+   }
+  },
+  {
+   "id": "starfall-a-browser-moba",
+   "title": "Starfall — a browser MOBA",
+   "desc": "One prompt, about 20 hours of Fable 5.2: five heroes, one human player and NPCs.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@FuSheng_0306",
+   "likes": 251,
+   "url": "https://sanwan.ai/games/xingyun-moba/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "scenes",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-23",
+   "addedLabel": "23 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-23T15:43:45+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 23 Dec 2026",
+    "source": "https://sanwan.ai/games/xingyun-moba/",
+    "file": "thumbs/starfall-a-browser-moba.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-23T15:43:45+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 44.44,
+     "std": 36.98,
+     "colors": 124,
+     "dominant": 0.326
+    }
+   }
+  },
+  {
+   "id": "dread-district",
+   "title": "Dread & District",
+   "desc": "A fantasy transport sim \"with heart\": one vague paragraph, then a bunch of agents arguing about art, lore and jokes. Good logistics defeats evil.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@emollick",
+   "likes": 303,
+   "url": "https://dread-and-district.netlify.app/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "scenes",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-23",
+   "addedLabel": "23 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-23T15:43:37+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 23 Dec 2026",
+    "source": "https://dread-and-district.netlify.app/",
+    "file": "thumbs/dread-district.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-23T15:43:37+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 117.62,
+     "std": 67.97,
+     "colors": 53,
+     "dominant": 0.323
+    }
+   }
+  },
+  {
+   "id": "childhood-rug-racer",
+   "title": "Childhood Rug Racer",
+   "desc": "A racing game on your childhood play rug, same prompt as GPT-6.2 Sol. The author calls the model \"Fable 5.5 (routing)\".",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@noclipepe",
+   "likes": 429,
+   "url": "https://noclipepe.com/rug/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "driving",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-23",
+   "addedLabel": "23 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-23T15:43:14+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 23 Dec 2026",
+    "source": "https://noclipepe.com/rug/",
+    "file": "thumbs/childhood-rug-racer.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-23T15:43:14+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 142.32,
+     "std": 23.79,
+     "colors": 178,
+     "dominant": 0.107
+    }
+   }
+  },
+  {
+   "id": "i-would-have-gotten-away-with-it",
+   "title": "I Would Have Gotten Away With It",
+   "desc": "A reverse Scooby-Doo: you are the villain scaring off meddling kids. Fable also made the trailer, music and sound.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@emollick",
+   "likes": 521,
+   "url": "https://i-would-have-gotten-away-with-it.netlify.app/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "driving",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-23",
+   "addedLabel": "23 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-23T15:42:27+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 23 Dec 2026",
+    "source": "https://i-would-have-gotten-away-with-it.netlify.app/",
+    "file": "thumbs/i-would-have-gotten-away-with-it.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-23T15:42:27+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 14.81,
+     "std": 18.31,
+     "colors": 33,
+     "dominant": 0.958
+    }
+   }
+  },
+  {
+   "id": "voidlight-depths-a-space-dungeon-crawler-in-one-html-file",
+   "title": "Voidlight Depths — a space dungeon crawler in one HTML file",
+   "desc": "A space dungeon crawler that fits in a single 164 kB HTML file. No assets: every texture, model and sound is generated in code.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@kevin_t_ngo",
+   "likes": 1121,
+   "url": "https://kevintngo.github.io/voidlight/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "shooters",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-23",
+   "addedLabel": "23 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-23T15:37:39+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 23 Dec 2026",
+    "source": "https://kevintngo.github.io/voidlight/",
+    "file": "thumbs/voidlight-depths-a-space-dungeon-crawler-in-one-html-file.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-23T15:37:39+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 95.67,
+     "std": 56.94,
+     "colors": 102,
+     "dominant": 0.113
+    }
+   }
+  },
+  {
+   "id": "cinderwatch-a-tower-defense-in-a-single-html-file",
+   "title": "Cinderwatch: a tower defense in a single HTML file",
+   "desc": "A 3D isometric tower defense that fits in one HTML file. A built-in AI commander can run the defense for you. Open source and playable in the browser.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@kevin_t_ngo",
+   "likes": 2358,
+   "url": "https://kevintngo.github.io/cinderwatch/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "shooters",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-23",
+   "addedLabel": "23 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-23T15:34:42+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 23 Dec 2026",
+    "source": "https://kevintngo.github.io/cinderwatch/",
+    "file": "thumbs/cinderwatch-a-tower-defense-in-a-single-html-file.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-23T15:34:42+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 47.02,
+     "std": 25.76,
+     "colors": 49,
+     "dominant": 0.223
+    }
+   }
+  },
+  {
+   "id": "tennis",
+   "title": "Tennis",
+   "desc": "Asked to \"go wild\" making a game, it returned what looks like a Pong clone — until you play it.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@photonstorm",
+   "likes": 3120,
+   "url": "https://tennis.sixfingerpunch.com/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "sports",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-23",
+   "addedLabel": "23 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-23T15:34:20+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 23 Dec 2026",
+    "source": "https://tennis.sixfingerpunch.com/",
+    "file": "thumbs/tennis.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-23T15:34:20+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 30.33,
+     "std": 31.09,
+     "colors": 17,
+     "dominant": 0.5
+    }
+   }
+  },
+  {
+   "id": "pulse-beat-4k-webaudio-synth-rhythm",
+   "title": "Pulse Beat 4K — WebAudio Synth Rhythm",
+   "desc": "4-lane neon rhythm game with real WebAudio synthesized chord notes, Perfect/Great timing windows, and keyboard/click play.",
+   "model": "Gemini 4 Carbon",
+   "modelFamily": "Gemini 4 Carbon",
+   "models": [
+    "Gemini 4 Carbon"
+   ],
+   "creator": "BeatAPI Arcade",
+   "likes": null,
+   "url": "https://beatapi.github.io/awesome-ai-games/games/pulse-rhythm-beat/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "scenes",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-23",
+   "addedLabel": "23 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-23T15:31:01+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 23 Dec 2026",
+    "source": "https://beatapi.github.io/awesome-ai-games/games/pulse-rhythm-beat/",
+    "file": "thumbs/pulse-beat-4k-webaudio-synth-rhythm.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-23T15:31:01+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 762,
+     "h": 542,
+     "x": 259,
+     "y": 153,
+     "visible": true
+    },
+    "image": {
+     "mean": 15.02,
+     "std": 17.0,
+     "colors": 53,
+     "dominant": 0.747
+    }
+   }
+  },
+  {
+   "id": "astro-mini-golf-6-hole-2d-physics-course",
+   "title": "Astro Mini-Golf — 6-Hole 2D Physics Course",
+   "desc": "Click-and-drag slingshot physics mini-golf across 6 sci-fi courses with dashed aim preview, bounce walls, and pinball bumpers.",
+   "model": "GPT-6.2 Astra",
+   "modelFamily": "GPT-6.2 Astra",
+   "models": [
+    "GPT-6.2 Astra"
+   ],
+   "creator": "BeatAPI Arcade",
+   "likes": null,
+   "url": "https://beatapi.github.io/awesome-ai-games/games/astro-golf-physics/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "scenes",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-23",
+   "addedLabel": "23 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-23T15:30:55+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 23 Dec 2026",
+    "source": "https://beatapi.github.io/awesome-ai-games/games/astro-golf-physics/",
+    "file": "thumbs/astro-mini-golf-6-hole-2d-physics-course.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-23T15:30:55+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 882,
+     "h": 522,
+     "x": 199,
+     "y": 163,
+     "visible": true
+    },
+    "image": {
+     "mean": 20.44,
+     "std": 20.61,
+     "colors": 47,
+     "dominant": 0.883
+    }
+   }
+  },
+  {
+   "id": "neon-serpent-arena-cyber-grid-snake",
+   "title": "Neon Serpent Arena — Cyber Grid Snake",
+   "desc": "Wrap-around cyber arena snake with glowing rainbow segments, golden energy orbs, red hazard blocks, and escalating speed.",
+   "model": "Gemini 4 Neon",
+   "modelFamily": "Gemini 4 Neon",
+   "models": [
+    "Gemini 4 Neon"
+   ],
+   "creator": "BeatAPI Arcade",
+   "likes": null,
+   "url": "https://beatapi.github.io/awesome-ai-games/games/neon-serpent-arena/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "shooters",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-23",
+   "addedLabel": "23 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-23T15:30:50+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 23 Dec 2026",
+    "source": "https://beatapi.github.io/awesome-ai-games/games/neon-serpent-arena/",
+    "file": "thumbs/neon-serpent-arena-cyber-grid-snake.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-23T15:30:50+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 842,
+     "h": 542,
+     "x": 219,
+     "y": 153,
+     "visible": true
+    },
+    "image": {
+     "mean": 12.5,
+     "std": 13.66,
+     "colors": 68,
+     "dominant": 0.947
+    }
+   }
+  },
+  {
+   "id": "hyperdrive-3d-tunnel-warp-flight-dodger",
+   "title": "Hyperdrive 3D Tunnel — Warp Flight Dodger",
+   "desc": "True perspective 3D neon warp tunnel where you bank your fighter through rotating laser gate gaps at rising Mach speed.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "BeatAPI Arcade",
+   "likes": null,
+   "url": "https://beatapi.github.io/awesome-ai-games/games/warp-tunnel-3d/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "flight",
+   "topic": "flight",
+   "stylised": false,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-23",
+   "addedLabel": "23 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-23T15:30:45+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 23 Dec 2026",
+    "source": "https://beatapi.github.io/awesome-ai-games/games/warp-tunnel-3d/",
+    "file": "thumbs/hyperdrive-3d-tunnel-warp-flight-dodger.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-23T15:30:45+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 882,
+     "h": 542,
+     "x": 199,
+     "y": 153,
+     "visible": true
+    },
+    "image": {
+     "mean": 14.25,
+     "std": 17.49,
+     "colors": 61,
+     "dominant": 0.88
+    }
+   }
+  },
+  {
+   "id": "prism-breaker-multiball-neon-arkanoid",
+   "title": "Prism Breaker — Multiball Neon Arkanoid",
+   "desc": "Fast arcade brick breaker featuring 3x multiball drops, wide-paddle powerups, shatter particles, and escalating stages.",
+   "model": "Claude Opus 5.5",
+   "modelFamily": "Claude Opus 5.5",
+   "models": [
+    "Claude Opus 5.5"
+   ],
+   "creator": "BeatAPI Arcade",
+   "likes": null,
+   "url": "https://beatapi.github.io/awesome-ai-games/games/prism-breaker-3d/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "shooters",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-23",
+   "addedLabel": "23 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-23T15:30:40+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 23 Dec 2026",
+    "source": "https://beatapi.github.io/awesome-ai-games/games/prism-breaker-3d/",
+    "file": "thumbs/prism-breaker-multiball-neon-arkanoid.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-23T15:30:40+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 842,
+     "h": 542,
+     "x": 219,
+     "y": 153,
+     "visible": true
+    },
+    "image": {
+     "mean": 25.55,
+     "std": 40.27,
+     "colors": 85,
+     "dominant": 0.817
+    }
+   }
+  },
+  {
+   "id": "aegis-grid-td-neon-tower-defense",
+   "title": "Aegis Grid TD — Neon Tower Defense",
+   "desc": "Click-to-build neon tower defense with Laser, Frost-Slow, and Nova AOE towers against escalating waves.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "BeatAPI Arcade",
+   "likes": null,
+   "url": "https://beatapi.github.io/awesome-ai-games/games/aegis-tower-defense/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "shooters",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-23",
+   "addedLabel": "23 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-23T15:30:34+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 23 Dec 2026",
+    "source": "https://beatapi.github.io/awesome-ai-games/games/aegis-tower-defense/",
+    "file": "thumbs/aegis-grid-td-neon-tower-defense.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-23T15:30:34+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 902,
+     "h": 542,
+     "x": 189,
+     "y": 153,
+     "visible": true
+    },
+    "image": {
+     "mean": 17.49,
+     "std": 15.61,
+     "colors": 53,
+     "dominant": 0.481
+    }
+   }
+  },
+  {
+   "id": "voxel-sky-builder-isometric-3d-sandbox",
+   "title": "Voxel Sky Builder — Isometric 3D Sandbox",
+   "desc": "Interactive isometric 3D voxel island sandbox: stack grass, water, sandstone, and neon crystal blocks with day/night mode.",
+   "model": "GPT-6.2 Astra",
+   "modelFamily": "GPT-6.2 Astra",
+   "models": [
+    "GPT-6.2 Astra"
+   ],
+   "creator": "BeatAPI Arcade",
+   "likes": null,
+   "url": "https://beatapi.github.io/awesome-ai-games/games/voxel-sky-builder/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "scenes",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-23",
+   "addedLabel": "23 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-23T15:30:29+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 23 Dec 2026",
+    "source": "https://beatapi.github.io/awesome-ai-games/games/voxel-sky-builder/",
+    "file": "thumbs/voxel-sky-builder-isometric-3d-sandbox.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-23T15:30:29+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 900,
+     "h": 560,
+     "x": 190,
+     "y": 142,
+     "visible": true
+    },
+    "image": {
+     "mean": 25.56,
+     "std": 27.28,
+     "colors": 78,
+     "dominant": 0.486
+    }
+   }
+  },
+  {
+   "id": "orbital-slingshot-gravity-well-puzzle",
+   "title": "Orbital Slingshot — Gravity-Well Puzzle",
+   "desc": "Drag-and-launch orbital physics puzzle: bend probe trajectories around planetary gravity wells to reach the portal.",
+   "model": "Gemini 4 Carbon",
+   "modelFamily": "Gemini 4 Carbon",
+   "models": [
+    "Gemini 4 Carbon"
+   ],
+   "creator": "BeatAPI Arcade",
+   "likes": null,
+   "url": "https://beatapi.github.io/awesome-ai-games/games/orbital-slingshot/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "flight",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-23",
+   "addedLabel": "23 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-23T15:30:24+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 23 Dec 2026",
+    "source": "https://beatapi.github.io/awesome-ai-games/games/orbital-slingshot/",
+    "file": "thumbs/orbital-slingshot-gravity-well-puzzle.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-23T15:30:24+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 900,
+     "h": 560,
+     "x": 190,
+     "y": 142,
+     "visible": true
+    },
+    "image": {
+     "mean": 10.25,
+     "std": 12.28,
+     "colors": 49,
+     "dominant": 0.967
+    }
    }
   },
   {
