@@ -1,0 +1,30 @@
+{
+ "startedAt": "2026-12-23T15:16:27+00:00",
+ "finishedAt": "2026-12-23T15:16:55+00:00",
+ "date": "2026-12-23",
+ "dryRun": false,
+ "sources": [
+  "beatapi"
+ ],
+ "sourceStats": {
+  "beatapi": {
+   "playable": 135
+  }
+ },
+ "sourceErrors": [],
+ "candidatesDiscovered": 135,
+ "queue": 85,
+ "skippedDuplicates": 50,
+ "skippedPending": 0,
+ "processed": 0,
+ "remainingUnprocessed": 85,
+ "addedCount": 0,
+ "plannedAdditions": [],
+ "added": [],
+ "pendingTotal": 0,
+ "pendingReasons": {},
+ "deployAttempted": true,
+ "deployOk": true,
+ "deployMessage": "published at: 2026-12-23T15:16:46.708Z | files: 254 | zip: 11.14 MB",
+ "durationSec": 27.4
+}

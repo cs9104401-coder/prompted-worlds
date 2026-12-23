@@ -1,0 +1,2730 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI-made realistic games &amp; demos you can actually play - Prompted</title>
+<meta name="description" content="The full verified research report behind Prompted: every AI-made game and demo checked link by link on 23 Dec 2026.">
+<meta name="theme-color" content="#1D39E8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FF5B1F'/%3E%3Cpath d='M14 21l11 11-11 11M31 45h19' fill='none' stroke='%230D112E' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<style>
+:root{--ink:#0D112E;--muted:#4C5470;--chalk:#F2F4EF;--paper:#FBFBF7;--cobalt:#1D39E8;--cobalt-deep:#152AB0;--orange:#FF5B1F;--sun:#FFD43B;--line:#E1E4DA;--line-strong:#C3C8D6;--display:'Anton',Impact,'Arial Narrow',sans-serif;--body:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--chalk);color:var(--ink);font-family:var(--body);font-size:15.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--cobalt-deep)}
+a:focus-visible{outline:3px solid var(--orange);outline-offset:2px;border-radius:3px}
+.top{background:var(--cobalt);color:#fff;padding:22px 0 78px;border-bottom:2px solid var(--ink)}
+.wrap{width:min(1180px,calc(100% - 40px));margin-inline:auto}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-family:var(--display);font-size:30px;line-height:1;letter-spacing:.01em}
+.mark{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;background:var(--orange);color:var(--ink);font-family:var(--body);font-weight:800;font-size:15px;border:2px solid var(--ink);box-shadow:2px 2px 0 rgba(13,17,46,.7)}
+.back{display:inline-flex;align-items:center;gap:7px;padding:9px 16px;border-radius:999px;background:var(--sun);color:var(--ink);font-weight:700;font-size:14px;text-decoration:none;border:2px solid var(--ink);box-shadow:3px 3px 0 rgba(13,17,46,.75);transition:transform .16s ease,background-color .16s ease}
+.back:hover{background:#FFE06B;transform:translate(-2px,-2px)}
+.eyebrow{display:inline-block;margin-top:34px;padding:6px 12px;border-radius:999px;background:var(--sun);color:var(--ink);font-size:12.5px;font-weight:700;letter-spacing:.01em}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(2.2rem,5vw,4rem);line-height:1.02;letter-spacing:.005em;margin:14px 0 0;max-width:18ch;text-wrap:balance}
+.sub{margin:12px 0 0;color:#C9D3FF;font-size:15px;max-width:62ch}
+.sheet{background:var(--paper);border:2px solid var(--ink);border-radius:26px;box-shadow:7px 7px 0 var(--ink);padding:clamp(22px,4vw,52px);margin-top:-46px;position:relative}
+article>:first-child{margin-top:0}
+article h2{font-family:var(--display);font-weight:400;font-size:clamp(1.65rem,2.6vw,2.25rem);line-height:1.06;letter-spacing:.01em;margin:46px 0 12px;padding-top:26px;border-top:2px solid var(--ink)}
+article h2:first-of-type{border-top:0;padding-top:0;margin-top:0}
+article h3{font-size:19px;font-weight:700;letter-spacing:-.015em;margin:28px 0 8px}
+article p{margin:11px 0;max-width:82ch;color:#252B4A}
+article strong{color:var(--ink);font-weight:700}
+article em{font-style:normal;background:rgba(255,212,59,.55);padding:0 3px;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+article ul,article ol{margin:10px 0;padding-left:24px;color:#252B4A}
+article li{margin:5px 0}
+article li::marker{color:var(--orange);font-weight:700}
+article hr{border:0;border-top:1px dashed var(--line-strong);margin:26px 0}
+code{font-family:ui-monospace,'Cascadia Code','SFMono-Regular',Consolas,monospace;font-size:.88em;background:#ECEFF5;padding:2px 6px;border-radius:6px;color:#1F2750;overflow-wrap:anywhere}
+pre{background:var(--ink);color:#fff;padding:16px 18px;border-radius:14px;overflow:auto}
+pre code{background:transparent;padding:0;color:inherit}
+blockquote{margin:14px 0;padding:10px 16px;border-left:4px solid var(--orange);background:#FFF4EF;border-radius:0 12px 12px 0;color:#252B4A}
+blockquote p{margin:0}
+.table-hint{display:none}
+.table-scroll{margin:14px 0 24px;overflow-x:auto;border:1.5px solid var(--line-strong);border-radius:14px;background:#fff;-webkit-overflow-scrolling:touch}
+.table-scroll:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+table{border-collapse:collapse;width:100%;min-width:720px;font-size:13.5px;line-height:1.45}
+thead th{background:#EDF0F7;color:var(--ink);font-weight:700;text-align:left;font-size:12.5px;letter-spacing:.01em;padding:11px 12px;border-bottom:1.5px solid var(--line-strong);white-space:nowrap}
+tbody td{padding:10px 12px;vertical-align:top;border-top:1px solid #E8EAF1;color:#2A3050;overflow-wrap:break-word}
+tbody tr:nth-child(even) td{background:#FAFBFD}
+tbody tr:hover td{background:#F3F6FF}
+td:first-child{font-variant-numeric:tabular-nums}
+td a{color:var(--cobalt-deep);text-decoration-thickness:1.5px;text-underline-offset:2px;overflow-wrap:break-word}
+td a:hover{color:var(--orange)}
+td strong{color:var(--ink)}
+.foot{border-top:2px solid var(--ink);margin-top:56px;padding-top:22px;display:flex;justify-content:space-between;align-items:center;gap:14px 28px;flex-wrap:wrap}
+.foot p{margin:0;color:var(--muted);font-size:13.5px;max-width:62ch}
+.foot a{font-weight:700;font-size:14px;color:var(--ink);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
+.foot a:hover{color:var(--cobalt)}
+@media (max-width:760px){
+  .table-box{margin:14px 0 24px}
+  .table-hint{display:flex;align-items:center;gap:6px;margin:0 0 6px 2px;font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+  .table-scroll{margin:0}
+}
+@media (max-width:640px){
+  .wrap{width:calc(100% - 28px)}
+  .top{padding-bottom:66px}
+  .sheet{border-radius:20px;box-shadow:5px 5px 0 var(--ink);padding:20px 16px}
+  table{font-size:13px}
+  .brand{font-size:26px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition-duration:.001ms!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="index.html" aria-label="Prompted home"><span class="mark" aria-hidden="true">&gt;_</span>Prompted</a>
+      <a class="back" href="index.html">&larr; Back to the catalogue</a>
+    </div>
+    <span class="eyebrow">Working notes &middot; links checked 23 Dec 2026</span>
+    <h1>AI-made realistic games &amp; demos you can actually play</h1>
+    <p class="sub">deep-search list, 23 Dec 2026. This is the full source report behind the catalogue, rendered as a readable page. Every link below was checked on 23 Dec 2026.</p>
+  </div>
+</header>
+<main class="wrap">
+  <div class="sheet">
+    <article>
+<p>This is the expanded follow-up to the three AI-made clips you had earlier (Leo_Elory's surfing clip, Alex Albert's racing sim, ChetasLua's <em>The Tea Ride</em>). Those three are <strong>watch-only</strong> (see §10). This report lists <strong>playable</strong> AI-made games and demos with an emphasis on realistic 3D: open-world cities rebuilt from map data, driving and racing sims, walkable architecture, flight and boats, downhill sports, shooters and physics scenes.</p>
+<p><strong>223 playable/scene links</strong> plus 14 watch-only demos and the source/download links. Every playable link was requested from this machine on <strong>23 Dec 2026</strong> and returned <strong>HTTP 200</strong>; the four links that failed are named at the end, not hidden.</p>
+<hr />
+<h2>How to read this list</h2>
+<div class="table-box"><p class="table-hint" aria-hidden="true">Scroll the table sideways &rarr;</p><div class="table-scroll" tabindex="0" role="region" aria-label="Data table, scrolls sideways if needed"><table>
+<thead>
+<tr>
+<th>Marker</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Check = 200</strong></td>
+<td>Page returned HTTP 200 to a desktop Chrome request on 23 Dec 2026. This proves the link loads, <strong>not</strong> that I played the game or benchmarked its frame rate.</td>
+</tr>
+<tr>
+<td><strong>†</strong></td>
+<td>Claude artifact link (<code>claude.ai/artifact/...</code>). It returns HTTP 200, but the body is a generic ~67 KB &quot;Claude Artifact&quot; shell, so it almost certainly needs a Claude account in a real browser.</td>
+</tr>
+<tr>
+<td><strong>‡</strong></td>
+<td>Google AI Studio bundled app. Returns HTTP 200 but redirects to <code>accounts.google.com</code> sign-in.</td>
+</tr>
+<tr>
+<td><strong>*</strong></td>
+<td><code>*.chatgpt.site</code> / <code>.openai.chatgpt.site</code> apps return 403 to a bare bot request and 200 with browser headers (Chrome User-Agent, <code>Accept</code>, <code>Accept-Language</code>, <code>Sec-Fetch-*</code>). All listed ones returned 200 with those headers.</td>
+</tr>
+<tr>
+<td><strong>Model claim</strong></td>
+<td>Who the game is attributed to by the gallery it was found on (AgentPlugins, BeatAPI's awesome-ai-games, vibegamer.io, awesome-opus-5.6) or by the creator's own post. I did not re-run the prompts to verify the model.</td>
+</tr>
+<tr>
+<td><strong>Likes</strong></td>
+<td>Likes on the creator's X post (or Reddit/YouTube source) as recorded in the gallery snapshot at scrape time. Treat as a popularity signal, not a live count. <code>—</code> = not recorded.</td>
+</tr>
+</tbody>
+</table></div></div>
+<p><strong>What &quot;realistic&quot; means here:</strong> the build aims at believable 3D worlds or simulation — real cities from OSM/open data, vehicles with weight and drift, walkable architecture, water and weather — rather than pixel art, voxel toys or pure fantasy. Stylised, hand-drawn and arcade builds, including several of the most-liked ones, are kept separate in §9 so you can judge them yourself.</p>
+<p><strong>Counts behind the list</strong></p>
+<div class="table-box"><p class="table-hint" aria-hidden="true">Scroll the table sideways &rarr;</p><div class="table-scroll" tabindex="0" role="region" aria-label="Data table, scrolls sideways if needed"><table>
+<thead>
+<tr>
+<th>Source gallery</th>
+<th>What it contained</th>
+<th>What I fetched and checked</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AgentPlugins AI games (<code>agentplugins.pro/ai-games/</code>)</td>
+<td>332 playable cards, all GPT-6.3 Astra</td>
+<td>70 game pages fetched; 68 unique playable links checked (45 direct 200 + 23 <code>chatgpt.site</code> 403 re-checked 200 with browser headers)</td>
+</tr>
+<tr>
+<td>BeatAPI <code>awesome-ai-games</code> (<code>data/games.json</code>)</td>
+<td>277 playable games: Claude Fable 5.2 = 126, GPT-6 Astra = 83, Gemini 4 Neon = 19, Opus 5.5 = 16, GPT-6.2 Astra = 15, Gemini 4 Neon/Carbon = 12, Gemini 4 Argon = 4, Gemini 4 Carbon = 2</td>
+<td>All 126 Fable 5.2 entries extracted; 74 realistic-leaning ones reviewed; 51 play links checked</td>
+</tr>
+<tr>
+<td>awesome-opus-5.6 (<code>data/works.json</code>)</td>
+<td>156 works: 62 games, 32 3D worlds, 20 web/tools, 17 animation, 25 video-only</td>
+<td>All playable entries reviewed; 51 candidate URLs checked: 50 returned 200 on the first pass; the one DNS failure (Brrrrt Dogfight) returned 200 on re-check</td>
+</tr>
+<tr>
+<td>vibegamer.io model/blog pages</td>
+<td>Gemini 4 Neon (31 games), GPT-6.2 Astra (35), GPT-6.3 3D games, Fable 5.2 3D games, GPT-Ada, plus 26 model pages (Kimi, GLM, MiniMax, Grok, StepFun, etc.)</td>
+<td>46 candidate play links checked from the model pages (45 returned 200, 1 DNS failure) + 14 other-model play links from the model pages (all 200)</td>
+</tr>
+<tr>
+<td>OpenAI announcement (GPT-Ada)</td>
+<td>CRITTERZ and Bite Size Town, Unreal Engine</td>
+<td>All four Windows/Mac download URLs checked with HTTP HEAD: 200</td>
+</tr>
+</tbody>
+</table></div></div>
+<hr />
+<h2>Start here: 20 standout builds</h2>
+<div class="table-box"><p class="table-hint" aria-hidden="true">Scroll the table sideways &rarr;</p><div class="table-scroll" tabindex="0" role="region" aria-label="Data table, scrolls sideways if needed"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Pick</th>
+<th>Why it stands out</th>
+<th>Model claim</th>
+<th>Play link</th>
+<th>Check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Ruhrside</strong></td>
+<td>Open-world Mülheim an der Ruhr: explore on foot, by car, by boat or by air; rebuilt from open map data. 3.8k likes.</td>
+<td>Claude Opus 5.6</td>
+<td><a href="https://ruhrside.com/play/" target="_blank" rel="noopener noreferrer">ruhrside.com/play</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Aftershock</strong></td>
+<td>Matt Shumer's destruction game; the most-liked GPT-6.3 Astra build in this scrape (16.3k likes).</td>
+<td>GPT-6.3 Astra</td>
+<td><a href="https://www.spawn.co/@mattshumer/aftershock" target="_blank" rel="noopener noreferrer">spawn.co/@mattshumer/aftershock</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Afterlight</strong></td>
+<td>An abandoned pool rendered with real-time global illumination; 12.6k likes.</td>
+<td>GPT-6.3 Astra</td>
+<td><a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/" target="_blank" rel="noopener noreferrer">afterlight-piscine-des-ormes.openai.chatgpt.site</a></td>
+<td>200*</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>BLACK RAIN: Requiem</strong></td>
+<td>Hold off storm-drenched zombie waves across a city district; 8.2k likes.</td>
+<td>GPT-6.3 Astra</td>
+<td><a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/" target="_blank" rel="noopener noreferrer">blackrain-last-district-7gz.tokengremlin.chatgpt.site</a></td>
+<td>200*</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>SHUTO / EDENFALL</strong></td>
+<td>Open-world racing game turned cyberpunk; 6.6k likes.</td>
+<td>GPT-6.3 Astra</td>
+<td><a href="https://shuto-edenfall.tokengremlin.chatgpt.site/" target="_blank" rel="noopener noreferrer">shuto-edenfall.tokengremlin.chatgpt.site</a></td>
+<td>200*</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Ride a Bike Through New York</strong></td>
+<td>Cycle through Manhattan, recreated in code by 100+ Opus 5.6 agents; 22k likes — the most-liked playable build found.</td>
+<td>Claude Opus 5.6</td>
+<td><a href="https://bikearoundnyc.com" target="_blank" rel="noopener noreferrer">bikearoundnyc.com</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>VICE '86</strong></td>
+<td>Open-world driving in a neon 1986 Miami; its own WebGL2 renderer, no game engine and no three.js.</td>
+<td>Claude Fable 5.2</td>
+<td><a href="https://heat.pplx.app" target="_blank" rel="noopener noreferrer">heat.pplx.app</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>GTA Shenzhen</strong></td>
+<td>The whole of Shenzhen from OpenStreetMap (83,182 buildings, 62,088 roads): fly over it, land and drive.</td>
+<td>Claude Fable 5.2</td>
+<td><a href="https://gtashenzhen.com" target="_blank" rel="noopener noreferrer">gtashenzhen.com</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>Trollvei 84</strong></td>
+<td>Rally stage with a five-cylinder engine note synthesised in code; 3.2k likes.</td>
+<td>Claude Opus 5.6</td>
+<td><a href="https://rallybenchbymatthewabides.xyz" target="_blank" rel="noopener noreferrer">rallybenchbymatthewabides.xyz</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td>10</td>
+<td><strong>No Flat Ground</strong></td>
+<td>Urban downhill mountain-bike racing sim; 3.7k likes.</td>
+<td>GPT-6.3 Astra</td>
+<td><a href="https://split82.itch.io/no-flat-ground" target="_blank" rel="noopener noreferrer">split82.itch.io/no-flat-ground</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td>11</td>
+<td><strong>HADAL</strong></td>
+<td>Start on a sunlit reef, board a submarine and descend past shipwrecks to Challenger Deep, scanning 18 discoveries.</td>
+<td>Claude Fable 5.2</td>
+<td><a href="https://mariana.pplx.app" target="_blank" rel="noopener noreferrer">mariana.pplx.app</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td>12</td>
+<td><strong>CROSSTOWN</strong></td>
+<td>Open-world New York, early preview (part of the city is in); 7.5k likes.</td>
+<td>Claude Fable 5.2</td>
+<td><a href="https://nyc.somethingbig.ai/" target="_blank" rel="noopener noreferrer">nyc.somethingbig.ai</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td>13</td>
+<td><strong>Mirror Earth</strong></td>
+<td>The whole planet as a destructible voxel world, with weather that matches the real Earth in real time.</td>
+<td>Claude Fable 5.2</td>
+<td><a href="https://www.spawn.co/@mattshumer/earth?room=local" target="_blank" rel="noopener noreferrer">spawn.co/@mattshumer/earth</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td>14</td>
+<td><strong>Uno com Escada</strong></td>
+<td>Drive a 1996 Fiat Uno Mille with a ladder on the roof around a circuit: one 603 KB HTML file, no engine, 3D library or textures. 9.2k likes.</td>
+<td>Claude Fable 5.2</td>
+<td><a href="https://viktorkav.com.br/apoio/uno-com-escada/fable/" target="_blank" rel="noopener noreferrer">viktorkav.com.br/.../fable</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td>15</td>
+<td><strong>Formula Racer</strong></td>
+<td>Open-wheel formula racer playable in the browser; 2.4k likes.</td>
+<td>GPT-6.3 Astra</td>
+<td><a href="https://formula.mindblown.ai/" target="_blank" rel="noopener noreferrer">formula.mindblown.ai</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td>16</td>
+<td><strong>RMS Titanic</strong></td>
+<td>A walk around a 3D recreation of the ship.</td>
+<td>GPT-6.3 Astra</td>
+<td><a href="https://titanic.polyworld.workers.dev/" target="_blank" rel="noopener noreferrer">titanic.polyworld.workers.dev</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td>17</td>
+<td><strong>Shibuya Open-World Driving</strong></td>
+<td>Drive through a 3D Shibuya.</td>
+<td>GPT-6.3 Astra</td>
+<td><a href="https://sites.uravation.com/shibuya-afterglow/" target="_blank" rel="noopener noreferrer">sites.uravation.com/shibuya-afterglow</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td>18</td>
+<td><strong>Sunwind</strong></td>
+<td>Pedal a vintage bicycle across the sunflower hills of Aurelia Valley.</td>
+<td>GPT-6.3 Astra</td>
+<td><a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/" target="_blank" rel="noopener noreferrer">sunwind-cycling-h7k9.tokengremlin.chatgpt.site</a></td>
+<td>200*</td>
+</tr>
+<tr>
+<td>19</td>
+<td><strong>Koharu Village</strong></td>
+<td>Stroll through a sunlit 3D Japanese riverside village and cross cherry-blossom bridges.</td>
+<td>GPT-6.3 Astra</td>
+<td><a href="https://playkoharu.online/" target="_blank" rel="noopener noreferrer">playkoharu.online</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td>20</td>
+<td><strong>CRITTERZ &amp; Bite Size Town</strong></td>
+<td>Two Unreal Engine games built with GPT-Ada; downloadable for Windows and Mac (~1.7–3.9 GB), not browser games.</td>
+<td>GPT-Ada</td>
+<td><a href="https://openai.com/index/next-generation-game-development/" target="_blank" rel="noopener noreferrer">OpenAI announcement</a></td>
+<td>200</td>
+</tr>
+</tbody>
+</table></div></div>
+<p>Also worth a first click: <strong>Strada Passo Sera</strong> (mountain-pass driving, 915 likes), <strong>The Last Flight</strong> (land an airliner after its engine explodes), <strong>Finalissima</strong> (Spain vs Argentina World Cup final, 135 likes) and <strong>Selene</strong> (lunar lander). Everything else is in the category tables below.</p>
+<hr />
+<h2>1. Driving &amp; racing</h2>
+<p>Cars, motorbikes, rally stages, drift and circuit racers. This is the deepest category by far: Claude Fable 5.2 and Opus 5.6 dominate the popular picks, while GPT-6.3 Astra has the largest number of entries.</p>
+<div class="table-box"><p class="table-hint" aria-hidden="true">Scroll the table sideways &rarr;</p><div class="table-scroll" tabindex="0" role="region" aria-label="Data table, scrolls sideways if needed"><table>
+<thead>
+<tr>
+<th>Game</th>
+<th>What it is</th>
+<th>Model (claim)</th>
+<th>Creator</th>
+<th>Likes</th>
+<th>Play link</th>
+<th style="text-align:right">Check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Uno com Escada</strong></td>
+<td>Drive a 1996 Fiat Uno Mille with a ladder on the roof around a circuit. One 603 KB HTML file: no engine, 3D library or textures; car, forest, sky and engine sound all from code.</td>
+<td>Claude Fable 5.2</td>
+<td>@ViktorKav</td>
+<td>9,195</td>
+<td><a href="https://viktorkav.com.br/apoio/uno-com-escada/fable/" target="_blank" rel="noopener noreferrer">https://viktorkav.com.br/apoio/uno-com-escada/fable/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>SHUTO / EDENFALL</strong></td>
+<td>Open-world racing game turned cyberpunk.</td>
+<td>GPT-6.3 Astra</td>
+<td>Token Gremlin</td>
+<td>6,611</td>
+<td><a href="https://shuto-edenfall.tokengremlin.chatgpt.site/" target="_blank" rel="noopener noreferrer">https://shuto-edenfall.tokengremlin.chatgpt.site/</a></td>
+<td style="text-align:right">200*</td>
+</tr>
+<tr>
+<td><strong>Ruhrside</strong></td>
+<td>Explore Mülheim an der Ruhr on foot, by car, by boat or by air; the creator rebuilt his German hometown from open map data.</td>
+<td>Claude Opus 5.6</td>
+<td>@felixrieseberg</td>
+<td>3,768</td>
+<td><a href="https://ruhrside.com/play/" target="_blank" rel="noopener noreferrer">https://ruhrside.com/play/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Trollvei 84</strong></td>
+<td>Rally stage with a five-cylinder engine note synthesised in code.</td>
+<td>Claude Opus 5.6</td>
+<td>@matthewabides</td>
+<td>3,203</td>
+<td><a href="https://rallybenchbymatthewabides.xyz" target="_blank" rel="noopener noreferrer">https://rallybenchbymatthewabides.xyz</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Fayfa Rush</strong></td>
+<td>Mountain racing in Saudi Arabia's Fayfa mountains, shaped from the area's real elevation data, with fog, sunlight on wet asphalt and tyre spray. ~9 hours of work with Astra; runs in the browser, phones included.</td>
+<td>GPT-6.3 Astra</td>
+<td>@NawafAi_</td>
+<td>1,305</td>
+<td><a href="https://fayfa-rush.n200n.chatgpt.site" target="_blank" rel="noopener noreferrer">https://fayfa-rush.n200n.chatgpt.site</a></td>
+<td style="text-align:right">200*</td>
+</tr>
+<tr>
+<td><strong>Formula Racer</strong></td>
+<td>Open-wheel formula racer playable in the browser.</td>
+<td>GPT-6.3 Astra</td>
+<td>Mindblown</td>
+<td>2,358</td>
+<td><a href="https://formula.mindblown.ai/" target="_blank" rel="noopener noreferrer">https://formula.mindblown.ai/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>VICE '86</strong></td>
+<td>Open-world driving in a neon 1986 Miami. Own WebGL2 renderer, no game engine and no three.js; city, cars, rain and engine sounds all generated in code (~63,000 lines of JavaScript).</td>
+<td>Claude Fable 5.2</td>
+<td>@AravSrinivas</td>
+<td>1,274</td>
+<td><a href="https://heat.pplx.app" target="_blank" rel="noopener noreferrer">https://heat.pplx.app</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Strada Passo Sera</strong></td>
+<td>Mountain-pass driving game.</td>
+<td>GPT-6.3 Astra</td>
+<td>Leon Lin</td>
+<td>915</td>
+<td><a href="https://strada-passo-sera.lexn8.chatgpt.site/" target="_blank" rel="noopener noreferrer">https://strada-passo-sera.lexn8.chatgpt.site/</a></td>
+<td style="text-align:right">200*</td>
+</tr>
+<tr>
+<td><strong>Red Clay Chase</strong></td>
+<td>GTA-style police chase on red dirt roads; no engine and zero assets (the author says Fable spent 2.5 hours and $115 on it).</td>
+<td>Claude Fable 5.2</td>
+<td>@noclipepe</td>
+<td>848</td>
+<td><a href="https://noclipepe.com/chase/" target="_blank" rel="noopener noreferrer">https://noclipepe.com/chase/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Shibuya Open-World Driving</strong></td>
+<td>Drive through a 3D Shibuya.</td>
+<td>GPT-6.3 Astra</td>
+<td>—</td>
+<td>566</td>
+<td><a href="https://sites.uravation.com/shibuya-afterglow/" target="_blank" rel="noopener noreferrer">https://sites.uravation.com/shibuya-afterglow/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Tokyo Night Ride</strong></td>
+<td>Ride a motorbike on Tokyo's expressways at night; built with both Opus 5.6 and Astra 6.3.</td>
+<td>Claude Opus 5.6 + GPT-6.3 Astra</td>
+<td>@masa_motopocket</td>
+<td>473</td>
+<td><a href="https://tokyo-night-ride.pages.dev" target="_blank" rel="noopener noreferrer">https://tokyo-night-ride.pages.dev</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Open-World Racing on Dubai Roads</strong></td>
+<td>Open-world racing on Dubai roads.</td>
+<td>GPT-6.3 Astra</td>
+<td>Anurag Bhagsain</td>
+<td>343</td>
+<td><a href="https://racing.sideprojects.fun" target="_blank" rel="noopener noreferrer">https://racing.sideprojects.fun</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>APEX</strong></td>
+<td>An F1 race in San Francisco.</td>
+<td>GPT-6.3 Astra</td>
+<td>Han Wang</td>
+<td>260</td>
+<td><a href="https://sf-f1.vercel.app" target="_blank" rel="noopener noreferrer">https://sf-f1.vercel.app</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Market Order</strong></td>
+<td>Open-world driving: steal cars and run missions, with wanted level and weather driven by Anthropic's ANT stock price.</td>
+<td>Claude Fable 5.2</td>
+<td>@emollick</td>
+<td>220</td>
+<td><a href="https://market-order-city.netlify.app/" target="_blank" rel="noopener noreferrer">https://market-order-city.netlify.app/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Drive to 2077</strong></td>
+<td>Drive from the pixels of 1977 toward 2077; each crash sends you back an era.</td>
+<td>Claude Opus 5.6</td>
+<td>@mkeremturhan</td>
+<td>143</td>
+<td><a href="https://kerem-turhan.github.io/drive-to-2077/" target="_blank" rel="noopener noreferrer">https://kerem-turhan.github.io/drive-to-2077/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Tachyon Sprint</strong></td>
+<td>Racing game running entirely in Chrome on WebGPU, on the author's own engine; most assets, including the car, were made by Fable 5.2 and GPT-6.2 Astra.</td>
+<td>Claude Fable 5.2</td>
+<td>@_satyam_ai</td>
+<td>140</td>
+<td><a href="https://satyam-fp.github.io/race/v1/" target="_blank" rel="noopener noreferrer">https://satyam-fp.github.io/race/v1/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Fastlane</strong></td>
+<td>100-player open-world racing game.</td>
+<td>GPT-6.3 Astra</td>
+<td>S</td>
+<td>80</td>
+<td><a href="https://tesana.com/game/fastlane-open-world-racing/play" target="_blank" rel="noopener noreferrer">https://tesana.com/game/fastlane-open-world-racing/play</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Kestrel Head — Solstice Racing</strong></td>
+<td>Built on the author's Rust + WebGPU engine: a Porsche 992 GT3 R modelled in Blender on a 3 km island circuit; controller support.</td>
+<td>Claude Fable 5.2</td>
+<td>@SamGCoder</td>
+<td>56</td>
+<td><a href="https://samg-coder.github.io/solstice-racing/" target="_blank" rel="noopener noreferrer">https://samg-coder.github.io/solstice-racing/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Midnight Pass</strong></td>
+<td>One HTML file, 603 lines, zero assets: real drift physics, a generated mountain, synthesized engine and tyres.</td>
+<td>Claude Fable 5.2</td>
+<td>@andreysuperior</td>
+<td>48</td>
+<td><a href="https://claude.ai/artifact/UD9pGEN4QFA8F5EadRw8eL" target="_blank" rel="noopener noreferrer">https://claude.ai/artifact/UD9pGEN4QFA8F5EadRw8eL</a></td>
+<td style="text-align:right">200†</td>
+</tr>
+<tr>
+<td><strong>Midnight Run</strong></td>
+<td>Cyberpunk driving game in Bangkok.</td>
+<td>GPT-6.3 Astra</td>
+<td>seft</td>
+<td>46</td>
+<td><a href="https://midnigh-game.up.railway.app/" target="_blank" rel="noopener noreferrer">https://midnigh-game.up.railway.app/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Nordring</strong></td>
+<td>Circuit racing game (this link opens Spa).</td>
+<td>GPT-6.3 Astra</td>
+<td>u/ybbster (Reddit)</td>
+<td>41</td>
+<td><a href="https://racer.polyworld.workers.dev/?circuit=spa" target="_blank" rel="noopener noreferrer">https://racer.polyworld.workers.dev/?circuit=spa</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Midnight Grid</strong></td>
+<td>Open-world driving from one prompt: race through the city, crash into traffic and get chased by cops; every car, building, texture and sound generated in code.</td>
+<td>Claude Fable 5.2</td>
+<td>@mikenevermiss</td>
+<td>28</td>
+<td><a href="https://mikenevermiss.github.io/midnight-grid/" target="_blank" rel="noopener noreferrer">https://mikenevermiss.github.io/midnight-grid/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Cold Smoke</strong></td>
+<td>Ride a motorbike through snowy mountains and hit 11 checkpoints against the clock.</td>
+<td>Claude Opus 5.6</td>
+<td>@exploraX_</td>
+<td>25</td>
+<td><a href="https://moh4696.github.io/cold-smoke/" target="_blank" rel="noopener noreferrer">https://moh4696.github.io/cold-smoke/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Alpenrush</strong></td>
+<td>GTA-style game set in St. Gallen.</td>
+<td>GPT-6.3 Astra</td>
+<td>Andreas Goeldi</td>
+<td>22</td>
+<td><a href="https://agoeldi.com/alpenrush" target="_blank" rel="noopener noreferrer">https://agoeldi.com/alpenrush</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Sunbreak GT</strong></td>
+<td>Racing game with Blender-made cars.</td>
+<td>GPT-6.3 Astra</td>
+<td>—</td>
+<td>21</td>
+<td><a href="https://sunbreak-gt.vercel.app/" target="_blank" rel="noopener noreferrer">https://sunbreak-gt.vercel.app/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>NightClub: Drift &amp; Speed</strong></td>
+<td>Browser drift racing game with a worldwide leaderboard, built from an empty folder in 72 hours.</td>
+<td>Claude Fable 5.2</td>
+<td>@Story91_</td>
+<td>20</td>
+<td><a href="https://www.nightclub-driftspeed.xyz/" target="_blank" rel="noopener noreferrer">https://www.nightclub-driftspeed.xyz/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>TIRE MONEY</strong></td>
+<td>Drift racing game built from a single prompt.</td>
+<td>Claude Opus 5.6</td>
+<td>@MaybeFlorent</td>
+<td>19</td>
+<td><a href="https://tire-money.vercel.app/" target="_blank" rel="noopener noreferrer">https://tire-money.vercel.app/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Spindle City</strong></td>
+<td>Bend a city into a cylinder and drive up its side until the street you left is overhead.</td>
+<td>Claude Opus 5.6</td>
+<td>@anujjtwts</td>
+<td>16</td>
+<td><a href="https://spindle-city.vercel.app/" target="_blank" rel="noopener noreferrer">https://spindle-city.vercel.app/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Unknown Racer</strong></td>
+<td>Generate a random circuit, inspect the turns and elevation changes, then drive a lap.</td>
+<td>Claude Opus 5.6</td>
+<td>@CyberHono</td>
+<td>9</td>
+<td><a href="https://racer.ieb.app" target="_blank" rel="noopener noreferrer">https://racer.ieb.app</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Col des Brumes</strong></td>
+<td>Choose a mountain rally stage and race the clock or challenge friends online.</td>
+<td>Claude Opus 5.6</td>
+<td>@freudix_</td>
+<td>8</td>
+<td><a href="https://col-des-brumes.freudix.studio" target="_blank" rel="noopener noreferrer">https://col-des-brumes.freudix.studio</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Wien Freifahrt</strong></td>
+<td>Drive through Vienna's streets, rebuilt from the city's open data.</td>
+<td>Claude Opus 5.6</td>
+<td>@apptor_at</td>
+<td>6</td>
+<td><a href="https://apptor.at/wien" target="_blank" rel="noopener noreferrer">https://apptor.at/wien</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Roost</strong></td>
+<td>3D dirt-bike racing in one chat: 5 prompts, 15 minutes, 3 tracks, AI rivals, nitro, handlebar cam.</td>
+<td>Claude Fable 5.2</td>
+<td>@tejas3732</td>
+<td>6</td>
+<td><a href="https://claude.ai/artifact/DLnFodkTwvawCNwurDmSZK?sk=5N6PtC07f1niB7h3I6clZQ" target="_blank" rel="noopener noreferrer">https://claude.ai/artifact/DLnFodkTwvawCNwurDmSZK?sk=5N6PtC07f1niB7h3I6clZQ</a></td>
+<td style="text-align:right">200†</td>
+</tr>
+<tr>
+<td><strong>Maximum Suspension</strong></td>
+<td>Off-road driving game.</td>
+<td>GPT-6.3 Astra</td>
+<td>echo.hive</td>
+<td>4</td>
+<td><a href="https://www.echohive.ai/experiments/maximum-suspension" target="_blank" rel="noopener noreferrer">https://www.echohive.ai/experiments/maximum-suspension</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Parallel Park: Public Shame</strong></td>
+<td>Parallel park on three tight European streets while voiced bystanders stop, film you and roast every scrape; hit 100% Public Shame and you flee the street.</td>
+<td>GPT-6.3 Astra</td>
+<td>@SindaKhenine</td>
+<td>158</td>
+<td><a href="https://games.sindakhenine.com/parking" target="_blank" rel="noopener noreferrer">https://games.sindakhenine.com/parking</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Nordschleife Time Attack</strong></td>
+<td>A racing simulator on the Nürburgring Nordschleife; the author says it was all prompted on a phone in the Work tab, no laptop involved.</td>
+<td>GPT-6.3 Astra</td>
+<td>David Iach</td>
+<td>145</td>
+<td><a href="https://nordschleife-time-attack.davidiach.chatgpt.site/" target="_blank" rel="noopener noreferrer">https://nordschleife-time-attack.davidiach.chatgpt.site/</a></td>
+<td style="text-align:right">200*</td>
+</tr>
+<tr>
+<td><strong>Driving the Paris Metro</strong></td>
+<td>Drive metro trains in Paris (page title: &quot;Paris Metro Driver — Free 3D Train Simulator&quot;).</td>
+<td>GPT-6.3 Astra</td>
+<td>Nil Ni (@_nilni)</td>
+<td>79</td>
+<td><a href="https://aigameshare.com/games/paris-metro-driver" target="_blank" rel="noopener noreferrer">https://aigameshare.com/games/paris-metro-driver</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Ridgebreak</strong></td>
+<td>A 3D dirt-bike trials game: 24 levels of physics-based obstacles, ragdoll crashes and a ghost of your best run to race.</td>
+<td>GPT-6.3 Astra</td>
+<td>Chris</td>
+<td>0</td>
+<td><a href="https://j20.nz/ridgebreak" target="_blank" rel="noopener noreferrer">https://j20.nz/ridgebreak</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Safa Tempo</strong></td>
+<td>Kathmandu street driving game.</td>
+<td>GPT-6.3 Astra</td>
+<td>Saksham Kandel</td>
+<td>2</td>
+<td><a href="https://safa-temp.vercel.app/" target="_blank" rel="noopener noreferrer">https://safa-temp.vercel.app/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>EV-LOONG</strong></td>
+<td>Electric car racing on seven circuits.</td>
+<td>GPT-6.3 Astra</td>
+<td>Li Zhen</td>
+<td>1</td>
+<td><a href="https://evloong.crdc95k4nj.chatgpt.site/?lang=en" target="_blank" rel="noopener noreferrer">https://evloong.crdc95k4nj.chatgpt.site/?lang=en</a></td>
+<td style="text-align:right">200*</td>
+</tr>
+<tr>
+<td><strong>Berlin, Driving Through the City at Night</strong></td>
+<td>Driving through Berlin at night.</td>
+<td>GPT-6.3 Astra</td>
+<td>Yagami Ackerman</td>
+<td>0</td>
+<td><a href="https://berlin-nachtfahrt.makimachan.chatgpt.site/" target="_blank" rel="noopener noreferrer">https://berlin-nachtfahrt.makimachan.chatgpt.site/</a></td>
+<td style="text-align:right">200*</td>
+</tr>
+<tr>
+<td><strong>Apex Grid</strong></td>
+<td>Formula racing game with 40 circuits.</td>
+<td>GPT-6.3 Astra</td>
+<td>Steven Ran Cohen</td>
+<td>0</td>
+<td><a href="https://f1apex.com/" target="_blank" rel="noopener noreferrer">https://f1apex.com/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Tesla Roadster 2 Racing Demo</strong></td>
+<td>Tesla Roadster 2 racing demo.</td>
+<td>GPT-6.3 Astra</td>
+<td>Gantrol</td>
+<td>0</td>
+<td><a href="https://race.aicando.xyz/" target="_blank" rel="noopener noreferrer">https://race.aicando.xyz/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Wrally</strong></td>
+<td>Costa Brava rally game.</td>
+<td>GPT-6.3 Astra</td>
+<td>Fran Bosquet</td>
+<td>0</td>
+<td><a href="https://wrally.vercel.app/" target="_blank" rel="noopener noreferrer">https://wrally.vercel.app/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Caldera Quay</strong></td>
+<td>Drift a copper sports coupe through a rain-slicked 3D night harbor town built entirely in code.</td>
+<td>GPT-6.3 Astra</td>
+<td>—</td>
+<td>—</td>
+<td><a href="https://caldera-quay.tokyoaivisuals.club/" target="_blank" rel="noopener noreferrer">https://caldera-quay.tokyoaivisuals.club/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Horizon Run</strong></td>
+<td>Drive a classic 911 from the waterfront to Porto Aurelia's coastal pass.</td>
+<td>GPT-6.2 Astra</td>
+<td>—</td>
+<td>—</td>
+<td><a href="https://horizon-run.rubenssoto2005.chatgpt.site/" target="_blank" rel="noopener noreferrer">https://horizon-run.rubenssoto2005.chatgpt.site/</a></td>
+<td style="text-align:right">200*</td>
+</tr>
+<tr>
+<td><strong>Pocket Roads: Midnight Pass</strong></td>
+<td>Race a 3.20 km Alpine pass by moonlight.</td>
+<td>GPT-6.2 Astra</td>
+<td>—</td>
+<td>—</td>
+<td><a href="https://aartiles.github.io/local-model-benchmarks-site/demos/pocket-roads/" target="_blank" rel="noopener noreferrer">https://aartiles.github.io/local-model-benchmarks-site/demos/pocket-roads/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Sundown Syndicate: Port Azure</strong></td>
+<td>Pick up a coral coupe on Marina Mile and drive it through Port Azure.</td>
+<td>GPT-6.2 Astra</td>
+<td>—</td>
+<td>—</td>
+<td><a href="https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/" target="_blank" rel="noopener noreferrer">https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Meridian</strong></td>
+<td>OpenAI's own GPT-6.2 Astra futuristic 3D racing game.</td>
+<td>GPT-6.2 Astra</td>
+<td>OpenAI demo</td>
+<td>—</td>
+<td><a href="https://meridian-futuristic-race.openai.chatgpt.site/" target="_blank" rel="noopener noreferrer">https://meridian-futuristic-race.openai.chatgpt.site/</a></td>
+<td style="text-align:right">200*</td>
+</tr>
+<tr>
+<td><strong>Cloud Pass</strong></td>
+<td>Ride an endless mountain road on a red motorcycle through daylight and golden sunset.</td>
+<td>GPT-6.2 Astra</td>
+<td>—</td>
+<td>—</td>
+<td><a href="https://threeui.com/cloud-pass" target="_blank" rel="noopener noreferrer">https://threeui.com/cloud-pass</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Rally: Into the Storm</strong></td>
+<td>Tear through a rain-drenched 4 km pine-forest tarmac stage.</td>
+<td>Gemini 4 Neon</td>
+<td>—</td>
+<td>—</td>
+<td><a href="https://rally-into-the-storm.netlify.app/" target="_blank" rel="noopener noreferrer">https://rally-into-the-storm.netlify.app/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Apex Lap — Solaris Circuit</strong></td>
+<td>Race three rivals over three laps in the Vespera GT-7.</td>
+<td>Gemini 4 Neon</td>
+<td>—</td>
+<td>—</td>
+<td><a href="https://ololo-dev.github.io/apex-lap-gemini-4-neon-blender/" target="_blank" rel="noopener noreferrer">https://ololo-dev.github.io/apex-lap-gemini-4-neon-blender/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Sete Colinas</strong></td>
+<td>Drive across Lisbon with a live Portuguese radio station on the dial.</td>
+<td>Gemini 4 Neon</td>
+<td>—</td>
+<td>—</td>
+<td><a href="https://gtalisbon.vercel.app/" target="_blank" rel="noopener noreferrer">https://gtalisbon.vercel.app/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Solmara: Sun &amp; Sirens</strong></td>
+<td>Drive the Riviera Spider GT through a coastal city and drop a stunt ramp.</td>
+<td>Gemini 4 Neon</td>
+<td>—</td>
+<td>—</td>
+<td><a href="https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/" target="_blank" rel="noopener noreferrer">https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+</tbody>
+</table></div></div>
+<p>* <code>chatgpt.site</code> links need a real browser (browser headers); §7 has more models that built verified driving games (Kimi, GLM, MiniMax, StepFun).</p>
+<hr />
+<h2>2. Cities &amp; open worlds</h2>
+<p>Real places rebuilt as explorable 3D: map-data cities, neighbourhoods, villages and open-world sandboxes.</p>
+<div class="table-box"><p class="table-hint" aria-hidden="true">Scroll the table sideways &rarr;</p><div class="table-scroll" tabindex="0" role="region" aria-label="Data table, scrolls sideways if needed"><table>
+<thead>
+<tr>
+<th>Game</th>
+<th>What it is</th>
+<th>Model (claim)</th>
+<th>Creator</th>
+<th>Likes</th>
+<th style="text-align:right">Play link</th>
+<th>Check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ride a Bike Through New York</strong></td>
+<td>Cycle through Manhattan, recreated in code by over 100 Opus 5.6 agents. Best on desktop; the most-liked playable build in this report.</td>
+<td>Claude Opus 5.6</td>
+<td>@anmoltukrel</td>
+<td>22,010</td>
+<td style="text-align:right"><a href="https://bikearoundnyc.com" target="_blank" rel="noopener noreferrer">https://bikearoundnyc.com</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>CROSSTOWN</strong></td>
+<td>Open-world New York, early preview (only part of the city is in so far; press B to send feedback).</td>
+<td>Claude Fable 5.2</td>
+<td>@mattshumer_</td>
+<td>7,513</td>
+<td style="text-align:right"><a href="https://nyc.somethingbig.ai/" target="_blank" rel="noopener noreferrer">https://nyc.somethingbig.ai/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Mirror Earth</strong></td>
+<td>The whole planet as a destructible voxel world, with weather that matches the real Earth in real time.</td>
+<td>Claude Fable 5.2</td>
+<td>@mattshumer_</td>
+<td>2,419</td>
+<td style="text-align:right"><a href="https://www.spawn.co/@mattshumer/earth?room=local" target="_blank" rel="noopener noreferrer">https://www.spawn.co/@mattshumer/earth?room=local</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>GTA Shenzhen</strong></td>
+<td>The whole of Shenzhen from OpenStreetMap: 83,182 buildings and 62,088 roads. Fly over it, land and drive a car, search any place, set off a city-wide light show at night.</td>
+<td>Claude Fable 5.2</td>
+<td>@KinGao476942</td>
+<td>1,015</td>
+<td style="text-align:right"><a href="https://gtashenzhen.com" target="_blank" rel="noopener noreferrer">https://gtashenzhen.com</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Costco Run</strong></td>
+<td>A shopping trip through a Toronto Costco at real prices.</td>
+<td>GPT-6.3 Astra</td>
+<td>ramona</td>
+<td>649</td>
+<td style="text-align:right"><a href="https://costco-run-toronto.ramonable.chatgpt.site/" target="_blank" rel="noopener noreferrer">https://costco-run-toronto.ramonable.chatgpt.site/</a></td>
+<td>200*</td>
+</tr>
+<tr>
+<td><strong>Aftertide</strong></td>
+<td>A rain-soaked cyberpunk city.</td>
+<td>GPT-6.3 Astra</td>
+<td>Chris</td>
+<td>315</td>
+<td style="text-align:right"><a href="https://aftertide-meridian.vercel.app/" target="_blank" rel="noopener noreferrer">https://aftertide-meridian.vercel.app/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Konbini</strong></td>
+<td>A seaside 7-Eleven.</td>
+<td>GPT-6.3 Astra</td>
+<td>Ann Nguyen</td>
+<td>297</td>
+<td style="text-align:right"><a href="https://www.bubbbly.com/games/konbini.html" target="_blank" rel="noopener noreferrer">https://www.bubbbly.com/games/konbini.html</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Atlas</strong></td>
+<td>Fly, drive or walk anywhere on Earth.</td>
+<td>GPT-6.3 Astra</td>
+<td>Max</td>
+<td>59</td>
+<td style="text-align:right"><a href="https://atlas-by-talkaboutdesign.designhunt.chatgpt.site" target="_blank" rel="noopener noreferrer">https://atlas-by-talkaboutdesign.designhunt.chatgpt.site</a></td>
+<td>200*</td>
+</tr>
+<tr>
+<td><strong>LUNE</strong></td>
+<td>A first-person dream on a SoHo street.</td>
+<td>GPT-6.3 Astra</td>
+<td>u/ThePeopleofCX (Reddit)</td>
+<td>50</td>
+<td style="text-align:right"><a href="https://dream.hello.cx/" target="_blank" rel="noopener noreferrer">https://dream.hello.cx/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Osaka After Rain</strong></td>
+<td>A first-person night walk.</td>
+<td>GPT-6.3 Astra</td>
+<td>Alfin</td>
+<td>14</td>
+<td style="text-align:right"><a href="https://osaka-after-rain.vercel.app" target="_blank" rel="noopener noreferrer">https://osaka-after-rain.vercel.app</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Last Stop</strong></td>
+<td>A gas-station simulator.</td>
+<td>GPT-6.3 Astra</td>
+<td>Jesse Peplinski</td>
+<td>6</td>
+<td style="text-align:right"><a href="https://last-stop-nine.vercel.app/" target="_blank" rel="noopener noreferrer">https://last-stop-nine.vercel.app/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Silver Bend</strong></td>
+<td>A WebGPU Old West open world.</td>
+<td>GPT-6.3 Astra</td>
+<td>Ariel Nathan</td>
+<td>5</td>
+<td style="text-align:right"><a href="https://silverbend.arielnathan.com/" target="_blank" rel="noopener noreferrer">https://silverbend.arielnathan.com/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Higashiyama at Blue Hour</strong></td>
+<td>A walk through Kyoto after rain.</td>
+<td>GPT-6.3 Astra</td>
+<td>Alive Einstein</td>
+<td>3</td>
+<td style="text-align:right"><a href="https://alive-einstein.github.io/higashiyama-blue-hour/" target="_blank" rel="noopener noreferrer">https://alive-einstein.github.io/higashiyama-blue-hour/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Koharu Village</strong></td>
+<td>Stroll through a sunlit 3D Japanese riverside village and cross cherry-blossom bridges.</td>
+<td>GPT-6.3 Astra</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://playkoharu.online/" target="_blank" rel="noopener noreferrer">https://playkoharu.online/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Kushima Island</strong></td>
+<td>A real Japanese island to walk, race around and ferry to.</td>
+<td>GPT-6.3 Astra</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://zunhobby.com" target="_blank" rel="noopener noreferrer">https://zunhobby.com</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Leigh Simulator</strong></td>
+<td>A high school rebuilt from a LiDAR scan.</td>
+<td>GPT-6.3 Astra</td>
+<td>Mateo Sosa Albrecht (YouTube)</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://leigh-simulator.vercel.app/" target="_blank" rel="noopener noreferrer">https://leigh-simulator.vercel.app/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Ash in Shibuya</strong></td>
+<td>A night walk through Tokyo.</td>
+<td>GPT-6.3 Astra</td>
+<td>Ash_creates</td>
+<td>0</td>
+<td style="text-align:right"><a href="https://ash-in-shibuya.vercel.app/" target="_blank" rel="noopener noreferrer">https://ash-in-shibuya.vercel.app/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Underfoot</strong></td>
+<td>A sidewalk at ant scale.</td>
+<td>GPT-6.3 Astra</td>
+<td>Greg Hogue</td>
+<td>0</td>
+<td style="text-align:right"><a href="https://underfoot-sidewalk-colony.sunshinyburr18.chatgpt.site/" target="_blank" rel="noopener noreferrer">https://underfoot-sidewalk-colony.sunshinyburr18.chatgpt.site/</a></td>
+<td>200*</td>
+</tr>
+<tr>
+<td><strong>Contravía</strong></td>
+<td>Deliver a tape across Providencia (Santiago) before Radio Cauce goes on air.</td>
+<td>GPT-6.2 Astra</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://contravia-gta-santiago.vercel.app/" target="_blank" rel="noopener noreferrer">https://contravia-gta-santiago.vercel.app/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Kudowa-Zdrój</strong></td>
+<td>Walk your dog, drive a Porsche and paraglide over 144 km² of spa towns and mountains.</td>
+<td>GPT-6.2 Astra</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://kudowa-zdroj.kotrys.dev/?lang=en" target="_blank" rel="noopener noreferrer">https://kudowa-zdroj.kotrys.dev/?lang=en</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Mall Action</strong></td>
+<td>Ride the mall elevators.</td>
+<td>GPT-6.2 Astra</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://rlorca.github.io/mall-action/gpt-6.2-astra-xhigh/" target="_blank" rel="noopener noreferrer">https://rlorca.github.io/mall-action/gpt-6.2-astra-xhigh/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Yingdu</strong></td>
+<td>Carry a lantern through a moonlit Chinese water town.</td>
+<td>GPT-6.2 Astra</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://yingdu-demo.promptonline.chatgpt.site/" target="_blank" rel="noopener noreferrer">https://yingdu-demo.promptonline.chatgpt.site/</a></td>
+<td>200*</td>
+</tr>
+</tbody>
+</table></div></div>
+<hr />
+<h2>3. Walkable scenes, architecture &amp; simulators</h2>
+<p>Interactive 3D scenes and simulators that are not really &quot;games&quot; but are among the most convincing things on the list: archviz, product teardowns, a rainy street loop, a stadium, a camera, a forest floor.</p>
+<div class="table-box"><p class="table-hint" aria-hidden="true">Scroll the table sideways &rarr;</p><div class="table-scroll" tabindex="0" role="region" aria-label="Data table, scrolls sideways if needed"><table>
+<thead>
+<tr>
+<th>Scene</th>
+<th>What it is</th>
+<th>Model (claim)</th>
+<th>Creator</th>
+<th>Likes</th>
+<th style="text-align:right">Play link</th>
+<th>Check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Afterlight</strong></td>
+<td>An abandoned pool rendered with real-time global illumination. One of the most-liked visual demos of the whole scrape.</td>
+<td>GPT-6.3 Astra</td>
+<td>Thomas Ricouard</td>
+<td>12,573</td>
+<td style="text-align:right"><a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/" target="_blank" rel="noopener noreferrer">https://afterlight-piscine-des-ormes.openai.chatgpt.site/</a></td>
+<td>200*</td>
+</tr>
+<tr>
+<td><strong>RMS Titanic</strong></td>
+<td>A walk around a 3D recreation of the ship.</td>
+<td>GPT-6.3 Astra</td>
+<td>u/ybbster (Reddit)</td>
+<td>1,100</td>
+<td style="text-align:right"><a href="https://titanic.polyworld.workers.dev/" target="_blank" rel="noopener noreferrer">https://titanic.polyworld.workers.dev/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Tüpraş Stadyumu</strong></td>
+<td>Walk from the stadium gates to the stands, adjust the lights and take a shot at goal.</td>
+<td>Claude Opus 5.6</td>
+<td>@ekremdesign</td>
+<td>295</td>
+<td style="text-align:right"><a href="https://tupras-stadyumu.pages.dev/" target="_blank" rel="noopener noreferrer">https://tupras-stadyumu.pages.dev/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>3D Excavator Simulator</strong></td>
+<td>Three.js excavator simulator in one HTML file, one shot, no external models or textures; lighting, shadows and metal look close to real.</td>
+<td>Claude Opus 5.6</td>
+<td>lucian__03</td>
+<td>240</td>
+<td style="text-align:right"><a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1" target="_blank" rel="noopener noreferrer">https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1</a></td>
+<td>200†</td>
+</tr>
+<tr>
+<td><strong>L'Heure Bleue</strong></td>
+<td>Click to bring nightfall to a coffee shop built in Three.js.</td>
+<td>Claude Opus 5.6</td>
+<td>@Mayuu_France</td>
+<td>78</td>
+<td style="text-align:right"><a href="https://yatofix.com/api/lab/fichiers/coffee-shop-claude-opus-5-6-max-20261221/scene.html" target="_blank" rel="noopener noreferrer">https://yatofix.com/api/lab/fichiers/coffee-shop-claude-opus-5-6-max-20261221/scene.html</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>The Floating House</strong></td>
+<td>Orbit a house at sea, switch between day and night and adjust the wind to see how the windmill and waves respond.</td>
+<td>Claude Opus 5.6</td>
+<td>@sshayahmet</td>
+<td>64</td>
+<td style="text-align:right"><a href="https://floating-house-opus56.vercel.app" target="_blank" rel="noopener noreferrer">https://floating-house-opus56.vercel.app</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Twenty Thousand Leagues Under the Seas</strong></td>
+<td>Board the Nautilus and inspect its brass instruments and diving helmet (Opus 5.6 used alongside other models).</td>
+<td>Claude Opus 5.6</td>
+<td>rionaifantasy</td>
+<td>50</td>
+<td style="text-align:right"><a href="https://20000leagues.rionwu.com" target="_blank" rel="noopener noreferrer">https://20000leagues.rionwu.com</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Neon Street</strong></td>
+<td>Walk an endless 360-metre loop along a rainy neon street.</td>
+<td>Claude Opus 5.6</td>
+<td>@techartist_</td>
+<td>35</td>
+<td style="text-align:right"><a href="https://iamtechartist.github.io/threejs-neon-street/" target="_blank" rel="noopener noreferrer">https://iamtechartist.github.io/threejs-neon-street/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Aeroplaneta</strong></td>
+<td>Choose a hub, open routes and run your own airline.</td>
+<td>Claude Opus 5.6</td>
+<td>@ferminrp</td>
+<td>33</td>
+<td style="text-align:right"><a href="https://aeroplaneta.ferminrp.workers.dev/" target="_blank" rel="noopener noreferrer">https://aeroplaneta.ferminrp.workers.dev/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Tiny Wild</strong></td>
+<td>Explore a forest as an ant, climb over a ladybug and spot the forest upside down in a dewdrop.</td>
+<td>Claude Opus 5.6</td>
+<td>@mindblown_ai</td>
+<td>14</td>
+<td style="text-align:right"><a href="https://tiny-wild.mindblown.ai" target="_blank" rel="noopener noreferrer">https://tiny-wild.mindblown.ai</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>FoodsJS</strong></td>
+<td>Rotate the table and see how dishes from different eras are prepared and spoil over time.</td>
+<td>Claude Opus 5.6</td>
+<td>@maxliebscher</td>
+<td>12</td>
+<td style="text-align:right"><a href="https://maxliebscher.github.io/FoodsJS/" target="_blank" rel="noopener noreferrer">https://maxliebscher.github.io/FoodsJS/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Hydrotherapy Public Clinic</strong></td>
+<td>Step inside a hydrotherapy clinic built from floor plans and take a guided tour of its rooms.</td>
+<td>Claude Opus 5.6</td>
+<td>MarcForrest</td>
+<td>10</td>
+<td style="text-align:right"><a href="https://mykaeforrest.com/project.html" target="_blank" rel="noopener noreferrer">https://mykaeforrest.com/project.html</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Inside the Leica Q3</strong></td>
+<td>Drag the slider to take apart a 72-piece model of the Leica Q3 layer by layer.</td>
+<td>Claude Opus 5.6</td>
+<td>@SimbasJungles</td>
+<td>5</td>
+<td style="text-align:right"><a href="https://insideq3.pages.dev" target="_blank" rel="noopener noreferrer">https://insideq3.pages.dev</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Cathedral Walk</strong></td>
+<td>A walkable 3D recreation of Notre-Dame.</td>
+<td>GPT-6.2 Astra</td>
+<td>OpenAI demo</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://cathedral-walk.openai.chatgpt.site/" target="_blank" rel="noopener noreferrer">https://cathedral-walk.openai.chatgpt.site/</a></td>
+<td>200*</td>
+</tr>
+</tbody>
+</table></div></div>
+<hr />
+<h2>4. Flight, space &amp; sea</h2>
+<h3>4a. Flight, space and aerial journeys</h3>
+<div class="table-box"><p class="table-hint" aria-hidden="true">Scroll the table sideways &rarr;</p><div class="table-scroll" tabindex="0" role="region" aria-label="Data table, scrolls sideways if needed"><table>
+<thead>
+<tr>
+<th>Game</th>
+<th>What it is</th>
+<th>Model (claim)</th>
+<th>Creator</th>
+<th>Likes</th>
+<th style="text-align:right">Play link</th>
+<th>Check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Tenochtitlan — Eagle Flight</strong></td>
+<td>An eagle flight over the Aztec city of Tenochtitlan.</td>
+<td>GPT-6.3 Astra</td>
+<td>nim</td>
+<td>395</td>
+<td style="text-align:right"><a href="https://nim442.github.io/cdmx-eagle/" target="_blank" rel="noopener noreferrer">https://nim442.github.io/cdmx-eagle/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Cayley Flight Simulator</strong></td>
+<td>One-shot overnight: real wing physics that computes lift and drag for each part of the wing.</td>
+<td>Claude Fable 5.2</td>
+<td>@lionel_mora</td>
+<td>298</td>
+<td style="text-align:right"><a href="https://lauramionel.github.io/cayley-flight-simulator/" target="_blank" rel="noopener noreferrer">https://lauramionel.github.io/cayley-flight-simulator/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Starship Catch</strong></td>
+<td>Try to catch Starship as it comes in to land.</td>
+<td>Claude Opus 5.6</td>
+<td>@alexmichael</td>
+<td>218</td>
+<td style="text-align:right"><a href="https://rocket.alexmichael.net" target="_blank" rel="noopener noreferrer">https://rocket.alexmichael.net</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Below the Radar</strong></td>
+<td>Pilot a fighter jet through the Grand Canyon in pursuit of a UFO.</td>
+<td>Claude Opus 5.6</td>
+<td>@mindblown_ai</td>
+<td>177</td>
+<td style="text-align:right"><a href="https://below-the-radar.mindblown.ai" target="_blank" rel="noopener noreferrer">https://below-the-radar.mindblown.ai</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Solar</strong></td>
+<td>A tiny solar system you can fly around: real orbits and gravity, unbroken flights between planets, every world drawn by code.</td>
+<td>Claude Fable 5.2</td>
+<td>@BlendiByl</td>
+<td>799</td>
+<td style="text-align:right"><a href="https://patch.gg/play/blendi/solar" target="_blank" rel="noopener noreferrer">https://patch.gg/play/blendi/solar</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Egret</strong></td>
+<td>Follow an egret from a mountain temple to the sea and explore the 3D scene behind its flight.</td>
+<td>Claude Opus 5.6</td>
+<td>@korodesign</td>
+<td>622</td>
+<td style="text-align:right"><a href="https://shirasagi-kappa.vercel.app/" target="_blank" rel="noopener noreferrer">https://shirasagi-kappa.vercel.app/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Siege Wing</strong></td>
+<td>Fly a chopper with cannon, rockets and missiles, dodge Roman ballistae and bring down the castle.</td>
+<td>Claude Fable 5.2</td>
+<td>@builderjaydub</td>
+<td>577</td>
+<td style="text-align:right"><a href="https://bannerfall.itch.io/siege-wing" target="_blank" rel="noopener noreferrer">https://bannerfall.itch.io/siege-wing</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>The Last Flight</strong></td>
+<td>Land an airliner after its engine explodes.</td>
+<td>GPT-6.3 Astra</td>
+<td>Diego</td>
+<td>430</td>
+<td style="text-align:right"><a href="https://gptaiacademy.com/experiments/the-last-flight/" target="_blank" rel="noopener noreferrer">https://gptaiacademy.com/experiments/the-last-flight/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Cozy Lisbon</strong></td>
+<td>A one-prompt cozy game about a little plane flying over Lisbon.</td>
+<td>Claude Fable 5.2</td>
+<td>@goncalo_canhoto</td>
+<td>172</td>
+<td style="text-align:right"><a href="https://cozylisbon.vercel.app/" target="_blank" rel="noopener noreferrer">https://cozylisbon.vercel.app/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Hard Dock</strong></td>
+<td>The Interstellar docking scene as a game.</td>
+<td>GPT-6.3 Astra</td>
+<td>sep</td>
+<td>137</td>
+<td style="text-align:right"><a href="https://sepehr071.github.io/interstellar-tars/" target="_blank" rel="noopener noreferrer">https://sepehr071.github.io/interstellar-tars/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Fly-In Kit</strong></td>
+<td>Rebuilds the real streets around a coffee shop (7,970 buildings): fly, collect 5 beans and land on the roof to win a free coffee. Open-source mini-game in a GitHub repo.</td>
+<td>Claude Fable 5.2</td>
+<td>@AmirMushich</td>
+<td>113</td>
+<td style="text-align:right"><a href="https://github.com/amirmushichge/fly-in-kit" target="_blank" rel="noopener noreferrer">https://github.com/amirmushichge/fly-in-kit</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Brrrrt Dogfight</strong></td>
+<td>Fly an A-10 in a Godot air-combat game; the aircraft model was built in Blender.</td>
+<td>Claude Opus 5.6</td>
+<td>@ForkedPush</td>
+<td>20</td>
+<td style="text-align:right"><a href="https://forkedpush.itch.io/brrrrt-dogfight" target="_blank" rel="noopener noreferrer">https://forkedpush.itch.io/brrrrt-dogfight</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>DRIFT: Veresk-9</strong></td>
+<td>First-person 3D space puzzle: fly to a dead mining station in the asteroid belt to silence its beacon.</td>
+<td>Claude Fable 5.2</td>
+<td>@Rencrypta</td>
+<td>76</td>
+<td style="text-align:right"><a href="https://drift.harma.cc/en/" target="_blank" rel="noopener noreferrer">https://drift.harma.cc/en/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Selene</strong></td>
+<td>A lunar lander game.</td>
+<td>GPT-6.3 Astra</td>
+<td>Melih Karakelle</td>
+<td>72</td>
+<td style="text-align:right"><a href="https://games.melihkarakelle.com/selene/" target="_blank" rel="noopener noreferrer">https://games.melihkarakelle.com/selene/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Thermal</strong></td>
+<td>A little hang-glider game: ride the thermals and reach the target.</td>
+<td>Claude Fable 5.2</td>
+<td>@loktar00</td>
+<td>40</td>
+<td style="text-align:right"><a href="https://loktar00.github.io/llm-test-pages/fable52-hang-glider/" target="_blank" rel="noopener noreferrer">https://loktar00.github.io/llm-test-pages/fable52-hang-glider/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Far Orbit</strong></td>
+<td>A browser space sandbox.</td>
+<td>GPT-6.3 Astra</td>
+<td>LeoChenX</td>
+<td>13</td>
+<td style="text-align:right"><a href="https://leolemon777.github.io/far-orbit/" target="_blank" rel="noopener noreferrer">https://leolemon777.github.io/far-orbit/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Fly</strong></td>
+<td>A bird flight game over forests and cities.</td>
+<td>GPT-6.3 Astra</td>
+<td>Dogxi</td>
+<td>9</td>
+<td style="text-align:right"><a href="https://www.ohmygame.ai/g/fly" target="_blank" rel="noopener noreferrer">https://www.ohmygame.ai/g/fly</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Go for Launch</strong></td>
+<td>A full cockpit game from Earth to the Moon in one prompt: live gauges, mission control on the radio, every sound made in code.</td>
+<td>Claude Fable 5.2</td>
+<td>@clockendbader</td>
+<td>5</td>
+<td style="text-align:right"><a href="https://clockendbader.github.io/fable-builds/go-for-launch/" target="_blank" rel="noopener noreferrer">https://clockendbader.github.io/fable-builds/go-for-launch/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Runway 26</strong></td>
+<td>An F/A-18 Hornet flight simulator in the browser.</td>
+<td>GPT-6.3 Astra</td>
+<td>dumpling.sol</td>
+<td>1</td>
+<td style="text-align:right"><a href="https://runway-26-hornet.jlo357628.chatgpt.site/" target="_blank" rel="noopener noreferrer">https://runway-26-hornet.jlo357628.chatgpt.site/</a></td>
+<td>200*</td>
+</tr>
+<tr>
+<td><strong>Tidewing</strong></td>
+<td>An air rally along the Riviera.</td>
+<td>GPT-6.3 Astra</td>
+<td>meow</td>
+<td>0</td>
+<td style="text-align:right"><a href="https://tidewing-riviera.fullchub28.chatgpt.site/" target="_blank" rel="noopener noreferrer">https://tidewing-riviera.fullchub28.chatgpt.site/</a></td>
+<td>200*</td>
+</tr>
+<tr>
+<td><strong>Jerusalem Above the Clouds</strong></td>
+<td>A flight through seven landmarks.</td>
+<td>GPT-6.3 Astra</td>
+<td>Shalev</td>
+<td>0</td>
+<td style="text-align:right"><a href="https://jerusalem-above-the-clouds.shalev.chatgpt.site/" target="_blank" rel="noopener noreferrer">https://jerusalem-above-the-clouds.shalev.chatgpt.site/</a></td>
+<td>200*</td>
+</tr>
+<tr>
+<td><strong>Mesopotamia: Wings of the Two Rivers</strong></td>
+<td>A flight through 5,000 years of history.</td>
+<td>GPT-6.3 Astra</td>
+<td>Fayez</td>
+<td>0</td>
+<td style="text-align:right"><a href="https://wings-of-the-two-rivers.hassoun-0687.chatgpt.site/" target="_blank" rel="noopener noreferrer">https://wings-of-the-two-rivers.hassoun-0687.chatgpt.site/</a></td>
+<td>200*</td>
+</tr>
+<tr>
+<td><strong>Pelican Airworks</strong></td>
+<td>Pilot a plane in a three-dimensional browser flight simulator.</td>
+<td>Gemini 4 Neon</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://demo.vibefather.ai/6f8f2e7e-c9ee-4b0f-8880-a75fd678bb0d/index.html" target="_blank" rel="noopener noreferrer">https://demo.vibefather.ai/6f8f2e7e-c9ee-4b0f-8880-a75fd678bb0d/index.html</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Iron Rotor</strong></td>
+<td>Fly a fighter jet or a gunship across an alpine archipelago.</td>
+<td>Gemini 4 Neon</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://ashutoshai.com/showcase/d/iron-rotor?launch=1" target="_blank" rel="noopener noreferrer">https://ashutoshai.com/showcase/d/iron-rotor?launch=1</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Blackburn Type D</strong></td>
+<td>Fly a 1912 monoplane through four rings.</td>
+<td>GPT-6.2 Astra</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://blackburn-flight.pages.dev/" target="_blank" rel="noopener noreferrer">https://blackburn-flight.pages.dev/</a></td>
+<td>200</td>
+</tr>
+</tbody>
+</table></div></div>
+<h3>4b. Boats, ships, underwater and water</h3>
+<div class="table-box"><p class="table-hint" aria-hidden="true">Scroll the table sideways &rarr;</p><div class="table-scroll" tabindex="0" role="region" aria-label="Data table, scrolls sideways if needed"><table>
+<thead>
+<tr>
+<th>Game</th>
+<th>What it is</th>
+<th>Model (claim)</th>
+<th>Creator</th>
+<th>Likes</th>
+<th style="text-align:right">Play link</th>
+<th>Check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>HADAL</strong></td>
+<td>Start on a sunlit reef, board a submarine and descend past shipwrecks and a whale fall to Challenger Deep, scanning 18 discoveries. One 373 KB HTML file with a hand-written WebGPU renderer, no engine or assets.</td>
+<td>Claude Fable 5.2</td>
+<td>@AravSrinivas</td>
+<td>364</td>
+<td style="text-align:right"><a href="https://mariana.pplx.app" target="_blank" rel="noopener noreferrer">https://mariana.pplx.app</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Storm Run</strong></td>
+<td>Fishing boat through a night storm.</td>
+<td>GPT-6.3 Astra</td>
+<td>Prasenjit</td>
+<td>892</td>
+<td style="text-align:right"><a href="https://starknightt.github.io/storm-run" target="_blank" rel="noopener noreferrer">https://starknightt.github.io/storm-run</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Storm Passage</strong></td>
+<td>A boat game in a storm.</td>
+<td>GPT-6.3 Astra</td>
+<td>goldtooth.exe</td>
+<td>528</td>
+<td style="text-align:right"><a href="https://storm-passage.pages.dev" target="_blank" rel="noopener noreferrer">https://storm-passage.pages.dev</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>What the Water Keeps</strong></td>
+<td>A boat ride through eight dreamlike worlds, playable in the browser.</td>
+<td>Claude Fable 5.2</td>
+<td>@kevin_t_ngo</td>
+<td>4,291</td>
+<td style="text-align:right"><a href="https://what-the-water-keeps.vercel.app/" target="_blank" rel="noopener noreferrer">https://what-the-water-keeps.vercel.app/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Stillwater</strong></td>
+<td>A 3D aquarium game.</td>
+<td>GPT-6.3 Astra</td>
+<td>Derya Unutmaz, MD</td>
+<td>180</td>
+<td style="text-align:right"><a href="https://stillwater-aquarium.vercel.app/" target="_blank" rel="noopener noreferrer">https://stillwater-aquarium.vercel.app/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Tidewall</strong></td>
+<td>A speedboat game on a wall of water.</td>
+<td>GPT-6.3 Astra</td>
+<td>Alexey Fateev</td>
+<td>162</td>
+<td style="text-align:right"><a href="https://bench-portal.pages.dev/games/tidewall-astra63/" target="_blank" rel="noopener noreferrer">https://bench-portal.pages.dev/games/tidewall-astra63/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Blue Velocity</strong></td>
+<td>Race a jet ski across a bay, jumping waves and using bursts of speed.</td>
+<td>Claude Opus 5.6</td>
+<td>@ajay_2512x</td>
+<td>133</td>
+<td style="text-align:right"><a href="https://bluevelocity.vercel.app/" target="_blank" rel="noopener noreferrer">https://bluevelocity.vercel.app/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Sunbreak</strong></td>
+<td>A coastal speedboat racing game.</td>
+<td>GPT-6.3 Astra</td>
+<td>Lyren_o</td>
+<td>19</td>
+<td style="text-align:right"><a href="https://sunbreak.reinvent-labs.com/" target="_blank" rel="noopener noreferrer">https://sunbreak.reinvent-labs.com/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Reef Dive</strong></td>
+<td>A three.js diving game the author handed to Fable 5.2 for one day to make it feel like a much bigger game.</td>
+<td>Claude Fable 5.2</td>
+<td>@boona11</td>
+<td>11</td>
+<td style="text-align:right"><a href="https://wavedash.com/games/reef-dive" target="_blank" rel="noopener noreferrer">https://wavedash.com/games/reef-dive</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Marea</strong></td>
+<td>Swimming through a drowned Andalusian city.</td>
+<td>GPT-6.3 Astra</td>
+<td>—</td>
+<td>1</td>
+<td style="text-align:right"><a href="https://marea-bells.magic-char-7061.chatgpt.site/" target="_blank" rel="noopener noreferrer">https://marea-bells.magic-char-7061.chatgpt.site/</a></td>
+<td>200*</td>
+</tr>
+<tr>
+<td><strong>Frozen Wake</strong></td>
+<td>Skating frozen harbours and diving as a whale.</td>
+<td>GPT-6.3 Astra</td>
+<td>Max Kotov</td>
+<td>0</td>
+<td style="text-align:right"><a href="https://frozen-wake-golden-horn.fabledcomet8192.chatgpt.site/" target="_blank" rel="noopener noreferrer">https://frozen-wake-golden-horn.fabledcomet8192.chatgpt.site/</a></td>
+<td>200*</td>
+</tr>
+<tr>
+<td><strong>Galewatch Atlantico</strong></td>
+<td>Explore a massive cargo container ship tossed by towering waves.</td>
+<td>GPT-6.2 Astra</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://galewatch-atlantico.tokengremlin.chatgpt.site/" target="_blank" rel="noopener noreferrer">https://galewatch-atlantico.tokengremlin.chatgpt.site/</a></td>
+<td>200*</td>
+</tr>
+<tr>
+<td><strong>Amsterdam Canal Racer</strong></td>
+<td>Pilot a wooden-decked speedboat through three laps of Amsterdam's canals.</td>
+<td>Gemini 4 Neon</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://amsterdam-racer.ai.studio/" target="_blank" rel="noopener noreferrer">https://amsterdam-racer.ai.studio/</a></td>
+<td>200</td>
+</tr>
+</tbody>
+</table></div></div>
+<hr />
+<h2>5. Shooters, survival &amp; destruction</h2>
+<p>First-person shooters, zombie survival, horror and destruction sandboxes. Several are explicitly &quot;no premade assets, all geometry and textures generated in code&quot;.</p>
+<div class="table-box"><p class="table-hint" aria-hidden="true">Scroll the table sideways &rarr;</p><div class="table-scroll" tabindex="0" role="region" aria-label="Data table, scrolls sideways if needed"><table>
+<thead>
+<tr>
+<th>Game</th>
+<th>What it is</th>
+<th>Model (claim)</th>
+<th>Creator</th>
+<th>Likes</th>
+<th style="text-align:right">Play link</th>
+<th>Check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Aftershock</strong></td>
+<td>A destruction game; the most-liked GPT-6.3 Astra build in this scrape.</td>
+<td>GPT-6.3 Astra</td>
+<td>Matt Shumer</td>
+<td>16,323</td>
+<td style="text-align:right"><a href="https://www.spawn.co/@mattshumer/aftershock" target="_blank" rel="noopener noreferrer">https://www.spawn.co/@mattshumer/aftershock</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Saltline</strong></td>
+<td>First-person shooter by an Anthropic engineer: one-shot prompts, no human feedback, 8 hours, ~$550. Models, sounds and textures all generated in code.</td>
+<td>Claude Fable 5.2</td>
+<td>@felixrieseberg</td>
+<td>15,076</td>
+<td style="text-align:right"><a href="https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp" target="_blank" rel="noopener noreferrer">https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp</a></td>
+<td>200†</td>
+</tr>
+<tr>
+<td><strong>BLACK RAIN: Requiem</strong></td>
+<td>Zombie city in a storm: hold off storm-drenched zombie waves across a city district.</td>
+<td>GPT-6.3 Astra</td>
+<td>Token Gremlin</td>
+<td>8,249</td>
+<td style="text-align:right"><a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/" target="_blank" rel="noopener noreferrer">https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/</a></td>
+<td>200*</td>
+</tr>
+<tr>
+<td><strong>Neon Street Firefight</strong></td>
+<td>A browser shooter set on a flooded street at 2 a.m.; Blender scripts generated the models.</td>
+<td>Claude Opus 5.6</td>
+<td>dummerspast39</td>
+<td>965</td>
+<td style="text-align:right"><a href="https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2" target="_blank" rel="noopener noreferrer">https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2</a></td>
+<td>200†</td>
+</tr>
+<tr>
+<td><strong>SUDESTADA</strong></td>
+<td>An FPS set in Buenos Aires.</td>
+<td>GPT-6.3 Astra</td>
+<td>Maximiliano Firtman</td>
+<td>670</td>
+<td style="text-align:right"><a href="https://sudestada.firt.chatgpt.site/" target="_blank" rel="noopener noreferrer">https://sudestada.firt.chatgpt.site/</a></td>
+<td>200*</td>
+</tr>
+<tr>
+<td><strong>HARROW</strong></td>
+<td>A third-person sci-fi survival horror game in a single HTML file.</td>
+<td>Claude Opus 5.6</td>
+<td>TokenGremlin</td>
+<td>425</td>
+<td style="text-align:right"><a href="https://opengame.io/g/z7fcke5zr5" target="_blank" rel="noopener noreferrer">https://opengame.io/g/z7fcke5zr5</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Standing Rain</strong></td>
+<td>First-person shooter built by three Opus 5.6 agents in 48 minutes.</td>
+<td>Claude Opus 5.6</td>
+<td>RezAIT00</td>
+<td>403</td>
+<td style="text-align:right"><a href="https://rezait00.github.io/agent-demos/prompts/standing-rain/generations/opus-5.6-claude-code-team/standing-rain.html" target="_blank" rel="noopener noreferrer">https://rezait00.github.io/agent-demos/prompts/standing-rain/generations/opus-5.6-claude-code-team/standing-rain.html</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Deadweight</strong></td>
+<td>Switch between a pistol and a revolver in a browser physics simulation.</td>
+<td>Claude Opus 5.6</td>
+<td>@arielnathan_</td>
+<td>366</td>
+<td style="text-align:right"><a href="https://deadweight.arielnathan.com/" target="_blank" rel="noopener noreferrer">https://deadweight.arielnathan.com/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Valle Morta</strong></td>
+<td>First-person zombie survival shooter in a war-torn alpine valley, built in two days. No premade 3D assets; every visual is generated in code.</td>
+<td>Claude Fable 5.2</td>
+<td>@LexnLin</td>
+<td>324</td>
+<td style="text-align:right"><a href="https://valle-morta.vercel.app/" target="_blank" rel="noopener noreferrer">https://valle-morta.vercel.app/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Cats vs. Dogs</strong></td>
+<td>Pick a side in a multiplayer first-person shooter.</td>
+<td>Claude Opus 5.6</td>
+<td>@FaZeBloo &amp; @0xRishi</td>
+<td>317</td>
+<td style="text-align:right"><a href="https://catsvsdogs.fun" target="_blank" rel="noopener noreferrer">https://catsvsdogs.fun</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Frontline Warfare Deathmatch</strong></td>
+<td>A Call of Duty-style shooter in the browser.</td>
+<td>Claude Fable 5.2</td>
+<td>@alightinastorm</td>
+<td>162</td>
+<td style="text-align:right"><a href="https://www.spawn.co/@robot/frontline-warfare-deathmatch" target="_blank" rel="noopener noreferrer">https://www.spawn.co/@robot/frontline-warfare-deathmatch</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Fable 5.2 FPS Repro</strong></td>
+<td>Four single-file 3D FPS demos: models, sound and textures all in code; method and source open.</td>
+<td>Claude Fable 5.2</td>
+<td>@wquguru</td>
+<td>158</td>
+<td style="text-align:right"><a href="https://wquguru.github.io/fable52-fps-repro/" target="_blank" rel="noopener noreferrer">https://wquguru.github.io/fable52-fps-repro/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>High Steel</strong></td>
+<td>Destruction in 1928 New York.</td>
+<td>GPT-6.3 Astra</td>
+<td>eric provencher</td>
+<td>74</td>
+<td style="text-align:right"><a href="https://high-steel.openai.chatgpt.site" target="_blank" rel="noopener noreferrer">https://high-steel.openai.chatgpt.site</a></td>
+<td>200*</td>
+</tr>
+<tr>
+<td><strong>ASHEN VIGIL</strong></td>
+<td>A 3D survivors-like from a single message: last 5 minutes in a rainy ruined abbey with 5 weapons, 7 upgrades, 4 enemy types and a boss. About 6,900 lines of code, every visual and sound generated in code.</td>
+<td>Claude Fable 5.2</td>
+<td>@CapyCola</td>
+<td>71</td>
+<td style="text-align:right"><a href="https://claude.ai/artifact/3o9NKKmpezAFEan5SeVaxn" target="_blank" rel="noopener noreferrer">https://claude.ai/artifact/3o9NKKmpezAFEan5SeVaxn</a></td>
+<td>200†</td>
+</tr>
+<tr>
+<td><strong>Pogo Riot</strong></td>
+<td>A free-for-all FPS where you bounce on a pogo stick and aim at the same time.</td>
+<td>Claude Fable 5.2</td>
+<td>@Pumpnasterr</td>
+<td>64</td>
+<td style="text-align:right"><a href="https://www.spawn.co/@abbidabbi/pogo-riot" target="_blank" rel="noopener noreferrer">https://www.spawn.co/@abbidabbi/pogo-riot</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Ringfall</strong></td>
+<td>A Destiny-inspired FPS. Open source and remixable.</td>
+<td>Claude Fable 5.2</td>
+<td>@rehan_shei</td>
+<td>63</td>
+<td style="text-align:right"><a href="https://patch.gg/games/rehan/ringfall" target="_blank" rel="noopener noreferrer">https://patch.gg/games/rehan/ringfall</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>BLACKGLASS</strong></td>
+<td>A shooter with solo missions.</td>
+<td>GPT-6.3 Astra</td>
+<td>Oleksii Rublychan</td>
+<td>63</td>
+<td style="text-align:right"><a href="https://blackglass-operations.rationalmorel32.chatgpt.site/" target="_blank" rel="noopener noreferrer">https://blackglass-operations.rationalmorel32.chatgpt.site/</a></td>
+<td>200*</td>
+</tr>
+<tr>
+<td><strong>Shark Riders</strong></td>
+<td>A first-person shooter where you ride a great white: shoot from its back, bite, harpoon enemies and dive to hide.</td>
+<td>Claude Fable 5.2</td>
+<td>@Pumpnasterr</td>
+<td>24</td>
+<td style="text-align:right"><a href="https://www.spawn.co/@abbidabbi/shark-riders" target="_blank" rel="noopener noreferrer">https://www.spawn.co/@abbidabbi/shark-riders</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Tactical FPS</strong></td>
+<td>A first-person tactical shooter built with three.js and Blender.</td>
+<td>Claude Opus 5.6</td>
+<td>adarshzpatel</td>
+<td>21</td>
+<td style="text-align:right"><a href="https://claude.ai/artifact/f18bfe1c-1396-4355-8a8b-08ed5b9679d1" target="_blank" rel="noopener noreferrer">https://claude.ai/artifact/f18bfe1c-1396-4355-8a8b-08ed5b9679d1</a></td>
+<td>200†</td>
+</tr>
+<tr>
+<td><strong>IRONDUSK — Yard 7</strong></td>
+<td>One prompt asking for a tiny FPS level that can keep up with AAA visuals.</td>
+<td>Claude Fable 5.2</td>
+<td>@vista8</td>
+<td>20</td>
+<td style="text-align:right"><a href="https://qiaomu.t5t6.com/irondusk-yard-7/" target="_blank" rel="noopener noreferrer">https://qiaomu.t5t6.com/irondusk-yard-7/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>THRENODY</strong></td>
+<td>A survival horror game set in space, built entirely with JavaScript, CSS and HTML.</td>
+<td>Claude Opus 5.6</td>
+<td>@quimedesu</td>
+<td>7</td>
+<td style="text-align:right"><a href="https://quimmedes.github.io/threnody/" target="_blank" rel="noopener noreferrer">https://quimmedes.github.io/threnody/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Vippi</strong></td>
+<td>A COD-style shooter.</td>
+<td>Claude Fable 5.2</td>
+<td>@Shrit1401</td>
+<td>2</td>
+<td style="text-align:right"><a href="https://vippi.vercel.app/" target="_blank" rel="noopener noreferrer">https://vippi.vercel.app/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Last Watch</strong></td>
+<td>Hold a Cold War operations room through three waves of infected.</td>
+<td>GPT-6.2 Astra</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://last-watch-production.up.railway.app/" target="_blank" rel="noopener noreferrer">https://last-watch-production.up.railway.app/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Last Signal</strong></td>
+<td>A zombie FPS on a rainy Shibuya Crossing.</td>
+<td>GPT-6.3 Astra</td>
+<td>—</td>
+<td>0</td>
+<td style="text-align:right"><a href="https://last-signal-shibuya.blackabode4.chatgpt.site/" target="_blank" rel="noopener noreferrer">https://last-signal-shibuya.blackabode4.chatgpt.site/</a></td>
+<td>200*</td>
+</tr>
+<tr>
+<td><strong>CRASHTERRA: Last Survivor</strong></td>
+<td>Hold out beside the wreck of the KX-417 as waves of aliens cross the crater.</td>
+<td>GPT-6.2 Astra</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://crashterra.vercel.app/" target="_blank" rel="noopener noreferrer">https://crashterra.vercel.app/</a></td>
+<td>200</td>
+</tr>
+</tbody>
+</table></div></div>
+<hr />
+<h2>6. Snow, surf, bike, skate &amp; sports</h2>
+<div class="table-box"><p class="table-hint" aria-hidden="true">Scroll the table sideways &rarr;</p><div class="table-scroll" tabindex="0" role="region" aria-label="Data table, scrolls sideways if needed"><table>
+<thead>
+<tr>
+<th>Game</th>
+<th>What it is</th>
+<th>Model (claim)</th>
+<th>Creator</th>
+<th>Likes</th>
+<th style="text-align:right">Play link</th>
+<th>Check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>No Flat Ground</strong></td>
+<td>An urban downhill mountain-bike racing sim.</td>
+<td>GPT-6.3 Astra</td>
+<td>Jan &quot;Split&quot; Ilavsky</td>
+<td>3,678</td>
+<td style="text-align:right"><a href="https://split82.itch.io/no-flat-ground" target="_blank" rel="noopener noreferrer">https://split82.itch.io/no-flat-ground</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Late for Class</strong></td>
+<td>Skate across the University of Illinois campus before class starts and land tricks for extra points.</td>
+<td>Claude Opus 5.6</td>
+<td>@suraj3</td>
+<td>1,163</td>
+<td style="text-align:right"><a href="https://lateforclassgame.com" target="_blank" rel="noopener noreferrer">https://lateforclassgame.com</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Off the Page</strong></td>
+<td>Skate through downtown Vancouver and turn pencil sketches of its streets into reality with tricks.</td>
+<td>Claude Opus 5.6</td>
+<td>Dan Luu</td>
+<td>1,117</td>
+<td style="text-align:right"><a href="https://danluu.com/game/vancouver/" target="_blank" rel="noopener noreferrer">https://danluu.com/game/vancouver/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Rooftop Rally</strong></td>
+<td>Pickleball in Unreal Engine 5.9: characters from Tripo, the other 3D assets and the rest by Fable 5.2.</td>
+<td>Claude Fable 5.2</td>
+<td>@chongdashu</td>
+<td>1,098</td>
+<td style="text-align:right"><a href="https://wavedash.com/games/rooftop-rally" target="_blank" rel="noopener noreferrer">https://wavedash.com/games/rooftop-rally</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>WebGPU Biking</strong></td>
+<td>A WebGPU biking game, restyled by Astra.</td>
+<td>GPT-6.3 Astra</td>
+<td>Dara A.</td>
+<td>978</td>
+<td style="text-align:right"><a href="https://bike.daracloud.uk" target="_blank" rel="noopener noreferrer">https://bike.daracloud.uk</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Snowboarding Down Montreal</strong></td>
+<td>Snowboarding down Montreal.</td>
+<td>GPT-6.3 Astra</td>
+<td>Kris Lachance</td>
+<td>615</td>
+<td style="text-align:right"><a href="https://bonjour-high.vercel.app" target="_blank" rel="noopener noreferrer">https://bonjour-high.vercel.app</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Fall Line</strong></td>
+<td>A downhill mountain-bike game in three.js, playable with a keyboard; the author spent 7 days riding every build and telling Fable what felt wrong.</td>
+<td>Claude Fable 5.2</td>
+<td>@BananaOfMercy</td>
+<td>290</td>
+<td style="text-align:right"><a href="https://fallline-9zo.pages.dev/" target="_blank" rel="noopener noreferrer">https://fallline-9zo.pages.dev/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Finalissima</strong></td>
+<td>A Spain vs. Argentina World Cup final in the browser.</td>
+<td>GPT-6.3 Astra</td>
+<td>Mindblown</td>
+<td>135</td>
+<td style="text-align:right"><a href="https://mindblown.ai/games/finalissima" target="_blank" rel="noopener noreferrer">https://mindblown.ai/games/finalissima</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>KICKOFF</strong></td>
+<td>A Rocket League-style car-soccer game made with Fable 5.2 that runs in the browser; open source.</td>
+<td>Claude Fable 5.2</td>
+<td>@BlendiByl</td>
+<td>124</td>
+<td style="text-align:right"><a href="https://patch.gg/play/blendi/kickoff" target="_blank" rel="noopener noreferrer">https://patch.gg/play/blendi/kickoff</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Sleverest</strong></td>
+<td>Sled down Everest through ice tunnels and outrun an avalanche.</td>
+<td>Claude Opus 5.6</td>
+<td>@0xRhinoX</td>
+<td>116</td>
+<td style="text-align:right"><a href="https://pokeable.app/games/sleverest" target="_blank" rel="noopener noreferrer">https://pokeable.app/games/sleverest</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Bike Lisbon</strong></td>
+<td>Ride a shared bike through Lisbon's hills and race tram 28.</td>
+<td>Claude Opus 5.6</td>
+<td>@drcollect</td>
+<td>74</td>
+<td style="text-align:right"><a href="https://bike-lisbon.vercel.app/" target="_blank" rel="noopener noreferrer">https://bike-lisbon.vercel.app/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Sugar Bowl</strong></td>
+<td>Free ski or race at a resort recreated from satellite imagery and lidar elevation data.</td>
+<td>Claude Opus 5.6</td>
+<td>@samuel_spitz</td>
+<td>30</td>
+<td style="text-align:right"><a href="https://sugarbowl-resort.replit.app" target="_blank" rel="noopener noreferrer">https://sugarbowl-resort.replit.app</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>The Vast Horizon</strong></td>
+<td>A multiplayer surf game on a shared lake; type a word and the world changes.</td>
+<td>Claude Fable 5.2</td>
+<td>@OdinLovis</td>
+<td>28</td>
+<td style="text-align:right"><a href="https://the-vast-horizon.vercel.app/" target="_blank" rel="noopener noreferrer">https://the-vast-horizon.vercel.app/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Real American Football</strong></td>
+<td>A brutal Madden-style football game.</td>
+<td>GPT-6.3 Astra</td>
+<td>BT!</td>
+<td>25</td>
+<td style="text-align:right"><a href="https://www.spawn.co/@whoami/real-american-football" target="_blank" rel="noopener noreferrer">https://www.spawn.co/@whoami/real-american-football</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Pedra Branca</strong></td>
+<td>Switch between four waves, take control of the surfer or change cameras to watch a barrel ride.</td>
+<td>Claude Opus 5.6</td>
+<td>@qingzhoucloud</td>
+<td>24</td>
+<td style="text-align:right"><a href="https://pedra-branca-vercel-seven.vercel.app/" target="_blank" rel="noopener noreferrer">https://pedra-branca-vercel-seven.vercel.app/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Petrichor</strong></td>
+<td>Follow a mountain bike down a muddy trail. Press and hold to freeze the rain in midair.</td>
+<td>Claude Opus 5.6</td>
+<td>@SammmAing</td>
+<td>16</td>
+<td style="text-align:right"><a href="https://sam1983aing.github.io/opus-5-6-vs-astra-6-3/heroes/petrichor/Petrichor.html" target="_blank" rel="noopener noreferrer">https://sam1983aing.github.io/opus-5-6-vs-astra-6-3/heroes/petrichor/Petrichor.html</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Düferlante</strong></td>
+<td>Pull off surfing tricks in two minutes and finish on a giant wave.</td>
+<td>Claude Opus 5.6</td>
+<td>@freudix_</td>
+<td>6</td>
+<td style="text-align:right"><a href="https://deferlante.pages.dev" target="_blank" rel="noopener noreferrer">https://deferlante.pages.dev</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Whiteout</strong></td>
+<td>Outrun the mountain.</td>
+<td>GPT-6.3 Astra</td>
+<td>Sola Awodiya</td>
+<td>5</td>
+<td style="text-align:right"><a href="https://whiteout.sholzie.chatgpt.site/" target="_blank" rel="noopener noreferrer">https://whiteout.sholzie.chatgpt.site/</a></td>
+<td>200*</td>
+</tr>
+<tr>
+<td><strong>Sunwind</strong></td>
+<td>Pedal a vintage bicycle across the sunflower hills of Aurelia Valley.</td>
+<td>GPT-6.3 Astra</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/" target="_blank" rel="noopener noreferrer">https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/</a></td>
+<td>200*</td>
+</tr>
+<tr>
+<td><strong>CHAMONIX // MONT BLANC FREERIDE</strong></td>
+<td>Drop into the Vallée Blanche.</td>
+<td>Gemini 4 Neon</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://techkwon.github.io/neon-webgl-rematch/runs/ski/neon/" target="_blank" rel="noopener noreferrer">https://techkwon.github.io/neon-webgl-rematch/runs/ski/neon/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Crestline Powder</strong></td>
+<td>Ski down Mount Alabaster, threading slalom gates and taking jumps.</td>
+<td>Gemini 4 Neon</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://demo.vibefather.ai/3c8995ab-63b5-4bdc-83db-ffca59a27223/index.html" target="_blank" rel="noopener noreferrer">https://demo.vibefather.ai/3c8995ab-63b5-4bdc-83db-ffca59a27223/index.html</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Montréal</strong></td>
+<td>Race two rivals through 12 gates on a 750-metre alpine descent.</td>
+<td>GPT-6.2 Astra</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://madebysourasith-sudo.github.io/montreal-ski/" target="_blank" rel="noopener noreferrer">https://madebysourasith-sudo.github.io/montreal-ski/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>NOVA Football 26</strong></td>
+<td>Split the defence with a through ball.</td>
+<td>GPT-6.2 Astra</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://coco3271.github.io/nova-football-26/" target="_blank" rel="noopener noreferrer">https://coco3271.github.io/nova-football-26/</a></td>
+<td>200</td>
+</tr>
+</tbody>
+</table></div></div>
+<hr />
+<h2>7. Other models: Gemini, Kimi, GLM, MiniMax, StepFun</h2>
+<p>The big four galleries above are dominated by Claude and GPT builds. To check whether &quot;realistic browser games&quot; is a Claude/GPT-only phenomenon, I pulled 26 model pages from vibegamer.io (Gemini 4 Carbon / Argon / Hydrogen, Gemini Neon, Kimi K3.1, GLM-5.4, MiniMax M4, Grok, StepFun Step 5, Claude Sonnet 5.6, DeepSeek and others). Realistic 3D builds exist there too. Every link below returned HTTP 200 on 23 Dec 2026.</p>
+<div class="table-box"><p class="table-hint" aria-hidden="true">Scroll the table sideways &rarr;</p><div class="table-scroll" tabindex="0" role="region" aria-label="Data table, scrolls sideways if needed"><table>
+<thead>
+<tr>
+<th>Game</th>
+<th>What it is</th>
+<th>Model (vibegamer listing)</th>
+<th>Play link</th>
+<th style="text-align:right">Check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>8848</strong></td>
+<td>Climb Everest, then paraglide 8,848 m back down: a survival game built on real mountain data.</td>
+<td>Gemini Neon</td>
+<td><a href="https://everest.pplx.app" target="_blank" rel="noopener noreferrer">https://everest.pplx.app</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Aphelion Station</strong></td>
+<td>Fight armed guards through a space station and out onto its open decks.</td>
+<td>Gemini Neon</td>
+<td><a href="https://aphelion.pplx.app" target="_blank" rel="noopener noreferrer">https://aphelion.pplx.app</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Pelican Campus Quest</strong></td>
+<td>Google's Gemini 4 Carbon demo: ride a bike as a pelican around an open-world 3D campus. Opens in Google AI Studio and redirects to Google sign-in.</td>
+<td>Gemini 4 Carbon</td>
+<td><a href="https://aistudio.google.com/apps/bundled/pelican-campus-quest?showPreview=true&amp;showAssistant=true&amp;fullscreenApplet=true" target="_blank" rel="noopener noreferrer">https://aistudio.google.com/apps/bundled/pelican-campus-quest?showPreview=true&amp;showAssistant=true&amp;fullscreenApplet=true</a></td>
+<td style="text-align:right">200‡</td>
+</tr>
+<tr>
+<td><strong>Desk Racer</strong></td>
+<td>Google's Gemini 4 Argon demo: race a tiny kart on a track that winds across a real desk. Opens in Google AI Studio and redirects to Google sign-in.</td>
+<td>Gemini 4 Argon</td>
+<td><a href="https://aistudio.google.com/apps/bundled/desk-racer?showPreview=true&amp;showAssistant=true&amp;fullscreenApplet=true" target="_blank" rel="noopener noreferrer">https://aistudio.google.com/apps/bundled/desk-racer?showPreview=true&amp;showAssistant=true&amp;fullscreenApplet=true</a></td>
+<td style="text-align:right">200‡</td>
+</tr>
+<tr>
+<td><strong>Jeep Rally</strong></td>
+<td>Race a red jeep down a 1,683-metre dirt course, in WebGPU.</td>
+<td>GLM-5.4</td>
+<td><a href="https://evalmap.ai/jeep/glm54-high/" target="_blank" rel="noopener noreferrer">https://evalmap.ai/jeep/glm54-high/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Monsoon Rally: SS4 Mistvale Estate</strong></td>
+<td>Drive a boxy rally car flat out down a rain-soaked 2.6 km gravel stage.</td>
+<td>MiniMax M4</td>
+<td><a href="https://moh4696.github.io/monsoon-rally/" target="_blank" rel="noopener noreferrer">https://moh4696.github.io/monsoon-rally/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Nysa 522</strong></td>
+<td>Chase your best lap or pick up passengers in a Nysa van at dusk.</td>
+<td>MiniMax M4</td>
+<td><a href="https://gransoftware.de/games/nysa-522/" target="_blank" rel="noopener noreferrer">https://gransoftware.de/games/nysa-522/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>the water road</strong></td>
+<td>Follow a stone aqueduct by bicycle, then turn off the trail to explore the lakeside grass.</td>
+<td>MiniMax M4</td>
+<td><a href="https://bike-road.apps.siddz.com/" target="_blank" rel="noopener noreferrer">https://bike-road.apps.siddz.com/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>VibeSail</strong></td>
+<td>Trim your sail to catch the wind, then take the helm in the daily race.</td>
+<td>MiniMax M4</td>
+<td><a href="https://vibesail.com/" target="_blank" rel="noopener noreferrer">https://vibesail.com/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>GINZAN — Snow Town at Night</strong></td>
+<td>Follow the river past glowing inns to a snowy open-air bath.</td>
+<td>MiniMax M4</td>
+<td><a href="https://meek-squirrel-7afdd1.netlify.app/" target="_blank" rel="noopener noreferrer">https://meek-squirrel-7afdd1.netlify.app/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Grand Prix del Sole</strong></td>
+<td>Start fourth, beat five rivals: three laps of wheel-to-wheel racing.</td>
+<td>StepFun Step 5</td>
+<td><a href="https://f1gp-alpha.vercel.app/" target="_blank" rel="noopener noreferrer">https://f1gp-alpha.vercel.app/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Cloud Valley Railway</strong></td>
+<td>Work the switches and signals of a miniature railway to guide two trains safely through.</td>
+<td>Kimi K3.1</td>
+<td><a href="https://hbjyqga2sm3uo.ok.kimi.link" target="_blank" rel="noopener noreferrer">https://hbjyqga2sm3uo.ok.kimi.link</a></td>
+<td style="text-align:right">200</td>
+</tr>
+<tr>
+<td><strong>Tramline Stories</strong></td>
+<td>Drive a parcel van through a harbor town.</td>
+<td>Kimi K3.1</td>
+<td><a href="https://6bzysssnzdvx2.ok.kimi.link/" target="_blank" rel="noopener noreferrer">https://6bzysssnzdvx2.ok.kimi.link/</a></td>
+<td style="text-align:right">200</td>
+</tr>
+</tbody>
+</table></div></div>
+<p>The same model pages list more builds from Grok (e.g. <em>Thrusty Car</em>, a Flappy Bird-style roadster), Claude Sonnet 5.6 (four games: <em>Tiforia Daily</em>, <em>Tidebreaker</em>, <em>Brick Flag</em>, <em>Ridgewatch</em>) and DeepSeek (one game, <em>Ash House</em>, a card game); I did not re-check those URLs, and their descriptions are less clearly &quot;realistic 3D&quot; than the ones above.</p>
+<hr />
+<h2>8. GPT-Ada: the two Unreal Engine games (download-only)</h2>
+<p>On <strong>21 Dec 2026</strong> OpenAI announced GPT-Ada together with two games built in <strong>Unreal Engine</strong> — <em>CRITTERZ</em> and <em>Bite Size Town</em> — as part of a &quot;Voyager&quot; program. These are <strong>not browser games</strong>: they are Windows/Mac downloads of roughly 1.7–3.9 GB. The announcement page and all four download URLs answered HTTP 200 (HEAD) on 23 Dec 2026.</p>
+<ul>
+<li>Announcement: <a href="https://openai.com/index/next-generation-game-development/" target="_blank" rel="noopener noreferrer">https://openai.com/index/next-generation-game-development/</a></li>
+<li>CRITTERZ — Windows: <a href="https://cdn.openai.com/ctf-cdn/4bcd248e-1cd1-484b-89e8-189a00488009/CRITTERZ-Windows.zip" target="_blank" rel="noopener noreferrer">https://cdn.openai.com/ctf-cdn/4bcd248e-1cd1-484b-89e8-189a00488009/CRITTERZ-Windows.zip</a> (200, 1,719,475,793 bytes)</li>
+<li>CRITTERZ — Mac: <a href="https://cdn.openai.com/ctf-cdn/17bce258-4161-41af-982f-6ce1a4db4be9/CRITTERZ-Mac.zip" target="_blank" rel="noopener noreferrer">https://cdn.openai.com/ctf-cdn/17bce258-4161-41af-982f-6ce1a4db4be9/CRITTERZ-Mac.zip</a> (200, 1,896,516,282 bytes)</li>
+<li>Bite Size Town — Windows: <a href="https://cdn.openai.com/ctf-cdn/dec81af5-763b-489e-a0b1-2c1c7947c407/Bite-Size-Town-Windows.zip" target="_blank" rel="noopener noreferrer">https://cdn.openai.com/ctf-cdn/dec81af5-763b-489e-a0b1-2c1c7947c407/Bite-Size-Town-Windows.zip</a> (200, 3,869,224,161 bytes)</li>
+<li>Bite Size Town — Mac: <a href="https://cdn.openai.com/ctf-cdn/4a172efc-478c-48d4-ba3b-7f69664f7ba0/Bite-Size-Town-Mac.zip" target="_blank" rel="noopener noreferrer">https://cdn.openai.com/ctf-cdn/4a172efc-478c-48d4-ba3b-7f69664f7ba0/Bite-Size-Town-Mac.zip</a> (200, 3,818,013,288 bytes)</li>
+</ul>
+<p>I did not download or run either build; only the URLs were checked. vibegamer.io also has a write-up: <a href="https://vibegamer.io/blog/openai-gpt-ada-games-critterz-bite-size-town" target="_blank" rel="noopener noreferrer">https://vibegamer.io/blog/openai-gpt-ada-games-critterz-bite-size-town</a></p>
+<hr />
+<h2>9. Also verified — stylised, fantasy or arcade (not counted as realistic)</h2>
+<p>These returned HTTP 200 too and several are the most-liked builds of the whole scrape, but they aim at a painted, hand-drawn, fantasy or arcade look rather than realism. Listed so you can judge for yourself.</p>
+<div class="table-box"><p class="table-hint" aria-hidden="true">Scroll the table sideways &rarr;</p><div class="table-scroll" tabindex="0" role="region" aria-label="Data table, scrolls sideways if needed"><table>
+<thead>
+<tr>
+<th>Game</th>
+<th>What it is</th>
+<th>Model (claim)</th>
+<th>Creator</th>
+<th>Likes</th>
+<th style="text-align:right">Play link</th>
+<th>Check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Starry Nightrider</strong></td>
+<td>Van Gogh riding through his Starry Night, as a game. (BeatAPI attributes it to Fable 5.2; the live page title now reads &quot;Astra 6.3&quot;.)</td>
+<td>Claude Fable 5.2</td>
+<td>@ebbyamir</td>
+<td>17,949</td>
+<td style="text-align:right"><a href="https://starrynightrider.com" target="_blank" rel="noopener noreferrer">https://starrynightrider.com</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Oil Paint</strong></td>
+<td>Every frame is about 1.5 million brush strokes, running at 200 fps in a browser tab; made in under an hour, open source.</td>
+<td>Claude Fable 5.2</td>
+<td>@BlendiByl</td>
+<td>8,021</td>
+<td style="text-align:right"><a href="https://patch.gg/blendi/oil-paint" target="_blank" rel="noopener noreferrer">https://patch.gg/blendi/oil-paint</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Slopwater</strong></td>
+<td>Play the Opus 5.6 edition in the browser and watch the trailer recorded in the same build.</td>
+<td>Claude Opus 5.6</td>
+<td>theo</td>
+<td>4,004</td>
+<td style="text-align:right"><a href="https://games.tslop.org/slopwater-opus/" target="_blank" rel="noopener noreferrer">https://games.tslop.org/slopwater-opus/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Brushwild</strong></td>
+<td>A procedural open-world action RPG in a single ~300 kB HTML file; every pixel drawn by shaders in a pen-and-coloured-pencil style.</td>
+<td>Claude Fable 5.2</td>
+<td>@kevin_t_ngo</td>
+<td>2,697</td>
+<td style="text-align:right"><a href="https://kevintngo.github.io/procedural-rpg/" target="_blank" rel="noopener noreferrer">https://kevintngo.github.io/procedural-rpg/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Portals: Endless Worlds</strong></td>
+<td>25,000 agents built 450+ code-only 3D worlds inspired by books, art and places, linked by portals you drift through.</td>
+<td>Claude Fable 5.2</td>
+<td>@emollick</td>
+<td>1,934</td>
+<td style="text-align:right"><a href="https://portals-endless-worlds.netlify.app/" target="_blank" rel="noopener noreferrer">https://portals-endless-worlds.netlify.app/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Little City</strong></td>
+<td>A hand-drawn sandbox city builder inspired by Townscaper: place a few blocks and watch them turn into a town.</td>
+<td>Claude Fable 5.2</td>
+<td>@sprezzyyy</td>
+<td>1,024</td>
+<td style="text-align:right"><a href="https://littlecity.io" target="_blank" rel="noopener noreferrer">https://littlecity.io</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>SFO Stands Up</strong></td>
+<td>Watch San Francisco's airport terminals assemble into a giant robot and stomp across the airfield.</td>
+<td>Claude Opus 5.6</td>
+<td>@simonw</td>
+<td>678</td>
+<td style="text-align:right"><a href="https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html" target="_blank" rel="noopener noreferrer">https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Three Games (Saltline · The Clockmaker's Heart · Tidewright)</strong></td>
+<td>Signed by Felix Rieseberg: &quot;All games made with Claude Fable 5.2. First drafts, no human feedback.&quot;</td>
+<td>Claude Fable 5.2</td>
+<td>@felixrieseberg</td>
+<td>801</td>
+<td style="text-align:right"><a href="https://claude.ai/artifact/MXxb36zKgN261ckbGhmNin" target="_blank" rel="noopener noreferrer">https://claude.ai/artifact/MXxb36zKgN261ckbGhmNin</a></td>
+<td>200†</td>
+</tr>
+<tr>
+<td><strong>The World of Hoodcraft</strong></td>
+<td>World of Warcraft meets GTA in the browser: hijack wagons, hit 5-star heat until battlemages turn you into a sheep; 6,000 networked NPCs, multiplayer with open PvP.</td>
+<td>Claude Fable 5.2</td>
+<td>@Izkimar</td>
+<td>470</td>
+<td style="text-align:right"><a href="https://www.spawn.co/@izkimar/the-world-of-hoodcraft" target="_blank" rel="noopener noreferrer">https://www.spawn.co/@izkimar/the-world-of-hoodcraft</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>OVERDEEP</strong></td>
+<td>Repair the machine that keeps an ocean suspended in the sky above an alien planet.</td>
+<td>Claude Opus 5.6</td>
+<td>SnooptyX</td>
+<td>410</td>
+<td style="text-align:right"><a href="https://playoverdeep.pages.dev" target="_blank" rel="noopener noreferrer">https://playoverdeep.pages.dev</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Cloud Stunt 3D</strong></td>
+<td>Generated in 30 minutes; an optimized &quot;golden&quot; version is linked too.</td>
+<td>Claude Fable 5.2</td>
+<td>@jev_chat</td>
+<td>328</td>
+<td style="text-align:right"><a href="https://finderchangchang.github.io/cloud-stunt-3d/" target="_blank" rel="noopener noreferrer">https://finderchangchang.github.io/cloud-stunt-3d/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Hogwarts Royale</strong></td>
+<td>&quot;Create a mashup of Harry Potter and Fortnite&quot;: a playable battle royale.</td>
+<td>Claude Fable 5.2</td>
+<td>@mattshumer_</td>
+<td>311</td>
+<td style="text-align:right"><a href="https://www.spawn.co/@mattshumer/hogwarts-royale" target="_blank" rel="noopener noreferrer">https://www.spawn.co/@mattshumer/hogwarts-royale</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Unsung Vale</strong></td>
+<td>A third-person open-world RPG demo. No assets: everything on screen is made with code.</td>
+<td>Claude Fable 5.2</td>
+<td>@LexnLin</td>
+<td>303</td>
+<td style="text-align:right"><a href="https://unsung-vale.vercel.app/" target="_blank" rel="noopener noreferrer">https://unsung-vale.vercel.app/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Last Drop</strong></td>
+<td>Pull back and release to fling the last drop of blood at three bosses.</td>
+<td>Claude Opus 5.6</td>
+<td>@rohit3a</td>
+<td>131</td>
+<td style="text-align:right"><a href="https://krnl.studio/games/last-drop/" target="_blank" rel="noopener noreferrer">https://krnl.studio/games/last-drop/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Black Ice</strong></td>
+<td>Follow an aurora fox through a snowy village, build a snowman and sweep the frozen lake to bring back the sun.</td>
+<td>Claude Opus 5.6</td>
+<td>@flxrnc</td>
+<td>110</td>
+<td style="text-align:right"><a href="https://flxrnc.github.io/black-ice/" target="_blank" rel="noopener noreferrer">https://flxrnc.github.io/black-ice/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>The Waking River</strong></td>
+<td>One prompt and a few follow-ups: five sleeping worlds that wake as you sail through, with a score made from code.</td>
+<td>Claude Fable 5.2</td>
+<td>@flxrnc</td>
+<td>95</td>
+<td style="text-align:right"><a href="https://rivergame-kappa.vercel.app/" target="_blank" rel="noopener noreferrer">https://rivergame-kappa.vercel.app/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Soulgate</strong></td>
+<td>Explore an open world in your browser with other players, tackle dungeons and raids, or face off in PvP.</td>
+<td>Claude Opus 5.6</td>
+<td>@Izkimar</td>
+<td>95</td>
+<td style="text-align:right"><a href="https://www.spawn.co/@izkimar/soulgate" target="_blank" rel="noopener noreferrer">https://www.spawn.co/@izkimar/soulgate</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Sorato</strong></td>
+<td>Fly over a cut-paper map of Hakodate and collect stamps at eight landmarks.</td>
+<td>Claude Opus 5.6</td>
+<td>@aikautau</td>
+<td>16</td>
+<td style="text-align:right"><a href="https://aikautau.work/labs/sorato/play/#city=hakodate-goryokaku&amp;kirie=191" target="_blank" rel="noopener noreferrer">https://aikautau.work/labs/sorato/play/#city=hakodate-goryokaku&amp;kirie=191</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Wandering House</strong></td>
+<td>Pilot a four-legged mechanical cottage across rolling valleys and stroll its cozy moving interior.</td>
+<td>GPT-6.3 Astra</td>
+<td>Blendi</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://patch.gg/blendi/the-wandering-house" target="_blank" rel="noopener noreferrer">https://patch.gg/blendi/the-wandering-house</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>OpenShanshui</strong></td>
+<td>Fly freely through 570 3D Chinese ink-wash mountain peaks above a sea of clouds.</td>
+<td>GPT-6.3 Astra</td>
+<td>Flowith</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://flowith-ai.github.io/OpenShanshui/examples/web/" target="_blank" rel="noopener noreferrer">https://flowith-ai.github.io/OpenShanshui/examples/web/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Blacktide</strong></td>
+<td>Captain a black-sailed pirate galleon in a 3D naval cannon duel.</td>
+<td>GPT-6.3 Astra</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://blacktide.ododo1981.chatgpt.site/" target="_blank" rel="noopener noreferrer">https://blacktide.ododo1981.chatgpt.site/</a></td>
+<td>200*</td>
+</tr>
+<tr>
+<td><strong>Vespers of the Drowned</strong></td>
+<td>Guide a red-cloaked knight across a flooded gothic cathedral.</td>
+<td>GPT-6.3 Astra</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://vespers-requiem.tokengremlin.chatgpt.site/" target="_blank" rel="noopener noreferrer">https://vespers-requiem.tokengremlin.chatgpt.site/</a></td>
+<td>200*</td>
+</tr>
+<tr>
+<td><strong>Duskward: Cinder Warden</strong></td>
+<td>Duel an armored molten-hammer boss in a 3D Three.js arena with dual-weapon combat.</td>
+<td>GPT-6.3 Astra</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://playduskward.com/" target="_blank" rel="noopener noreferrer">https://playduskward.com/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Stay Tuned</strong></td>
+<td>A Backrooms horror game.</td>
+<td>GPT-6.3 Astra</td>
+<td>Kevin Ngo</td>
+<td>142</td>
+<td style="text-align:right"><a href="https://kevintngo.github.io/stay-tuned/" target="_blank" rel="noopener noreferrer">https://kevintngo.github.io/stay-tuned/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Miniature Adventure</strong></td>
+<td>Ride a snail through a garden where a single leaf can carry you across the pond.</td>
+<td>GPT-6.2 Astra</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://www.playminiature3d.com/" target="_blank" rel="noopener noreferrer">https://www.playminiature3d.com/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Tide Atlas</strong></td>
+<td>Draw a constellation on the mirror sea.</td>
+<td>GPT-6.2 Astra</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://tide-atlas-six.vercel.app/" target="_blank" rel="noopener noreferrer">https://tide-atlas-six.vercel.app/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Saltwake — The Drowned Abbey</strong></td>
+<td>Sound your tuning fork through a flooded abbey.</td>
+<td>GPT-6.2 Astra</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://chojondocho.github.io/single-html-game-bench/codex-gpt-6-2-astra-max.html" target="_blank" rel="noopener noreferrer">https://chojondocho.github.io/single-html-game-bench/codex-gpt-6-2-astra-max.html</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>NEON SCRAMBLE</strong></td>
+<td>Google's Gemini 4 Neon demo: race Pegman through Tokyo's Shibuya Scramble Crossing.</td>
+<td>Gemini 4 Neon</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://neon-scramble.ai.studio/" target="_blank" rel="noopener noreferrer">https://neon-scramble.ai.studio/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Snowbrawl</strong></td>
+<td>Build a backyard snow fort of walls, snowman decoys, log traps and catapults.</td>
+<td>Gemini 4 Neon</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://snowbrawl.vercel.app/" target="_blank" rel="noopener noreferrer">https://snowbrawl.vercel.app/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Star-Cat Skatepark</strong></td>
+<td>Skate a cel-shaded rooftop park in the clouds as a fluffy purple cat.</td>
+<td>Gemini 4 Neon</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://fanhhh1103.github.io/star-cat-skatepark/" target="_blank" rel="noopener noreferrer">https://fanhhh1103.github.io/star-cat-skatepark/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Sumi Gai</strong></td>
+<td>Solve a murder among the 16 bars of Shinjuku's Golden Gai.</td>
+<td>Gemini 4 Neon</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://sumi-gai.vercel.app/" target="_blank" rel="noopener noreferrer">https://sumi-gai.vercel.app/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Mind the Gap</strong></td>
+<td>Find the way out of a London Underground station that keeps looping after the last train.</td>
+<td>Gemini 4 Neon</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://waitlens.github.io/mind-the-gap-gemini/" target="_blank" rel="noopener noreferrer">https://waitlens.github.io/mind-the-gap-gemini/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>Citadel Breeze</strong></td>
+<td>Ride beneath the white citadel, alone or in a pack.</td>
+<td>Gemini 4 Neon</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://feeling-free.wasmer.app/" target="_blank" rel="noopener noreferrer">https://feeling-free.wasmer.app/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>EasyGolf 3D</strong></td>
+<td>A 3D golf game (listed on vibegamer's Gemini Neon page).</td>
+<td>Gemini Neon</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://www.easygolf3d.com/" target="_blank" rel="noopener noreferrer">https://www.easygolf3d.com/</a></td>
+<td>200</td>
+</tr>
+<tr>
+<td><strong>TUBE RUSH</strong></td>
+<td>Ride a snow tube 2.2 km down a snowy mountain, dodging firs.</td>
+<td>GLM-5.4</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right"><a href="https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/1-sled/glm/" target="_blank" rel="noopener noreferrer">https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/1-sled/glm/</a></td>
+<td>200</td>
+</tr>
+</tbody>
+</table></div></div>
+<hr />
+<h2>10. Watch-only: video demos with no public playable build</h2>
+<p>These are the clips that get shared as &quot;AI made a realistic game&quot;, including the three you started with. They are watch-only: the gallery or post links a video (or, for <em>The Tea Ride</em>, a watchable film), not a game you can open and play.</p>
+<div class="table-box"><p class="table-hint" aria-hidden="true">Scroll the table sideways &rarr;</p><div class="table-scroll" tabindex="0" role="region" aria-label="Data table, scrolls sideways if needed"><table>
+<thead>
+<tr>
+<th>Clip / demo</th>
+<th>What it shows</th>
+<th>Creator</th>
+<th style="text-align:right">Likes</th>
+<th>Link</th>
+<th>Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Surfing clip</strong></td>
+<td>A surfing clip — the one you had first.</td>
+<td>Leo_Elory</td>
+<td style="text-align:right">—</td>
+<td><a href="https://x.com/Leo_Elory/status/2135137966590984366" target="_blank" rel="noopener noreferrer">https://x.com/Leo_Elory/status/2135137966590984366</a></td>
+<td>X post, 56 s video</td>
+</tr>
+<tr>
+<td><strong>A racing simulation coded from a single prompt</strong></td>
+<td>The racing-sim clip you had earlier.</td>
+<td>@alexalbert__</td>
+<td style="text-align:right">9,346</td>
+<td><a href="https://x.com/alexalbert__/status/2135115179168072052" target="_blank" rel="noopener noreferrer">https://x.com/alexalbert__/status/2135115179168072052</a></td>
+<td>X post, ~30 s video</td>
+</tr>
+<tr>
+<td><strong>The Tea Ride</strong></td>
+<td>&quot;An 81.6 s film in one HTML file where one score drives both the synth and the picture. Pure three.js, every mesh, texture and note is code, zero assets.&quot; Watchable, not a game.</td>
+<td>ChetasLua</td>
+<td style="text-align:right">5,753</td>
+<td>Repo: <a href="https://github.com/ChetasLua/the-tea-ride" target="_blank" rel="noopener noreferrer">https://github.com/ChetasLua/the-tea-ride</a> · Post: <a href="https://x.com/chetaslua/status/2125253343480275008" target="_blank" rel="noopener noreferrer">https://x.com/chetaslua/status/2125253343480275008</a></td>
+<td>open-source film (repo 200)</td>
+</tr>
+<tr>
+<td><strong>A big-wave surfing game built in one hour</strong></td>
+<td>Big-wave surfing game demo, shown as video.</td>
+<td>@nikosolenne</td>
+<td style="text-align:right">4,244</td>
+<td><a href="https://x.com/nikosolenne/status/2135162828592189906" target="_blank" rel="noopener noreferrer">https://x.com/nikosolenne/status/2135162828592189906</a></td>
+<td>Opus 5.6 video demo</td>
+</tr>
+<tr>
+<td><strong>500 cities inside nested snow globes</strong></td>
+<td>500 real cities packed into nested snow globes.</td>
+<td>@edwinarbus</td>
+<td style="text-align:right">3,331</td>
+<td><a href="https://x.com/edwinarbus/status/2135116148907888835" target="_blank" rel="noopener noreferrer">https://x.com/edwinarbus/status/2135116148907888835</a></td>
+<td>Opus 5.6 video demo</td>
+</tr>
+<tr>
+<td><strong>World of Claudecraft</strong></td>
+<td>An overnight game experiment.</td>
+<td>@MrAndy</td>
+<td style="text-align:right">2,242</td>
+<td><a href="https://x.com/MrAndy/status/2135294806850961468" target="_blank" rel="noopener noreferrer">https://x.com/MrAndy/status/2135294806850961468</a></td>
+<td>Opus 5.6 video demo</td>
+</tr>
+<tr>
+<td><strong>Digital animation driven by the motion of physical objects</strong></td>
+<td>Code animation driven by real-world motion capture of objects.</td>
+<td>@AmirMushich</td>
+<td style="text-align:right">5,766</td>
+<td><a href="https://x.com/AmirMushich/status/2135153900714160129" target="_blank" rel="noopener noreferrer">https://x.com/AmirMushich/status/2135153900714160129</a></td>
+<td>Opus 5.6 video demo</td>
+</tr>
+<tr>
+<td><strong>A falcon's dive in first person</strong></td>
+<td>First-person falcon dive built with Three.js.</td>
+<td>@camperaigg</td>
+<td style="text-align:right">1,111</td>
+<td><a href="https://x.com/camperaigg/status/2135112396972949754" target="_blank" rel="noopener noreferrer">https://x.com/camperaigg/status/2135112396972949754</a></td>
+<td>Opus 5.6 video demo</td>
+</tr>
+<tr>
+<td><strong>THE PORTAL</strong></td>
+<td>Built entirely in code in 30 minutes.</td>
+<td>@Octoberry</td>
+<td style="text-align:right">815</td>
+<td><a href="https://x.com/Octoberry/status/2130303642154549535" target="_blank" rel="noopener noreferrer">https://x.com/Octoberry/status/2130303642154549535</a></td>
+<td>Opus 5.6 video demo</td>
+</tr>
+<tr>
+<td><strong>New York driving game in a single file</strong></td>
+<td>A New York driving game in 75,000 lines of C++.</td>
+<td>@bijanbowen</td>
+<td style="text-align:right">784</td>
+<td><a href="https://x.com/bijanbowen/status/2135418218961354909" target="_blank" rel="noopener noreferrer">https://x.com/bijanbowen/status/2135418218961354909</a></td>
+<td>Opus 5.6 video demo</td>
+</tr>
+<tr>
+<td><strong>Three game demos</strong></td>
+<td>Air combat, a first-person shooter and a medieval city.</td>
+<td>@kimmonismus</td>
+<td style="text-align:right">723</td>
+<td><a href="https://x.com/kimmonismus/status/2135440855800467541" target="_blank" rel="noopener noreferrer">https://x.com/kimmonismus/status/2135440855800467541</a></td>
+<td>Opus 5.6 video demo</td>
+</tr>
+<tr>
+<td><strong>A fully interactive 3D scene in 17 minutes</strong></td>
+<td>Timelapse build of a 3D scene.</td>
+<td>@pr0mptcat</td>
+<td style="text-align:right">644</td>
+<td><a href="https://x.com/pr0mptcat/status/2125301257439170740" target="_blank" rel="noopener noreferrer">https://x.com/pr0mptcat/status/2125301257439170740</a></td>
+<td>video</td>
+</tr>
+<tr>
+<td><strong>An FPS in three.js, built in 3 hours</strong></td>
+<td>Three.js FPS timelapse.</td>
+<td>@RezAIT00</td>
+<td style="text-align:right">425</td>
+<td><a href="https://x.com/RezAIT00/status/2125368341002924390" target="_blank" rel="noopener noreferrer">https://x.com/RezAIT00/status/2125368341002924390</a></td>
+<td>video</td>
+</tr>
+<tr>
+<td><strong>A path tracer and synthesized audio without a 3D engine</strong></td>
+<td>Path tracer + synthesized audio in 14 hours.</td>
+<td>@Jimosax</td>
+<td style="text-align:right">336</td>
+<td><a href="https://x.com/Jimosax/status/2130502729143587229" target="_blank" rel="noopener noreferrer">https://x.com/Jimosax/status/2130502729143587229</a></td>
+<td>video</td>
+</tr>
+</tbody>
+</table></div></div>
+<p>awesome-opus-5.6 labels 25 of its 156 works as <strong>video-only</strong>; the table above lists the ones closest to realistic games/simulation (each post URL was among the gallery's entries and returned 200 to a request; the X page shows the post, not necessarily a playable build).</p>
+<hr />
+<h2>11. Galleries, failed links and method</h2>
+<h3>Source galleries (all 200 on 23 Dec 2026)</h3>
+<div class="table-box"><p class="table-hint" aria-hidden="true">Scroll the table sideways &rarr;</p><div class="table-scroll" tabindex="0" role="region" aria-label="Data table, scrolls sideways if needed"><table>
+<thead>
+<tr>
+<th>Gallery</th>
+<th>Link</th>
+<th>What's there</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AgentPlugins — AI Games</td>
+<td><a href="https://agentplugins.pro/ai-games/" target="_blank" rel="noopener noreferrer">https://agentplugins.pro/ai-games/</a></td>
+<td>332 playable cards, all GPT-6.3 Astra in this scrape; 68 game pages were fetched for this report</td>
+</tr>
+<tr>
+<td>BeatAPI — awesome-ai-games</td>
+<td><a href="https://github.com/BeatAPI/awesome-ai-games" target="_blank" rel="noopener noreferrer">https://github.com/BeatAPI/awesome-ai-games</a></td>
+<td>277 playable games in <code>data/games.json</code> (Fable 5.2 = 126, GPT-6 Astra = 83, Gemini 4 Neon = 19, Opus 5.5 = 16, GPT-6.2 Astra = 15, others)</td>
+</tr>
+<tr>
+<td>awesome-opus-5.6</td>
+<td><a href="https://github.com/fengyiqicoder/awesome-opus-5.6" target="_blank" rel="noopener noreferrer">https://github.com/fengyiqicoder/awesome-opus-5.6</a></td>
+<td>131 live Opus 5.6 works (62 games, 32 3D worlds, …) + 25 video demos, updated every 12 hours</td>
+</tr>
+<tr>
+<td>VibeGamer</td>
+<td><a href="https://vibegamer.io/" target="_blank" rel="noopener noreferrer">https://vibegamer.io/</a></td>
+<td>Model and blog pages (Gemini 4 Neon, GPT-6.2 / 6.3, Fable 5.2, GPT-Ada, Kimi, GLM, MiniMax, Grok, StepFun, Sonnet 5.6, DeepSeek)</td>
+</tr>
+<tr>
+<td>GameSlop — GPT-6.3 Astra</td>
+<td><a href="https://gameslop.live/gpt-6-3-astra-games" target="_blank" rel="noopener noreferrer">https://gameslop.live/gpt-6-3-astra-games</a></td>
+<td>Page title claims &quot;277 Playable Demos (Dec 2026)&quot;; not re-checked link by link</td>
+</tr>
+<tr>
+<td>AgentBattle</td>
+<td><a href="https://agentbattle.dev/" target="_blank" rel="noopener noreferrer">https://agentbattle.dev/</a></td>
+<td>Model-vs-model arena; match pages (e.g. <code>/match/33-tornado-over-the-farm</code>) are individual rounds</td>
+</tr>
+<tr>
+<td>patch.gg</td>
+<td><a href="https://patch.gg/" target="_blank" rel="noopener noreferrer">https://patch.gg/</a></td>
+<td>Hosts a large share of the Fable 5.2 / Opus builds above</td>
+</tr>
+</tbody>
+</table></div></div>
+<h3>Links that failed on 23 Dec 2026 (named, not hidden)</h3>
+<div class="table-box"><p class="table-hint" aria-hidden="true">Scroll the table sideways &rarr;</p><div class="table-scroll" tabindex="0" role="region" aria-label="Data table, scrolls sideways if needed"><table>
+<thead>
+<tr>
+<th>Game</th>
+<th>Model (claim)</th>
+<th>URL</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gilt &amp; Gutter (@kevin_t_ngo, 333 likes)</td>
+<td>Claude Fable 5.2</td>
+<td><a href="https://gilt-and-gutter.vercel.app/" target="_blank" rel="noopener noreferrer">https://gilt-and-gutter.vercel.app/</a></td>
+<td><strong>503</strong> SERVICE_UNAVAILABLE</td>
+</tr>
+<tr>
+<td>Evensong (@kevin_t_ngo, 1,827 likes)</td>
+<td>Claude Fable 5.2</td>
+<td><a href="https://evensong-phi.vercel.app/" target="_blank" rel="noopener noreferrer">https://evensong-phi.vercel.app/</a></td>
+<td><strong>503</strong> SERVICE_UNAVAILABLE</td>
+</tr>
+<tr>
+<td>Aussie Outback 4x4 (@SamGCoder)</td>
+<td>Claude Fable 5.2</td>
+<td><a href="https://rust4x4.com/" target="_blank" rel="noopener noreferrer">https://rust4x4.com/</a></td>
+<td><strong>000</strong> — connection/DNS failure</td>
+</tr>
+<tr>
+<td>Lumina Fighter Jets</td>
+<td>Gemini 4 Neon</td>
+<td><a href="https://luminabench.com/games/lumina-fighter-jets/" target="_blank" rel="noopener noreferrer">https://luminabench.com/games/lumina-fighter-jets/</a></td>
+<td><strong>000</strong> — DNS failure (vibegamer page: <a href="https://vibegamer.io/game/lumina-fighter-jets" target="_blank" rel="noopener noreferrer">https://vibegamer.io/game/lumina-fighter-jets</a>, not checked)</td>
+</tr>
+</tbody>
+</table></div></div>
+<p>One more link failed only in the first pass: <strong>Brrrrt Dogfight</strong> (Claude Opus 5.6, @ForkedPush) gave a DNS error then, but returned <strong>HTTP 200</strong> on re-check and is listed in §4a.</p>
+<h3>Method and limits</h3>
+<ul>
+<li><strong>How links were checked:</strong> plain HTTP GET requests from this Windows machine with a desktop Chrome User-Agent on <strong>23 Dec 2026</strong>; status code, final URL and page title were recorded. For <code>*.chatgpt.site</code> hosts a bare request returns <strong>403</strong>; every one listed here returned <strong>200</strong> with full browser headers (Chrome UA, <code>Accept</code>, <code>Accept-Language</code>, <code>Sec-Fetch-Dest/Mode/Site</code>, <code>Upgrade-Insecure-Requests</code>), so they are marked <code>200*</code> — they should open normally in a browser.</li>
+<li><strong>What 200 does not mean:</strong> I checked that the page loads; I did <strong>not</strong> play every game, measure frame rate or test on phones. &quot;Realistic&quot; is a judgement from the gallery/creator description and page titles; stylised builds are separated into §9. Several are WebGPU/WebGL-heavy — use a desktop Chrome or Edge.</li>
+<li><strong>Model claims</strong> come from the gallery card, the creator's post, or the vibegamer model page. I did not re-run prompts, so treat attribution as a claim, not an audit.</li>
+<li><strong>Likes</strong> are the counts recorded in the galleries when scraped (22–23 Dec 2026), not live numbers; <code>—</code> means the gallery did not record one.</li>
+<li><strong>Claude artifacts (†)</strong> return HTTP 200 with a generic &quot;Claude Artifact&quot; shell page of about 67 KB, so they almost certainly need a Claude account in a real browser. <strong>Google AI Studio apps (‡)</strong> redirect to <code>accounts.google.com</code> sign-in.</li>
+<li><strong>Counts of this report:</strong> the playable/scene tables (§1–§7 plus the §9 extras) contain <strong>223</strong> distinct verified play links; §10 lists 14 watch-only demos (15 URLs: 13 X posts, the repo and the matching post); §8 adds 5 checked download/announcement links; §11 lists 7 galleries, the failed links and this method.</li>
+</ul>
+
+    </article>
+    <div class="foot">
+      <p>Working notes behind Prompted. Source: <code>research/ai-made-realistic-games.md</code>. Tables scroll sideways on narrow screens.</p>
+      <a href="index.html">&larr; Back to the catalogue</a>
+    </div>
+  </div>
+</main>
+</body>
+</html>

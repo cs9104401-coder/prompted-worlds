@@ -1,0 +1,13 @@
+{
+ "siteId": "2126a73f-eddd-45aa-ac02-71709f996008",
+ "name": "prompted-worlds",
+ "url": "https://prompted-worlds.netlify.app",
+ "customDomain": null,
+ "deployId": "6b2be5dc784462ff887b0648",
+ "deployPublishedAt": "2026-12-23T15:16:46.708Z",
+ "ssoLoginContext": "non_production",
+ "deployedAt": "2026-12-23T15:16:55+00:00",
+ "fileCount": 254,
+ "zipBytes": 11139153,
+ "sha256": "08459f42f1ad12f7ccc2951c5532cf9b7e1c8d8744dd3eda15def8da94918961"
+}

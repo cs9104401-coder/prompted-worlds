@@ -1,0 +1,209 @@
+{
+ "updatedAt": "2026-12-23T15:10:43+00:00",
+ "items": [
+  {
+   "id": "cyber-pinball-neon-2d-physics-table",
+   "title": "Cyber Pinball — Neon 2D Physics Table",
+   "desc": "Responsive 2D physics pinball table with neon bumpers, active flippers, gravity, and combo scoring.",
+   "model": "Gemini 4 Neon",
+   "modelFamily": "Gemini 4 Neon",
+   "models": [
+    "Gemini 4 Neon"
+   ],
+   "creator": "BeatAPI Arcade",
+   "likes": null,
+   "url": "https://beatapi.github.io/awesome-ai-games/games/cyber-pinball/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "scenes",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-23",
+   "addedLabel": "23 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-23T15:10:43+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 23 Dec 2026",
+    "source": "https://beatapi.github.io/awesome-ai-games/games/cyber-pinball/",
+    "file": "thumbs/cyber-pinball-neon-2d-physics-table.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-23T15:10:43+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 460,
+     "h": 640,
+     "x": 410,
+     "y": 102,
+     "visible": true
+    },
+    "image": {
+     "mean": 14.02,
+     "std": 19.53,
+     "colors": 69,
+     "dominant": 0.929
+    }
+   }
+  },
+  {
+   "id": "voidlight-crypt-torchlit-roguelike-dungeon",
+   "title": "Voidlight Crypt — Torchlit Roguelike Dungeon",
+   "desc": "Procedural turn-based dungeon crawler with radial torchlight fog-of-war, enemies, gold loot, and infinite floors.",
+   "model": "Claude Opus 5.5",
+   "modelFamily": "Claude Opus 5.5",
+   "models": [
+    "Claude Opus 5.5"
+   ],
+   "creator": "BeatAPI Arcade",
+   "likes": null,
+   "url": "https://beatapi.github.io/awesome-ai-games/games/voidlight-crypt/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "shooters",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-23",
+   "addedLabel": "23 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-23T15:10:37+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 23 Dec 2026",
+    "source": "https://beatapi.github.io/awesome-ai-games/games/voidlight-crypt/",
+    "file": "thumbs/voidlight-crypt-torchlit-roguelike-dungeon.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-23T15:10:37+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 832,
+     "h": 544,
+     "x": 224,
+     "y": 150,
+     "visible": true
+    },
+    "image": {
+     "mean": 11.14,
+     "std": 11.85,
+     "colors": 51,
+     "dominant": 0.914
+    }
+   }
+  },
+  {
+   "id": "starlight-vanguard-arcade-space-shooter",
+   "title": "Starlight Vanguard — Arcade Space Shooter",
+   "desc": "Fast-paced multi-wave starfighter arcade shooter with enemy plasma fire, particle explosions, and shields.",
+   "model": "GPT-6.2 Astra",
+   "modelFamily": "GPT-6.2 Astra",
+   "models": [
+    "GPT-6.2 Astra"
+   ],
+   "creator": "BeatAPI Arcade",
+   "likes": null,
+   "url": "https://beatapi.github.io/awesome-ai-games/games/starlight-vanguard/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "shooters",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-23",
+   "addedLabel": "23 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-23T15:10:19+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 23 Dec 2026",
+    "source": "https://beatapi.github.io/awesome-ai-games/games/starlight-vanguard/",
+    "file": "thumbs/starlight-vanguard-arcade-space-shooter.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-23T15:10:19+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 900,
+     "h": 560,
+     "x": 190,
+     "y": 142,
+     "visible": true
+    },
+    "image": {
+     "mean": 8.48,
+     "std": 16.39,
+     "colors": 49,
+     "dominant": 0.955
+    }
+   }
+  },
+  {
+   "id": "neon-drift-3d-synthwave-highway-racer",
+   "title": "Neon Drift 3D — Synthwave Highway Racer",
+   "desc": "Single-file pseudo-3D OutRun synthwave racer with curved highways, rival traffic, and nitro boost.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "BeatAPI Arcade",
+   "likes": null,
+   "url": "https://beatapi.github.io/awesome-ai-games/games/neon-drift-3d/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "driving",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-23",
+   "addedLabel": "23 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-23T15:10:12+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 23 Dec 2026",
+    "source": "https://beatapi.github.io/awesome-ai-games/games/neon-drift-3d/",
+    "file": "thumbs/neon-drift-3d-synthwave-highway-racer.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-23T15:10:12+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 960,
+     "h": 560,
+     "x": 160,
+     "y": 142,
+     "visible": true
+    },
+    "image": {
+     "mean": 24.35,
+     "std": 26.53,
+     "colors": 89,
+     "dominant": 0.483
+    }
+   }
+  }
+ ]
+}

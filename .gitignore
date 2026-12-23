@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.tmp
+
+# Local build/QA scratch is not part of the repository; the deploy script and its
+# public state file are tracked explicitly.
+_build/*
+!_build/deploy_netlify.py
+!_build/deploy_state.json
+
+# Copy of the research report kept locally for assemble.py; the public page is report.html.
+report.md
+
+# Base-catalogue build intermediates (the merged catalogue lives in data/site.json + site.js).
+data/games.json
+data/games.js
+
+# Internal working log, not part of the published project.
+PROGRESS.md
