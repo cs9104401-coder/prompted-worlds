@@ -25,6 +25,15 @@
   function prefersReduced() {
     return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   }
+  var toastTimer = null;
+  function showToast(message) {
+    var toast = $('toast');
+    if (!toast) return;
+    toast.textContent = message;
+    toast.classList.add('is-visible');
+    window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(function () { toast.classList.remove('is-visible'); }, 4200);
+  }
 
   function fatal(message) {
     console.error(message);
@@ -571,18 +580,10 @@
     });
   }
 
-  // ------------------------------------------------------------ random world + toast
+  // ------------------------------------------------------------ random world
   function wireRandom() {
     var pool = games.filter(function (g) { return g._access === 'direct' && !g.stylised; });
     var lastId = null;
-    var toastTimer = null;
-    function showToast(message) {
-      var toast = $('toast');
-      toast.textContent = message;
-      toast.classList.add('is-visible');
-      window.clearTimeout(toastTimer);
-      toastTimer = window.setTimeout(function () { toast.classList.remove('is-visible'); }, 4200);
-    }
     $('randomBtn').addEventListener('click', function () {
       var options = pool.length > 1 ? pool.filter(function (g) { return g.id !== lastId; }) : pool;
       if (!options.length) return;
@@ -599,6 +600,174 @@
     });
   }
 
+  // ------------------------------------------------------------ support dialog
+  function legacyCopy(text) {
+    var area = document.createElement('textarea');
+    area.value = text;
+    area.setAttribute('readonly', '');
+    area.style.position = 'fixed';
+    area.style.top = '-1000px';
+    area.style.opacity = '0';
+    document.body.appendChild(area);
+    area.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (error) { ok = false; }
+    area.remove();
+    return ok;
+  }
+
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(text).catch(function () {
+        if (!legacyCopy(text)) throw new Error('Copy failed');
+      });
+    }
+    return legacyCopy(text) ? Promise.resolve() : Promise.reject(new Error('Copy failed'));
+  }
+
+  function wireSupport() {
+    var dialog = $('supportDialog');
+    if (!dialog) return;
+    var closeBtn = $('supportClose');
+    var copyBtn = $('copyUpi');
+    var copyLabel = copyBtn ? copyBtn.querySelector('span') : null;
+    var copyReset = null;
+    var returnFocus = null;
+
+    function setCopyLabel(text) {
+      if (copyLabel) copyLabel.textContent = text;
+    }
+    function closeDialog() {
+      if (typeof dialog.close === 'function') {
+        if (dialog.open) dialog.close();
+        document.documentElement.classList.remove('dialog-open');
+        return;
+      }
+      dialog.removeAttribute('open');
+      document.documentElement.classList.remove('dialog-open');
+      if (returnFocus && returnFocus.focus) returnFocus.focus();
+    }
+    function openDialog(trigger) {
+      returnFocus = trigger || document.activeElement;
+      if (typeof dialog.showModal === 'function') {
+        if (!dialog.open) dialog.showModal();
+      } else {
+        dialog.setAttribute('open', '');
+        if (closeBtn) closeBtn.focus();
+      }
+      document.documentElement.classList.add('dialog-open');
+    }
+
+    Array.prototype.forEach.call(document.querySelectorAll('[data-open-support]'), function (trigger) {
+      trigger.addEventListener('click', function () { openDialog(trigger); });
+    });
+    if (closeBtn) closeBtn.addEventListener('click', closeDialog);
+    dialog.addEventListener('close', function () {
+      document.documentElement.classList.remove('dialog-open');
+      if (copyReset) window.clearTimeout(copyReset);
+      setCopyLabel('Copy UPI ID');
+    });
+    dialog.addEventListener('cancel', function () {
+      document.documentElement.classList.remove('dialog-open');
+      if (typeof dialog.close !== 'function') closeDialog();
+    });
+    dialog.addEventListener('click', function (event) {
+      if (event.target !== dialog) return;
+      var rect = dialog.getBoundingClientRect();
+      var inside = event.clientX >= rect.left && event.clientX <= rect.right &&
+        event.clientY >= rect.top && event.clientY <= rect.bottom;
+      if (!inside) closeDialog();
+    });
+    if (copyBtn) {
+      copyBtn.addEventListener('click', function () {
+        var upi = copyBtn.getAttribute('data-upi') || '';
+        if (!upi) return;
+        copyText(upi).then(function () {
+          setCopyLabel('Copied');
+          showToast('UPI ID copied');
+          if (copyReset) window.clearTimeout(copyReset);
+          copyReset = window.setTimeout(function () { setCopyLabel('Copy UPI ID'); }, 2200);
+        }).catch(function () {
+          setCopyLabel('Copy failed');
+          showToast('Could not copy — select the UPI ID above');
+        });
+      });
+    }
+  }
+
+  // ------------------------------------------------------------ visitor count
+  var VISITOR_API = 'https://abacus.jasoncameron.dev';
+  var VISITOR_NAMESPACE = 'prompted-worlds.netlify.app';
+  var VISITOR_KEY = 'visitors';
+  var VISITOR_STORAGE_KEY = 'prompted_visitor_counted_v1';
+  var VISITOR_TIMEOUT_MS = 5000;
+
+  function visitorSiteAllowed() {
+    if (!/^https?:$/.test(window.location.protocol)) return false;
+    var host = String(window.location.hostname || '').toLowerCase();
+    if (!host || host === 'localhost' || host === '0.0.0.0' || host === '::1' || host === '[::1]') return false;
+    if (/^127\./.test(host) || /\.local$/.test(host)) return false;
+    return true;
+  }
+
+  function visitorValue(payload) {
+    if (!payload || payload.value == null) return null;
+    var value = Number(payload.value);
+    return Number.isFinite(value) && value >= 0 ? Math.floor(value) : null;
+  }
+
+  function visitorUrl(action) {
+    return VISITOR_API + '/' + action + '/' + VISITOR_NAMESPACE + '/' + VISITOR_KEY;
+  }
+
+  function fetchVisitor(url) {
+    var controller = typeof AbortController === 'function' ? new AbortController() : null;
+    var timer = controller ? window.setTimeout(function () { controller.abort(); }, VISITOR_TIMEOUT_MS) : null;
+    function stopTimer() {
+      if (timer) { window.clearTimeout(timer); timer = null; }
+    }
+    return window.fetch(url, {
+      method: 'GET',
+      mode: 'cors',
+      credentials: 'omit',
+      cache: 'no-store',
+      referrerPolicy: 'no-referrer',
+      headers: { Accept: 'application/json' },
+      signal: controller ? controller.signal : undefined
+    }).then(function (response) {
+      stopTimer();
+      return response.json().catch(function () { return null; }).then(function (payload) {
+        return { ok: response.ok, status: response.status, payload: payload };
+      });
+    }, function (error) {
+      stopTimer();
+      throw error;
+    });
+  }
+
+  function loadVisitorCount() {
+    try {
+      if (!visitorSiteAllowed() || typeof window.fetch !== 'function') return;
+      var counted = false;
+      try { counted = window.localStorage.getItem(VISITOR_STORAGE_KEY) === '1'; } catch (error) { counted = false; }
+      fetchVisitor(visitorUrl(counted ? 'get' : 'hit')).then(function (result) {
+        if (counted && result.status === 404) return fetchVisitor(visitorUrl('hit'));
+        return result;
+      }).then(function (result) {
+        if (!result || !result.ok) return;
+        var value = visitorValue(result.payload);
+        if (value == null) return;
+        try { window.localStorage.setItem(VISITOR_STORAGE_KEY, '1'); } catch (error) { /* display still works */ }
+        var badge = $('visitorBadge'), count = $('visitorCount');
+        if (!badge || !count) return;
+        var label = value.toLocaleString('en-US') + (value === 1 ? ' visitor' : ' visitors');
+        count.textContent = label;
+        badge.setAttribute('aria-label', 'Approximate visitor count: ' + label + ', counted once per browser');
+        badge.hidden = false;
+      }).catch(function () { /* Visitor count is decorative; stay hidden if the API fails. */ });
+    } catch (error) { /* Never let the optional count interfere with the catalogue. */ }
+  }
+
   // ------------------------------------------------------------ boot
   try {
     readStateFromUrl();
@@ -611,6 +780,8 @@
     renderWatch();
     renderDownloads();
     wireRandom();
+    wireSupport();
+    loadVisitorCount();
   } catch (error) {
     fatal(error);
   }
