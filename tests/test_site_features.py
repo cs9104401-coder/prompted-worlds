@@ -32,7 +32,9 @@ class SupportFeatureTests(unittest.TestCase):
         qr_tag = re.search(r'<img[^>]*assets/support-upi-qr\.png[^>]*>', self.html).group(0)
         self.assertNotIn('loading="lazy"', qr_tag)
         self.assertNotIn('decoding="async"', qr_tag)
-        self.assertIn("Check the payee name shows <strong>Sushma</strong>", self.html)
+        self.assertNotIn("Check the payee name shows", self.html)
+        self.assertIn("<li>Scan the QR in any UPI app, or open the link on your phone.</li>", self.html)
+        self.assertIn("<li>Enter any amount you like — there is no fixed price.</li>", self.html)
         self.assertNotIn("https://", re.search(r'<dialog class="support-dialog".*?</dialog>', self.html, re.S).group(0))
 
     def test_support_qr_asset_is_the_approved_image(self):
