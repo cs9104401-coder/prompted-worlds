@@ -1,7 +1,7 @@
 {
- "startedAt": "2026-12-23T15:30:08+00:00",
- "finishedAt": "2026-12-23T15:54:36+00:00",
- "date": "2026-12-23",
+ "startedAt": "2026-12-24T13:44:23+00:00",
+ "finishedAt": "2026-12-24T13:55:07+00:00",
+ "date": "2026-12-24",
  "dryRun": false,
  "sources": [
   "beatapi",
@@ -13,147 +13,27 @@
    "playable": 135
   },
   "awesome-opus": {
-   "cards": 94
+   "cards": 151
   },
   "agentplugins": {
    "models": 2,
-   "playableCards": 367,
+   "playableCards": 380,
    "detailFetches": 70,
    "newlySeen": 70
   }
  },
  "sourceErrors": [],
- "candidatesDiscovered": 299,
- "queue": 163,
- "skippedDuplicates": 119,
- "skippedPending": 0,
- "processed": 50,
- "remainingUnprocessed": 113,
- "addedCount": 22,
+ "candidatesDiscovered": 356,
+ "queue": 186,
+ "skippedDuplicates": 134,
+ "skippedPending": 28,
+ "processed": 36,
+ "remainingUnprocessed": 150,
+ "addedCount": 16,
  "plannedAdditions": [],
  "added": [
   {
-   "id": "orbital-slingshot-gravity-well-puzzle",
-   "title": "Orbital Slingshot — Gravity-Well Puzzle",
-   "url": "https://beatapi.github.io/awesome-ai-games/games/orbital-slingshot/",
-   "model": "Gemini 4 Carbon",
-   "chapter": "stylised",
-   "stylised": true,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
-  },
-  {
-   "id": "voxel-sky-builder-isometric-3d-sandbox",
-   "title": "Voxel Sky Builder — Isometric 3D Sandbox",
-   "url": "https://beatapi.github.io/awesome-ai-games/games/voxel-sky-builder/",
-   "model": "GPT-6.2 Astra",
-   "chapter": "stylised",
-   "stylised": true,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
-  },
-  {
-   "id": "aegis-grid-td-neon-tower-defense",
-   "title": "Aegis Grid TD — Neon Tower Defense",
-   "url": "https://beatapi.github.io/awesome-ai-games/games/aegis-tower-defense/",
-   "model": "Claude Fable 5.2",
-   "chapter": "stylised",
-   "stylised": true,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
-  },
-  {
-   "id": "prism-breaker-multiball-neon-arkanoid",
-   "title": "Prism Breaker — Multiball Neon Arkanoid",
-   "url": "https://beatapi.github.io/awesome-ai-games/games/prism-breaker-3d/",
-   "model": "Claude Opus 5.5",
-   "chapter": "stylised",
-   "stylised": true,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
-  },
-  {
-   "id": "hyperdrive-3d-tunnel-warp-flight-dodger",
-   "title": "Hyperdrive 3D Tunnel — Warp Flight Dodger",
-   "url": "https://beatapi.github.io/awesome-ai-games/games/warp-tunnel-3d/",
-   "model": "Claude Fable 5.2",
-   "chapter": "flight",
-   "stylised": false,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
-  },
-  {
-   "id": "neon-serpent-arena-cyber-grid-snake",
-   "title": "Neon Serpent Arena — Cyber Grid Snake",
-   "url": "https://beatapi.github.io/awesome-ai-games/games/neon-serpent-arena/",
-   "model": "Gemini 4 Neon",
-   "chapter": "stylised",
-   "stylised": true,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
-  },
-  {
-   "id": "astro-mini-golf-6-hole-2d-physics-course",
-   "title": "Astro Mini-Golf — 6-Hole 2D Physics Course",
-   "url": "https://beatapi.github.io/awesome-ai-games/games/astro-golf-physics/",
-   "model": "GPT-6.2 Astra",
-   "chapter": "stylised",
-   "stylised": true,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
-  },
-  {
-   "id": "pulse-beat-4k-webaudio-synth-rhythm",
-   "title": "Pulse Beat 4K — WebAudio Synth Rhythm",
-   "url": "https://beatapi.github.io/awesome-ai-games/games/pulse-rhythm-beat/",
-   "model": "Gemini 4 Carbon",
-   "chapter": "stylised",
-   "stylised": true,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
-  },
-  {
-   "id": "tennis",
-   "title": "Tennis",
-   "url": "https://tennis.sixfingerpunch.com/",
-   "model": "Claude Fable 5.2",
-   "chapter": "stylised",
-   "stylised": true,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
-  },
-  {
-   "id": "cinderwatch-a-tower-defense-in-a-single-html-file",
-   "title": "Cinderwatch: a tower defense in a single HTML file",
-   "url": "https://kevintngo.github.io/cinderwatch/",
-   "model": "Claude Fable 5.2",
-   "chapter": "stylised",
-   "stylised": true,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
-  },
-  {
-   "id": "voidlight-depths-a-space-dungeon-crawler-in-one-html-file",
-   "title": "Voidlight Depths — a space dungeon crawler in one HTML file",
-   "url": "https://kevintngo.github.io/voidlight/",
-   "model": "Claude Fable 5.2",
-   "chapter": "stylised",
-   "stylised": true,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
-  },
-  {
-   "id": "i-would-have-gotten-away-with-it",
-   "title": "I Would Have Gotten Away With It",
-   "url": "https://i-would-have-gotten-away-with-it.netlify.app/",
-   "model": "Claude Fable 5.2",
-   "chapter": "stylised",
-   "stylised": true,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
-  },
-  {
-   "id": "childhood-rug-racer",
+   "id": "childhood-rug-racer-2",
    "title": "Childhood Rug Racer",
    "url": "https://noclipepe.com/rug/",
    "model": "Claude Fable 5.2",
@@ -163,27 +43,7 @@
    "listing": "https://github.com/BeatAPI/awesome-ai-games"
   },
   {
-   "id": "dread-district",
-   "title": "Dread & District",
-   "url": "https://dread-and-district.netlify.app/",
-   "model": "Claude Fable 5.2",
-   "chapter": "stylised",
-   "stylised": true,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
-  },
-  {
-   "id": "starfall-a-browser-moba",
-   "title": "Starfall — a browser MOBA",
-   "url": "https://sanwan.ai/games/xingyun-moba/",
-   "model": "Claude Fable 5.2",
-   "chapter": "stylised",
-   "stylised": true,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
-  },
-  {
-   "id": "rambo-dino",
+   "id": "rambo-dino-2",
    "title": "Rambo Dino",
    "url": "https://noclipepe.com/dino/",
    "model": "Claude Fable 5.2",
@@ -193,9 +53,9 @@
    "listing": "https://github.com/BeatAPI/awesome-ai-games"
   },
   {
-   "id": "turbo-tails",
-   "title": "Turbo Tails",
-   "url": "https://turbo-tails.vercel.app/",
+   "id": "hitofude",
+   "title": "HITOFUDE",
+   "url": "https://shubhu121.github.io/hitdude/play/",
    "model": "Claude Fable 5.2",
    "chapter": "stylised",
    "stylised": true,
@@ -203,9 +63,9 @@
    "listing": "https://github.com/BeatAPI/awesome-ai-games"
   },
   {
-   "id": "thunder-valley-dino-chase",
-   "title": "Thunder Valley dino chase",
-   "url": "https://loktar00.github.io/llm-test-pages/fable52-dino-chase/",
+   "id": "unwritten-an-open-world-drawn-entirely-in-text-characters",
+   "title": "UNWRITTEN: an open world drawn entirely in text characters",
+   "url": "https://tetriss22.github.io/unwritten/",
    "model": "Claude Fable 5.2",
    "chapter": "stylised",
    "stylised": true,
@@ -213,9 +73,9 @@
    "listing": "https://github.com/BeatAPI/awesome-ai-games"
   },
   {
-   "id": "feed-the-backrooms",
-   "title": "Feed the Backrooms",
-   "url": "https://feed-backrooms.vercel.app/",
+   "id": "turbo-stack",
+   "title": "Turbo Stack",
+   "url": "https://turbo-stack-nine.vercel.app/",
    "model": "Claude Fable 5.2",
    "chapter": "stylised",
    "stylised": true,
@@ -223,19 +83,9 @@
    "listing": "https://github.com/BeatAPI/awesome-ai-games"
   },
   {
-   "id": "kuzushi-an-open-source-game-written-by-fable-and-opus",
-   "title": "KUZUSHI — an open-source game written by Fable and Opus",
-   "url": "https://goodstuff.pixijs.io/kuzushi/",
-   "model": "Claude Fable 5.2",
-   "chapter": "scenes",
-   "stylised": false,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
-  },
-  {
-   "id": "ink-flight",
-   "title": "Ink Flight",
-   "url": "https://wavedash.com/games/ink-flight",
+   "id": "farewell-light",
+   "title": "Farewell Light",
+   "url": "https://sael.net/demo/farewell-light/",
    "model": "Claude Fable 5.2",
    "chapter": "stylised",
    "stylised": true,
@@ -243,27 +93,119 @@
    "listing": "https://github.com/BeatAPI/awesome-ai-games"
   },
   {
-   "id": "save-the-world",
-   "title": "Save the World",
-   "url": "https://save-the-world-fable.vercel.app/",
+   "id": "harbor-lights-grand-prix",
+   "title": "Harbor Lights Grand Prix",
+   "url": "https://tetriss22.github.io/harbor-gp/",
    "model": "Claude Fable 5.2",
-   "chapter": "scenes",
-   "stylised": false,
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "giant-leap",
+   "title": "Giant Leap",
+   "url": "https://giant-leap.vercel.app/",
+   "model": "Claude Fable 5.2",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "cozy-bakery",
+   "title": "Cozy Bakery",
+   "url": "https://cozybakery.vercel.app/",
+   "model": "Claude Fable 5.2",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "pattinson-verse",
+   "title": "Pattinson-Verse",
+   "url": "https://noclipepe.com/pattinson-verse/",
+   "model": "Claude Fable 5.2",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "poke-dodge",
+   "title": "Poke Dodge",
+   "url": "https://poke-jam.vercel.app/",
+   "model": "Claude Fable 5.2",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "ignition-fighting-game",
+   "title": "IGNITION fighting game",
+   "url": "https://fighting-game-ignition.saito-931.workers.dev/",
+   "model": "Claude Fable 5.2",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "silicon-seduction",
+   "title": "Silicon Seduction",
+   "url": "https://silicon-seduction.vercel.app/",
+   "model": "Claude Fable 5.2",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "paletterider-cycle-through-famous-paintings",
+   "title": "PaletteRider — cycle through famous paintings",
+   "url": "https://aashishgtbit.github.io/PaletteRider/?chapter=3&spot=merge",
+   "model": "Claude Fable 5.2",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "napoleon-x-locke",
+   "title": "Napoleon x Locke",
+   "url": "https://www.napolehim.com/",
+   "model": "Claude Fable 5.2",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "beatapi",
+   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+  },
+  {
+   "id": "hello-jello-draggable-jelly-physics",
+   "title": "Hello Jello — draggable jelly physics",
+   "url": "https://jello.sixfingerpunch.com/",
+   "model": "Claude Fable 5.2",
+   "chapter": "stylised",
+   "stylised": true,
    "source": "beatapi",
    "listing": "https://github.com/BeatAPI/awesome-ai-games"
   }
  ],
- "pendingTotal": 28,
+ "pendingTotal": 48,
  "pendingReasons": {
-  "no-playable-canvas": 13,
-  "screenshot-failed": 7,
+  "no-playable-canvas": 25,
+  "screenshot-failed": 10,
   "http-status": 4,
+  "sign-in": 4,
   "title-mismatch": 2,
   "not-a-game-link": 1,
-  "navigation-error": 1
+  "navigation-error": 1,
+  "url-unresolved-or-private": 1
  },
  "deployAttempted": true,
- "deployOk": true,
- "deployMessage": "published at: 2026-12-23T15:54:33.943Z | files: 276 | zip: 11.87 MB",
- "durationSec": 1467.8
+ "deployOk": false,
+ "deployMessage": "Deploy upload failed: 403 {\"error\":\"Account credit usage exceeded - new deploys are blocked until credits are added\"}",
+ "durationSec": 644.2
 }

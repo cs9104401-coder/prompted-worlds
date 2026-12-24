@@ -1,6 +1,822 @@
 {
- "updatedAt": "2026-12-23T15:54:24+00:00",
+ "updatedAt": "2026-12-24T13:54:58+00:00",
  "items": [
+  {
+   "id": "hello-jello-draggable-jelly-physics",
+   "title": "Hello Jello — draggable jelly physics",
+   "desc": "A cute jelly physics toy: click and drag to stretch and fling a bunch of wobbly jellies.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@photonstorm",
+   "likes": 6,
+   "url": "https://jello.sixfingerpunch.com/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "scenes",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-24",
+   "addedLabel": "24 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-24T13:54:58+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 24 Dec 2026",
+    "source": "https://jello.sixfingerpunch.com/",
+    "file": "thumbs/hello-jello-draggable-jelly-physics.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-24T13:54:58+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 95.68,
+     "std": 60.77,
+     "colors": 89,
+     "dominant": 0.208
+    }
+   }
+  },
+  {
+   "id": "napoleon-x-locke",
+   "title": "Napoleon x Locke",
+   "desc": "Ride Napoleon's winged horse through Egypt, Italy, Paris and Saint Helena. Claim the crown, fly the roadster, pop the balloons.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@lockeorca",
+   "likes": 9,
+   "url": "https://www.napolehim.com/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "flight",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-24",
+   "addedLabel": "24 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-24T13:52:48+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 24 Dec 2026",
+    "source": "https://www.napolehim.com/",
+    "file": "thumbs/napoleon-x-locke.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-24T13:52:48+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 131.15,
+     "std": 46.62,
+     "colors": 81,
+     "dominant": 0.141
+    }
+   }
+  },
+  {
+   "id": "paletterider-cycle-through-famous-paintings",
+   "title": "PaletteRider — cycle through famous paintings",
+   "desc": "Ride a bicycle through cities from Klee's Castle and Sun and Van Gogh's Café Terrace at Night; the music was made by Fable 5.2 too.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@Aashish_Tiwari_",
+   "likes": 10,
+   "url": "https://aashishgtbit.github.io/PaletteRider/?chapter=3&spot=merge",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "driving",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-24",
+   "addedLabel": "24 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-24T13:52:10+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 24 Dec 2026",
+    "source": "https://aashishgtbit.github.io/PaletteRider/?chapter=3&spot=merge",
+    "file": "thumbs/paletterider-cycle-through-famous-paintings.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-24T13:52:10+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 64.27,
+     "std": 49.35,
+     "colors": 104,
+     "dominant": 0.21
+    }
+   }
+  },
+  {
+   "id": "silicon-seduction",
+   "title": "Silicon Seduction",
+   "desc": "Can you make it out without being seduced?",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@ZryMiller",
+   "likes": 12,
+   "url": "https://silicon-seduction.vercel.app/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "scenes",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-24",
+   "addedLabel": "24 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-24T13:51:46+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 24 Dec 2026",
+    "source": "https://silicon-seduction.vercel.app/",
+    "file": "thumbs/silicon-seduction.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-24T13:51:46+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 560,
+     "h": 800,
+     "x": 360,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 22.73,
+     "std": 34.79,
+     "colors": 68,
+     "dominant": 0.758
+    }
+   }
+  },
+  {
+   "id": "ignition-fighting-game",
+   "title": "IGNITION fighting game",
+   "desc": "A 2D fighting game with generated voices and sound, play logs and replays.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@s_shigel",
+   "likes": 13,
+   "url": "https://fighting-game-ignition.saito-931.workers.dev/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "shooters",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-24",
+   "addedLabel": "24 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-24T13:51:28+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 24 Dec 2026",
+    "source": "https://fighting-game-ignition.saito-931.workers.dev/",
+    "file": "thumbs/ignition-fighting-game.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-24T13:51:28+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 720,
+     "x": 0,
+     "y": 40,
+     "visible": true
+    },
+    "image": {
+     "mean": 56.69,
+     "std": 54.87,
+     "colors": 117,
+     "dominant": 0.403
+    }
+   }
+  },
+  {
+   "id": "poke-dodge",
+   "title": "Poke Dodge",
+   "desc": "A 2v2 Pokemon x dodgeball mashup with NBA Jam flavor: gym ladder, type matchups and held items, on a Three.js stage.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@crtvTeknologist",
+   "likes": 14,
+   "url": "https://poke-jam.vercel.app/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "shooters",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-24",
+   "addedLabel": "24 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-24T13:49:07+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 24 Dec 2026",
+    "source": "https://poke-jam.vercel.app/",
+    "file": "thumbs/poke-dodge.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-24T13:49:07+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 42.87,
+     "std": 13.51,
+     "colors": 65,
+     "dominant": 0.756
+    }
+   }
+  },
+  {
+   "id": "pattinson-verse",
+   "title": "Pattinson-Verse",
+   "desc": "An arcade brawler that puts Robert Pattinson's roles in one game: James Bond, Batman, Hogwarts, Twilight and Dune. Built with GPT-6.2 Astra and Fable 5.2.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@noclipepe",
+   "likes": 17,
+   "url": "https://noclipepe.com/pattinson-verse/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "shooters",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-24",
+   "addedLabel": "24 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-24T13:49:01+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 24 Dec 2026",
+    "source": "https://noclipepe.com/pattinson-verse/",
+    "file": "thumbs/pattinson-verse.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-24T13:49:01+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 491.1875,
+     "x": 0,
+     "y": 64,
+     "visible": true
+    },
+    "image": {
+     "mean": 124.69,
+     "std": 76.57,
+     "colors": 89,
+     "dominant": 0.157
+    }
+   }
+  },
+  {
+   "id": "cozy-bakery",
+   "title": "Cozy Bakery",
+   "desc": "An Overcooked-style co-op cooking game around Portugal, 1 to 4 players, works on mobile.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@goncalo_canhoto",
+   "likes": 19,
+   "url": "https://cozybakery.vercel.app/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "scenes",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-24",
+   "addedLabel": "24 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-24T13:48:54+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 24 Dec 2026",
+    "source": "https://cozybakery.vercel.app/",
+    "file": "thumbs/cozy-bakery.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-24T13:48:54+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 124.9,
+     "std": 43.94,
+     "colors": 138,
+     "dominant": 0.102
+    }
+   }
+  },
+  {
+   "id": "giant-leap",
+   "title": "Giant Leap",
+   "desc": "Jump from the Moon to the Earth. You just jump.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@handsher_NGU",
+   "likes": 22,
+   "url": "https://giant-leap.vercel.app/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "scenes",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-24",
+   "addedLabel": "24 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-24T13:48:40+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 24 Dec 2026",
+    "source": "https://giant-leap.vercel.app/",
+    "file": "thumbs/giant-leap.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-24T13:48:40+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 53.54,
+     "std": 70.29,
+     "colors": 79,
+     "dominant": 0.583
+    }
+   }
+  },
+  {
+   "id": "harbor-lights-grand-prix",
+   "title": "Harbor Lights Grand Prix",
+   "desc": "One HTML file: 20 pixel cars on a 22-corner street circuit, with a betting window before each race (play money).",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@Tetriss112",
+   "likes": 33,
+   "url": "https://tetriss22.github.io/harbor-gp/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "driving",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-24",
+   "addedLabel": "24 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-24T13:46:43+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 24 Dec 2026",
+    "source": "https://tetriss22.github.io/harbor-gp/",
+    "file": "thumbs/harbor-lights-grand-prix.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-24T13:46:43+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 916,
+     "h": 571.75,
+     "x": 17,
+     "y": 81.171875,
+     "visible": true
+    },
+    "image": {
+     "mean": 49.03,
+     "std": 38.9,
+     "colors": 88,
+     "dominant": 0.418
+    }
+   }
+  },
+  {
+   "id": "farewell-light",
+   "title": "Farewell Light",
+   "desc": "A gameplay demo made overnight.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@RyanSael",
+   "likes": 44,
+   "url": "https://sael.net/demo/farewell-light/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "scenes",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-24",
+   "addedLabel": "24 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-24T13:46:15+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 24 Dec 2026",
+    "source": "https://sael.net/demo/farewell-light/",
+    "file": "thumbs/farewell-light.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-24T13:46:15+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 34.94,
+     "std": 27.17,
+     "colors": 121,
+     "dominant": 0.335
+    }
+   }
+  },
+  {
+   "id": "turbo-stack",
+   "title": "Turbo Stack",
+   "desc": "A racing game drawn with sprite stacking, where layers of pixel art are stacked so a car can be seen from any angle.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@blueemi99",
+   "likes": 48,
+   "url": "https://turbo-stack-nine.vercel.app/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "driving",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-24",
+   "addedLabel": "24 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-24T13:46:06+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 24 Dec 2026",
+    "source": "https://turbo-stack-nine.vercel.app/",
+    "file": "thumbs/turbo-stack.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-24T13:46:06+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 720,
+     "x": 0,
+     "y": 40,
+     "visible": true
+    },
+    "image": {
+     "mean": 77.6,
+     "std": 38.57,
+     "colors": 157,
+     "dominant": 0.125
+    }
+   }
+  },
+  {
+   "id": "unwritten-an-open-world-drawn-entirely-in-text-characters",
+   "title": "UNWRITTEN: an open world drawn entirely in text characters",
+   "desc": "An ASCII open-world action game. Something is deleting the world one word at a time, and you are the last Scribe who can write it back. Five lands, horseback combat, three weapons, fire and lightning, and a final boss called THE EDITOR.…",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@Tetriss112",
+   "likes": 49,
+   "url": "https://tetriss22.github.io/unwritten/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "shooters",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-24",
+   "addedLabel": "24 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-24T13:45:47+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 24 Dec 2026",
+    "source": "https://tetriss22.github.io/unwritten/",
+    "file": "thumbs/unwritten-an-open-world-drawn-entirely-in-text-characters.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-24T13:45:47+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 18.98,
+     "std": 27.56,
+     "colors": 51,
+     "dominant": 0.821
+    }
+   }
+  },
+  {
+   "id": "hitofude",
+   "title": "HITOFUDE",
+   "desc": "Every frame brushed in code as sumi ink on paper. The boss erases the level; your sword is a paintbrush.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@positronx_",
+   "likes": 54,
+   "url": "https://shubhu121.github.io/hitdude/play/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "shooters",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-24",
+   "addedLabel": "24 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-24T13:45:24+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 24 Dec 2026",
+    "source": "https://shubhu121.github.io/hitdude/play/",
+    "file": "thumbs/hitofude.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-24T13:45:24+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 720,
+     "x": 0,
+     "y": 40,
+     "visible": true
+    },
+    "image": {
+     "mean": 185.12,
+     "std": 60.66,
+     "colors": 32,
+     "dominant": 0.236
+    }
+   }
+  },
+  {
+   "id": "rambo-dino-2",
+   "title": "Rambo Dino",
+   "desc": "The Chrome T-Rex game, rebuilt. Compared against Opus 5.5, Gemini 4 Carbon and GPT-6 Astra.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@noclipepe",
+   "likes": 183,
+   "url": "https://noclipepe.com/dino/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "driving",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-24",
+   "addedLabel": "24 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-24T13:45:17+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 24 Dec 2026",
+    "source": "https://noclipepe.com/dino/",
+    "file": "thumbs/rambo-dino-2.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-24T13:45:17+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 171.43,
+     "std": 34.96,
+     "colors": 69,
+     "dominant": 0.382
+    }
+   }
+  },
+  {
+   "id": "childhood-rug-racer-2",
+   "title": "Childhood Rug Racer",
+   "desc": "A racing game on your childhood play rug, same prompt as GPT-6.2 Sol. The author calls the model \"Fable 5.5 (routing)\".",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@noclipepe",
+   "likes": 429,
+   "url": "https://noclipepe.com/rug/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "driving",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-24",
+   "addedLabel": "24 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-24T13:45:07+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 24 Dec 2026",
+    "source": "https://noclipepe.com/rug/",
+    "file": "thumbs/childhood-rug-racer-2.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-24T13:45:07+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 141.75,
+     "std": 23.69,
+     "colors": 183,
+     "dominant": 0.117
+    }
+   }
+  },
   {
    "id": "save-the-world",
    "title": "Save the World",
