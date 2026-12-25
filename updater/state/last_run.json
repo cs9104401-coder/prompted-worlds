@@ -1,7 +1,7 @@
 {
- "startedAt": "2026-12-24T13:44:23+00:00",
- "finishedAt": "2026-12-24T13:55:07+00:00",
- "date": "2026-12-24",
+ "startedAt": "2026-12-25T13:37:55+00:00",
+ "finishedAt": "2026-12-25T13:58:08+00:00",
+ "date": "2026-12-25",
  "dryRun": false,
  "sources": [
   "beatapi",
@@ -13,7 +13,7 @@
    "playable": 135
   },
   "awesome-opus": {
-   "cards": 151
+   "cards": 197
   },
   "agentplugins": {
    "models": 2,
@@ -23,17 +23,17 @@
   }
  },
  "sourceErrors": [],
- "candidatesDiscovered": 356,
- "queue": 186,
- "skippedDuplicates": 134,
- "skippedPending": 28,
+ "candidatesDiscovered": 402,
+ "queue": 209,
+ "skippedDuplicates": 144,
+ "skippedPending": 48,
  "processed": 36,
- "remainingUnprocessed": 150,
- "addedCount": 16,
+ "remainingUnprocessed": 173,
+ "addedCount": 15,
  "plannedAdditions": [],
  "added": [
   {
-   "id": "childhood-rug-racer-2",
+   "id": "childhood-rug-racer",
    "title": "Childhood Rug Racer",
    "url": "https://noclipepe.com/rug/",
    "model": "Claude Fable 5.2",
@@ -43,7 +43,7 @@
    "listing": "https://github.com/BeatAPI/awesome-ai-games"
   },
   {
-   "id": "rambo-dino-2",
+   "id": "rambo-dino",
    "title": "Rambo Dino",
    "url": "https://noclipepe.com/dino/",
    "model": "Claude Fable 5.2",
@@ -53,77 +53,7 @@
    "listing": "https://github.com/BeatAPI/awesome-ai-games"
   },
   {
-   "id": "hitofude",
-   "title": "HITOFUDE",
-   "url": "https://shubhu121.github.io/hitdude/play/",
-   "model": "Claude Fable 5.2",
-   "chapter": "stylised",
-   "stylised": true,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
-  },
-  {
-   "id": "unwritten-an-open-world-drawn-entirely-in-text-characters",
-   "title": "UNWRITTEN: an open world drawn entirely in text characters",
-   "url": "https://tetriss22.github.io/unwritten/",
-   "model": "Claude Fable 5.2",
-   "chapter": "stylised",
-   "stylised": true,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
-  },
-  {
-   "id": "turbo-stack",
-   "title": "Turbo Stack",
-   "url": "https://turbo-stack-nine.vercel.app/",
-   "model": "Claude Fable 5.2",
-   "chapter": "stylised",
-   "stylised": true,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
-  },
-  {
-   "id": "farewell-light",
-   "title": "Farewell Light",
-   "url": "https://sael.net/demo/farewell-light/",
-   "model": "Claude Fable 5.2",
-   "chapter": "stylised",
-   "stylised": true,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
-  },
-  {
-   "id": "harbor-lights-grand-prix",
-   "title": "Harbor Lights Grand Prix",
-   "url": "https://tetriss22.github.io/harbor-gp/",
-   "model": "Claude Fable 5.2",
-   "chapter": "stylised",
-   "stylised": true,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
-  },
-  {
-   "id": "giant-leap",
-   "title": "Giant Leap",
-   "url": "https://giant-leap.vercel.app/",
-   "model": "Claude Fable 5.2",
-   "chapter": "stylised",
-   "stylised": true,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
-  },
-  {
-   "id": "cozy-bakery",
-   "title": "Cozy Bakery",
-   "url": "https://cozybakery.vercel.app/",
-   "model": "Claude Fable 5.2",
-   "chapter": "stylised",
-   "stylised": true,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
-  },
-  {
-   "id": "pattinson-verse",
+   "id": "pattinson-verse-2",
    "title": "Pattinson-Verse",
    "url": "https://noclipepe.com/pattinson-verse/",
    "model": "Claude Fable 5.2",
@@ -133,7 +63,7 @@
    "listing": "https://github.com/BeatAPI/awesome-ai-games"
   },
   {
-   "id": "poke-dodge",
+   "id": "poke-dodge-2",
    "title": "Poke Dodge",
    "url": "https://poke-jam.vercel.app/",
    "model": "Claude Fable 5.2",
@@ -143,27 +73,7 @@
    "listing": "https://github.com/BeatAPI/awesome-ai-games"
   },
   {
-   "id": "ignition-fighting-game",
-   "title": "IGNITION fighting game",
-   "url": "https://fighting-game-ignition.saito-931.workers.dev/",
-   "model": "Claude Fable 5.2",
-   "chapter": "stylised",
-   "stylised": true,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
-  },
-  {
-   "id": "silicon-seduction",
-   "title": "Silicon Seduction",
-   "url": "https://silicon-seduction.vercel.app/",
-   "model": "Claude Fable 5.2",
-   "chapter": "stylised",
-   "stylised": true,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
-  },
-  {
-   "id": "paletterider-cycle-through-famous-paintings",
+   "id": "paletterider-cycle-through-famous-paintings-2",
    "title": "PaletteRider — cycle through famous paintings",
    "url": "https://aashishgtbit.github.io/PaletteRider/?chapter=3&spot=merge",
    "model": "Claude Fable 5.2",
@@ -173,7 +83,7 @@
    "listing": "https://github.com/BeatAPI/awesome-ai-games"
   },
   {
-   "id": "napoleon-x-locke",
+   "id": "napoleon-x-locke-2",
    "title": "Napoleon x Locke",
    "url": "https://www.napolehim.com/",
    "model": "Claude Fable 5.2",
@@ -183,29 +93,111 @@
    "listing": "https://github.com/BeatAPI/awesome-ai-games"
   },
   {
-   "id": "hello-jello-draggable-jelly-physics",
-   "title": "Hello Jello — draggable jelly physics",
-   "url": "https://jello.sixfingerpunch.com/",
-   "model": "Claude Fable 5.2",
+   "id": "world-of-claudecraft",
+   "title": "World of Claudecraft",
+   "url": "https://claudecraft-arena.pages.dev/",
+   "model": "Claude Opus 5.6",
+   "chapter": "scenes",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "torchlight-depths",
+   "title": "Torchlight Depths",
+   "url": "https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/",
+   "model": "Claude Opus 5.6",
    "chapter": "stylised",
    "stylised": true,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "boris-bikes",
+   "title": "Boris Bikes",
+   "url": "https://borisbikes.terminum.ai/",
+   "model": "Claude Opus 5.6",
+   "chapter": "driving",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "fall-up",
+   "title": "Fall Up",
+   "url": "https://kerem-turhan.github.io/fall-up/",
+   "model": "Claude Opus 5.6",
+   "chapter": "driving",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "qingmian",
+   "title": "青面",
+   "url": "https://qingmian.dev/",
+   "model": "Claude Opus 5.6",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "lazaret",
+   "title": "LAZARET",
+   "url": "https://lazero.pages.dev/",
+   "model": "Claude Opus 5.6",
+   "chapter": "shooters",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "times-table-switch-eras-and-genres",
+   "title": "Times Table — Switch eras and genres",
+   "url": "https://play-times-table.netlify.app/",
+   "model": "Claude Opus 5.6",
+   "chapter": "scenes",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "desk-blackhole",
+   "title": "机の上のブラックホール",
+   "url": "https://desk-blackhole.pages.dev/",
+   "model": "Claude Opus 5.6",
+   "chapter": "scenes",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "tengei",
+   "title": "天鯨 Tengei",
+   "url": "https://tilna-tengei.pages.dev/",
+   "model": "Claude Opus 5.6",
+   "chapter": "flight",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
   }
  ],
- "pendingTotal": 48,
+ "pendingTotal": 69,
  "pendingReasons": {
-  "no-playable-canvas": 25,
-  "screenshot-failed": 10,
+  "no-playable-canvas": 33,
+  "screenshot-failed": 17,
+  "sign-in": 5,
   "http-status": 4,
-  "sign-in": 4,
+  "not-a-game-link": 3,
   "title-mismatch": 2,
-  "not-a-game-link": 1,
+  "not-https": 2,
   "navigation-error": 1,
-  "url-unresolved-or-private": 1
+  "url-unresolved-or-private": 1,
+  "timeout": 1
  },
  "deployAttempted": true,
  "deployOk": false,
  "deployMessage": "Deploy upload failed: 403 {\"error\":\"Account credit usage exceeded - new deploys are blocked until credits are added\"}",
- "durationSec": 644.2
+ "durationSec": 1212.1
 }
