@@ -1,7 +1,7 @@
 {
- "startedAt": "2026-12-25T13:37:55+00:00",
- "finishedAt": "2026-12-25T13:58:08+00:00",
- "date": "2026-12-25",
+ "startedAt": "2026-12-26T12:54:37+00:00",
+ "finishedAt": "2026-12-26T13:20:04+00:00",
+ "date": "2026-12-26",
  "dryRun": false,
  "sources": [
   "beatapi",
@@ -13,27 +13,27 @@
    "playable": 135
   },
   "awesome-opus": {
-   "cards": 197
+   "cards": 247
   },
   "agentplugins": {
    "models": 2,
-   "playableCards": 380,
+   "playableCards": 386,
    "detailFetches": 70,
    "newlySeen": 70
   }
  },
  "sourceErrors": [],
- "candidatesDiscovered": 402,
- "queue": 209,
- "skippedDuplicates": 144,
- "skippedPending": 48,
+ "candidatesDiscovered": 452,
+ "queue": 232,
+ "skippedDuplicates": 145,
+ "skippedPending": 68,
  "processed": 36,
- "remainingUnprocessed": 173,
- "addedCount": 15,
+ "remainingUnprocessed": 196,
+ "addedCount": 17,
  "plannedAdditions": [],
  "added": [
   {
-   "id": "childhood-rug-racer",
+   "id": "childhood-rug-racer-2",
    "title": "Childhood Rug Racer",
    "url": "https://noclipepe.com/rug/",
    "model": "Claude Fable 5.2",
@@ -43,7 +43,7 @@
    "listing": "https://github.com/BeatAPI/awesome-ai-games"
   },
   {
-   "id": "rambo-dino",
+   "id": "rambo-dino-2",
    "title": "Rambo Dino",
    "url": "https://noclipepe.com/dino/",
    "model": "Claude Fable 5.2",
@@ -53,7 +53,7 @@
    "listing": "https://github.com/BeatAPI/awesome-ai-games"
   },
   {
-   "id": "pattinson-verse-2",
+   "id": "pattinson-verse",
    "title": "Pattinson-Verse",
    "url": "https://noclipepe.com/pattinson-verse/",
    "model": "Claude Fable 5.2",
@@ -63,7 +63,7 @@
    "listing": "https://github.com/BeatAPI/awesome-ai-games"
   },
   {
-   "id": "poke-dodge-2",
+   "id": "poke-dodge",
    "title": "Poke Dodge",
    "url": "https://poke-jam.vercel.app/",
    "model": "Claude Fable 5.2",
@@ -73,7 +73,7 @@
    "listing": "https://github.com/BeatAPI/awesome-ai-games"
   },
   {
-   "id": "paletterider-cycle-through-famous-paintings-2",
+   "id": "paletterider-cycle-through-famous-paintings",
    "title": "PaletteRider — cycle through famous paintings",
    "url": "https://aashishgtbit.github.io/PaletteRider/?chapter=3&spot=merge",
    "model": "Claude Fable 5.2",
@@ -83,7 +83,7 @@
    "listing": "https://github.com/BeatAPI/awesome-ai-games"
   },
   {
-   "id": "napoleon-x-locke-2",
+   "id": "napoleon-x-locke",
    "title": "Napoleon x Locke",
    "url": "https://www.napolehim.com/",
    "model": "Claude Fable 5.2",
@@ -93,29 +93,9 @@
    "listing": "https://github.com/BeatAPI/awesome-ai-games"
   },
   {
-   "id": "world-of-claudecraft",
-   "title": "World of Claudecraft",
-   "url": "https://claudecraft-arena.pages.dev/",
-   "model": "Claude Opus 5.6",
-   "chapter": "scenes",
-   "stylised": false,
-   "source": "awesome-opus",
-   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
-  },
-  {
-   "id": "torchlight-depths",
-   "title": "Torchlight Depths",
-   "url": "https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/",
-   "model": "Claude Opus 5.6",
-   "chapter": "stylised",
-   "stylised": true,
-   "source": "awesome-opus",
-   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
-  },
-  {
-   "id": "boris-bikes",
-   "title": "Boris Bikes",
-   "url": "https://borisbikes.terminum.ai/",
+   "id": "arrakeen",
+   "title": "Arrakeen",
+   "url": "https://sandwake.apps.grok.bot/",
    "model": "Claude Opus 5.6",
    "chapter": "driving",
    "stylised": false,
@@ -123,9 +103,9 @@
    "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
   },
   {
-   "id": "fall-up",
-   "title": "Fall Up",
-   "url": "https://kerem-turhan.github.io/fall-up/",
+   "id": "rain-stage-viii",
+   "title": "Rain Stage VIII",
+   "url": "https://rain.dhruvsaroha.space/",
    "model": "Claude Opus 5.6",
    "chapter": "driving",
    "stylised": false,
@@ -133,19 +113,19 @@
    "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
   },
   {
-   "id": "qingmian",
-   "title": "青面",
-   "url": "https://qingmian.dev/",
+   "id": "vespera",
+   "title": "Véspera",
+   "url": "https://games.nicks.work/lisboa1755/",
    "model": "Claude Opus 5.6",
-   "chapter": "stylised",
-   "stylised": true,
+   "chapter": "water",
+   "stylised": false,
    "source": "awesome-opus",
    "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
   },
   {
-   "id": "lazaret",
-   "title": "LAZARET",
-   "url": "https://lazero.pages.dev/",
+   "id": "fighterz-tactics",
+   "title": "FighterZ Tactics",
+   "url": "https://dragonballtft.online/",
    "model": "Claude Opus 5.6",
    "chapter": "shooters",
    "stylised": false,
@@ -153,9 +133,9 @@
    "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
   },
   {
-   "id": "times-table-switch-eras-and-genres",
-   "title": "Times Table — Switch eras and genres",
-   "url": "https://play-times-table.netlify.app/",
+   "id": "galsen-run",
+   "title": "Galsen Run",
+   "url": "https://galsen-run.vercel.app/",
    "model": "Claude Opus 5.6",
    "chapter": "scenes",
    "stylised": false,
@@ -163,9 +143,19 @@
    "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
   },
   {
-   "id": "desk-blackhole",
-   "title": "机の上のブラックホール",
-   "url": "https://desk-blackhole.pages.dev/",
+   "id": "wakefire",
+   "title": "Wakefire",
+   "url": "https://wakefire.vercel.app/?c=fumetto",
+   "model": "Claude Opus 5.6",
+   "chapter": "driving",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "instar",
+   "title": "INSTAR",
+   "url": "https://samg-coder.github.io/instar/",
    "model": "Claude Opus 5.6",
    "chapter": "scenes",
    "stylised": false,
@@ -173,20 +163,50 @@
    "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
   },
   {
-   "id": "tengei",
-   "title": "天鯨 Tengei",
-   "url": "https://tilna-tengei.pages.dev/",
+   "id": "thin-air",
+   "title": "Thin Air",
+   "url": "https://thinair.hridya.tech/",
    "model": "Claude Opus 5.6",
-   "chapter": "flight",
+   "chapter": "sports",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "soma-drive",
+   "title": "SoMa Drive",
+   "url": "https://www.hashimkhawaja.com/drive-around-soma",
+   "model": "Claude Opus 5.6",
+   "chapter": "driving",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "amekiri-rhythm-action",
+   "title": "AMEKIRI — Rhythm action",
+   "url": "https://genkifine.com/play/amekiri/",
+   "model": "Claude Opus 5.6",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "mumbai-auto",
+   "title": "Mumbai Auto",
+   "url": "https://mumbai-auto.vercel.app/",
+   "model": "Claude Opus 5.6",
+   "chapter": "driving",
    "stylised": false,
    "source": "awesome-opus",
    "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
   }
  ],
- "pendingTotal": 69,
+ "pendingTotal": 88,
  "pendingReasons": {
-  "no-playable-canvas": 33,
-  "screenshot-failed": 17,
+  "no-playable-canvas": 47,
+  "screenshot-failed": 22,
   "sign-in": 5,
   "http-status": 4,
   "not-a-game-link": 3,
@@ -199,5 +219,5 @@
  "deployAttempted": true,
  "deployOk": false,
  "deployMessage": "Deploy upload failed: 403 {\"error\":\"Account credit usage exceeded - new deploys are blocked until credits are added\"}",
- "durationSec": 1212.1
+ "durationSec": 1527.1
 }
