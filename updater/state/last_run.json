@@ -1,7 +1,7 @@
 {
- "startedAt": "2026-12-28T16:28:24+00:00",
- "finishedAt": "2026-12-28T16:42:52+00:00",
- "date": "2026-12-28",
+ "startedAt": "2026-12-29T14:56:47+00:00",
+ "finishedAt": "2026-12-29T15:12:38+00:00",
+ "date": "2026-12-29",
  "dryRun": false,
  "sources": [
   "beatapi",
@@ -13,27 +13,27 @@
    "playable": 135
   },
   "awesome-opus": {
-   "cards": 343
+   "cards": 379
   },
   "agentplugins": {
    "models": 2,
    "playableCards": 386,
-   "detailFetches": 42,
-   "newlySeen": 42
+   "detailFetches": 0,
+   "newlySeen": 0
   }
  },
  "sourceErrors": [],
- "candidatesDiscovered": 520,
- "queue": 249,
- "skippedDuplicates": 168,
- "skippedPending": 103,
+ "candidatesDiscovered": 514,
+ "queue": 221,
+ "skippedDuplicates": 176,
+ "skippedPending": 117,
  "processed": 36,
- "remainingUnprocessed": 213,
- "addedCount": 22,
+ "remainingUnprocessed": 185,
+ "addedCount": 21,
  "plannedAdditions": [],
  "added": [
   {
-   "id": "childhood-rug-racer-2",
+   "id": "childhood-rug-racer",
    "title": "Childhood Rug Racer",
    "url": "https://noclipepe.com/rug/",
    "model": "Claude Fable 5.2",
@@ -43,7 +43,7 @@
    "listing": "https://github.com/BeatAPI/awesome-ai-games"
   },
   {
-   "id": "rambo-dino-2",
+   "id": "rambo-dino",
    "title": "Rambo Dino",
    "url": "https://noclipepe.com/dino/",
    "model": "Claude Fable 5.2",
@@ -53,7 +53,7 @@
    "listing": "https://github.com/BeatAPI/awesome-ai-games"
   },
   {
-   "id": "pattinson-verse",
+   "id": "pattinson-verse-2",
    "title": "Pattinson-Verse",
    "url": "https://noclipepe.com/pattinson-verse/",
    "model": "Claude Fable 5.2",
@@ -63,7 +63,7 @@
    "listing": "https://github.com/BeatAPI/awesome-ai-games"
   },
   {
-   "id": "poke-dodge",
+   "id": "poke-dodge-2",
    "title": "Poke Dodge",
    "url": "https://poke-jam.vercel.app/",
    "model": "Claude Fable 5.2",
@@ -73,7 +73,7 @@
    "listing": "https://github.com/BeatAPI/awesome-ai-games"
   },
   {
-   "id": "paletterider-cycle-through-famous-paintings",
+   "id": "paletterider-cycle-through-famous-paintings-2",
    "title": "PaletteRider — cycle through famous paintings",
    "url": "https://aashishgtbit.github.io/PaletteRider/?chapter=3&spot=merge",
    "model": "Claude Fable 5.2",
@@ -83,7 +83,7 @@
    "listing": "https://github.com/BeatAPI/awesome-ai-games"
   },
   {
-   "id": "napoleon-x-locke",
+   "id": "napoleon-x-locke-2",
    "title": "Napoleon x Locke",
    "url": "https://www.napolehim.com/",
    "model": "Claude Fable 5.2",
@@ -93,7 +93,7 @@
    "listing": "https://github.com/BeatAPI/awesome-ai-games"
   },
   {
-   "id": "ashline",
+   "id": "ashline-2",
    "title": "ASHLINE",
    "url": "https://www.woodxbt.xyz/volcano",
    "model": "Claude Opus 5.6",
@@ -103,29 +103,19 @@
    "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
   },
   {
-   "id": "wrong-way-chicken",
-   "title": "Wrong Way Chicken",
-   "url": "https://wrongwaychicken.ohscene.com/",
+   "id": "breakwater",
+   "title": "Breakwater",
+   "url": "https://atlasscales.app/play/breakwater/",
    "model": "Claude Opus 5.6",
-   "chapter": "driving",
+   "chapter": "shooters",
    "stylised": false,
    "source": "awesome-opus",
    "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
   },
   {
-   "id": "high-pass",
-   "title": "High Pass",
-   "url": "https://highpass.alexmichael.net/",
-   "model": "Claude Opus 5.6",
-   "chapter": "driving",
-   "stylised": false,
-   "source": "awesome-opus",
-   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
-  },
-  {
-   "id": "the-lights-of-ventosa",
-   "title": "The Lights of Ventosa",
-   "url": "https://flight-simulator-game.antonmos25.workers.dev/",
+   "id": "tidenook",
+   "title": "Tidenook",
+   "url": "https://meshy.land/games/tidenook-xlfcimaf26dv",
    "model": "Claude Opus 5.6",
    "chapter": "scenes",
    "stylised": false,
@@ -133,57 +123,17 @@
    "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
   },
   {
-   "id": "gfl-gridiron-football-league",
-   "title": "GFL: Gridiron Football League",
-   "url": "https://tesana.com/game/gfl-gridiron-football-league/play",
+   "id": "sitting-up",
+   "title": "Sitting Up",
+   "url": "https://rezait00.github.io/sitting-up/",
    "model": "Claude Opus 5.6",
-   "chapter": "sports",
+   "chapter": "shooters",
    "stylised": false,
    "source": "awesome-opus",
    "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
   },
   {
-   "id": "pulp",
-   "title": "PULP",
-   "url": "https://playpulp.vercel.app/",
-   "model": "Claude Opus 5.6",
-   "chapter": "scenes",
-   "stylised": false,
-   "source": "awesome-opus",
-   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
-  },
-  {
-   "id": "castle-siege",
-   "title": "Castle Siege",
-   "url": "https://castle-siege-ochre.vercel.app/",
-   "model": "Claude Opus 5.6",
-   "chapter": "scenes",
-   "stylised": false,
-   "source": "awesome-opus",
-   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
-  },
-  {
-   "id": "body-cam-2-breach",
-   "title": "BODY-CAM 2: BREACH",
-   "url": "https://tesana.com/game/body-cam-2-breach/play",
-   "model": "Claude Opus 5.6",
-   "chapter": "scenes",
-   "stylised": false,
-   "source": "awesome-opus",
-   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
-  },
-  {
-   "id": "aftershift-gt",
-   "title": "Aftershift GT",
-   "url": "https://aftershift-rush.vercel.app/",
-   "model": "Claude Opus 5.6",
-   "chapter": "driving",
-   "stylised": false,
-   "source": "awesome-opus",
-   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
-  },
-  {
-   "id": "call-of-roque-2",
+   "id": "call-of-roque",
    "title": "Call of Roque",
    "url": "https://callofroque.roqueos.com/en/",
    "model": "Claude Opus 5.6",
@@ -193,39 +143,29 @@
    "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
   },
   {
-   "id": "midnight-sprint",
-   "title": "Midnight Sprint",
-   "url": "https://midnight-sprint-seven.vercel.app/",
+   "id": "cindermount",
+   "title": "Cindermount",
+   "url": "https://play.la-minute-ia.fr/cendremont/",
    "model": "Claude Opus 5.6",
-   "chapter": "cities",
+   "chapter": "stylised",
+   "stylised": true,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "aegis-skybound",
+   "title": "AEGIS SKYBOUND",
+   "url": "https://aegis-skybound.mogami.dev/",
+   "model": "Claude Opus 5.6",
+   "chapter": "flight",
    "stylised": false,
    "source": "awesome-opus",
    "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
   },
   {
-   "id": "black-salt",
-   "title": "Black Salt",
-   "url": "https://black-salt-convoy.vercel.app/",
-   "model": "Claude Opus 5.6",
-   "chapter": "driving",
-   "stylised": false,
-   "source": "awesome-opus",
-   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
-  },
-  {
-   "id": "blue-hour",
-   "title": "Blue Hour",
-   "url": "https://rezait00.github.io/blue-hour/",
-   "model": "Claude Opus 5.6",
-   "chapter": "cities",
-   "stylised": false,
-   "source": "awesome-opus",
-   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
-  },
-  {
-   "id": "kiraz-gecidi",
-   "title": "Kiraz Geçidi",
-   "url": "https://kiraz-gecidi.vercel.app/",
+   "id": "clawd-wins",
+   "title": "Clawd Wins",
+   "url": "https://clawdwins.pages.dev/",
    "model": "Claude Opus 5.6",
    "chapter": "driving",
    "stylised": false,
@@ -233,34 +173,84 @@
    "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
   },
   {
-   "id": "afterglow",
-   "title": "Afterglow",
-   "url": "https://lkuczborski.github.io/Afterglow/",
+   "id": "crab-park",
+   "title": "Crab Park",
+   "url": "https://max-lindberg.github.io/skispil/",
    "model": "Claude Opus 5.6",
-   "chapter": "driving",
+   "chapter": "sports",
    "stylised": false,
    "source": "awesome-opus",
    "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
   },
   {
-   "id": "blade-lab",
-   "title": "Blade Lab",
-   "url": "https://blade-lab.pages.dev/",
+   "id": "night-market-sword-run",
+   "title": "Night Market: Sword Run",
+   "url": "https://night-market-blade.vercel.app/",
    "model": "Claude Opus 5.6",
    "chapter": "scenes",
    "stylised": false,
    "source": "awesome-opus",
    "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "coo",
+   "title": "COO",
+   "url": "https://coo.mx/",
+   "model": "Claude Opus 5.6",
+   "chapter": "flight",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "cat-vs-tree",
+   "title": "Cat vs Tree",
+   "url": "https://catvstree-game.netlify.app/",
+   "model": "Claude Opus 5.6",
+   "chapter": "scenes",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "911-gt3-rs",
+   "title": "911 GT3 RS",
+   "url": "https://porsche-911-umber.vercel.app/",
+   "model": "Claude Opus 5.6",
+   "chapter": "scenes",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "monsoon-riot",
+   "title": "Monsoon Riot",
+   "url": "https://blur.chirostudio.xyz/",
+   "model": "Claude Opus 5.6",
+   "chapter": "driving",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "sidecut",
+   "title": "Sidecut",
+   "url": "https://playsidecut.com/",
+   "model": "Claude Opus 5.6",
+   "chapter": "sports",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
   }
  ],
- "pendingTotal": 119,
+ "pendingTotal": 134,
  "pendingReasons": {
-  "no-playable-canvas": 68,
-  "screenshot-failed": 26,
+  "no-playable-canvas": 76,
+  "screenshot-failed": 31,
   "sign-in": 7,
   "http-status": 5,
-  "not-a-game-link": 4,
-  "title-mismatch": 3,
+  "not-a-game-link": 5,
+  "title-mismatch": 4,
   "not-https": 2,
   "timeout": 2,
   "navigation-error": 1,
@@ -269,5 +259,5 @@
  "deployAttempted": true,
  "deployOk": false,
  "deployMessage": "Deploy upload failed: 403 {\"error\":\"Account credit usage exceeded - new deploys are blocked until credits are added\"}",
- "durationSec": 867.4
+ "durationSec": 951.5
 }
