@@ -1,6 +1,1179 @@
 {
- "updatedAt": "2026-12-29T15:11:26+00:00",
+ "updatedAt": "2026-12-30T14:29:06+00:00",
  "items": [
+  {
+   "id": "athens-summer-games",
+   "title": "Athens Summer Games",
+   "desc": "Compete in 36 summer sports events with up to 8 players online.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@ElGreco97547844",
+   "likes": 17,
+   "url": "https://war-zone.gr/games/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "sports",
+   "topic": "sports",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2026-12-30",
+   "addedLabel": "30 Dec 2026",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-30T14:29:06+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 30 Dec 2026",
+    "source": "https://war-zone.gr/games/",
+    "file": "thumbs/athens-summer-games.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-30T14:29:06+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 160.11,
+     "std": 46.47,
+     "colors": 174,
+     "dominant": 0.113
+    }
+   }
+  },
+  {
+   "id": "scoville-valley",
+   "title": "Scoville Valley",
+   "desc": "Run a small farm. The developer used Opus 5.6 to improve the graphics.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@wyltek1",
+   "likes": 17,
+   "url": "https://wyltekindustries.com/games/scoville-valley/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "scenes",
+   "topic": "scenes",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2026-12-30",
+   "addedLabel": "30 Dec 2026",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-30T14:28:31+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 30 Dec 2026",
+    "source": "https://wyltekindustries.com/games/scoville-valley/",
+    "file": "thumbs/scoville-valley.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-30T14:28:31+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 66.42,
+     "std": 22.88,
+     "colors": 128,
+     "dominant": 0.398
+    }
+   }
+  },
+  {
+   "id": "khaali-taxi",
+   "title": "Khaali Taxi",
+   "desc": "Drive a vintage Padmini taxi through Mumbai.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@bheeminsane",
+   "likes": 17,
+   "url": "https://ashishkkumar.github.io/khaali-taxi/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "driving",
+   "topic": "driving",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2026-12-30",
+   "addedLabel": "30 Dec 2026",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-30T14:28:05+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 30 Dec 2026",
+    "source": "https://ashishkkumar.github.io/khaali-taxi/",
+    "file": "thumbs/khaali-taxi.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-30T14:28:05+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 85.8,
+     "std": 49.31,
+     "colors": 79,
+     "dominant": 0.124
+    }
+   }
+  },
+  {
+   "id": "leave-a-light-on",
+   "title": "Leave a Light On",
+   "desc": "Cross the dunes and explore a street buried in sand.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@SyntheticBeef",
+   "likes": 18,
+   "url": "https://xp9.com/leave-a-light-on/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "cities",
+   "topic": "cities",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2026-12-30",
+   "addedLabel": "30 Dec 2026",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-30T14:26:47+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 30 Dec 2026",
+    "source": "https://xp9.com/leave-a-light-on/",
+    "file": "thumbs/leave-a-light-on.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-30T14:26:47+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 58.06,
+     "std": 24.08,
+     "colors": 69,
+     "dominant": 0.212
+    }
+   }
+  },
+  {
+   "id": "tramontane",
+   "title": "Tramontane",
+   "desc": "Race a mountain bike down forest trails solo or with friends online.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@freudix_",
+   "likes": 20,
+   "url": "https://tramontane.freudix.studio/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "driving",
+   "topic": "driving",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2026-12-30",
+   "addedLabel": "30 Dec 2026",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-30T14:23:10+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 30 Dec 2026",
+    "source": "https://tramontane.freudix.studio/",
+    "file": "thumbs/tramontane.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-30T14:23:10+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 161.24,
+     "std": 72.63,
+     "colors": 55,
+     "dominant": 0.246
+    }
+   }
+  },
+  {
+   "id": "splash-gp-the-christmas-race",
+   "title": "Splash GP: The Christmas Race",
+   "desc": "Boost along a Christmas water circuit and pull off backflips in the air.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@defisensei7",
+   "likes": 21,
+   "url": "https://splash-gp.netlify.app/christmas/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "driving",
+   "topic": "driving",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2026-12-30",
+   "addedLabel": "30 Dec 2026",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-30T14:22:41+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 30 Dec 2026",
+    "source": "https://splash-gp.netlify.app/christmas/",
+    "file": "thumbs/splash-gp-the-christmas-race.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-30T14:22:41+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 117.76,
+     "std": 55.93,
+     "colors": 186,
+     "dominant": 0.061
+    }
+   }
+  },
+  {
+   "id": "snow-day",
+   "title": "Snow Day",
+   "desc": "Build snow walls and blast holes in them in a 3v3 snowball fight.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@systemsweird",
+   "likes": 22,
+   "url": "https://jessecorrington.com/games/snow-day/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "sports",
+   "topic": "sports",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2026-12-30",
+   "addedLabel": "30 Dec 2026",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-30T14:21:53+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 30 Dec 2026",
+    "source": "https://jessecorrington.com/games/snow-day/",
+    "file": "thumbs/snow-day.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-30T14:21:53+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 66.66,
+     "std": 41.21,
+     "colors": 61,
+     "dominant": 0.24
+    }
+   }
+  },
+  {
+   "id": "darkstore-party",
+   "title": "Darkstore Party",
+   "desc": "Order stock, refill shelves and pack orders, then hire staff to keep the warehouse running.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@ferminrp",
+   "likes": 22,
+   "url": "https://darkstore.party/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "scenes",
+   "topic": "scenes",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2026-12-30",
+   "addedLabel": "30 Dec 2026",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-30T14:21:41+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 30 Dec 2026",
+    "source": "https://darkstore.party/",
+    "file": "thumbs/darkstore-party.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-30T14:21:41+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 155.64,
+     "std": 45.25,
+     "colors": 113,
+     "dominant": 0.256
+    }
+   }
+  },
+  {
+   "id": "sperm-race",
+   "title": "Sperm Race",
+   "desc": "Race seven rivals through a winding tunnel. Dodge spinning bars and immune cells, then time your boost to reach the egg first.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@defisensei7",
+   "likes": 23,
+   "url": "https://play-sperm-race.vercel.app/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "driving",
+   "topic": "driving",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2026-12-30",
+   "addedLabel": "30 Dec 2026",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-30T14:21:20+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 30 Dec 2026",
+    "source": "https://play-sperm-race.vercel.app/",
+    "file": "thumbs/sperm-race.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-30T14:21:20+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 79.73,
+     "std": 38.26,
+     "colors": 113,
+     "dominant": 0.119
+    }
+   }
+  },
+  {
+   "id": "nth-lap",
+   "title": "Nth Lap",
+   "desc": "Take a Formula 4 car through all 14 turns at Palmer.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@macewen",
+   "likes": 23,
+   "url": "https://nthlap.com/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "driving",
+   "topic": "driving",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2026-12-30",
+   "addedLabel": "30 Dec 2026",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-30T14:21:01+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 30 Dec 2026",
+    "source": "https://nthlap.com/",
+    "file": "thumbs/nth-lap.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-30T14:21:01+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 68.51,
+     "std": 60.55,
+     "colors": 73,
+     "dominant": 0.351
+    }
+   }
+  },
+  {
+   "id": "mega-k-o",
+   "title": "MEGA K.O.",
+   "desc": "Put on the gloves and box in first person in a 3D ring.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@madeitallback",
+   "likes": 23,
+   "url": "https://megako.online/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "scenes",
+   "topic": "scenes",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2026-12-30",
+   "addedLabel": "30 Dec 2026",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-30T14:20:53+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 30 Dec 2026",
+    "source": "https://megako.online/",
+    "file": "thumbs/mega-k-o.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-30T14:20:53+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 96.35,
+     "std": 61.41,
+     "colors": 263,
+     "dominant": 0.119
+    }
+   }
+  },
+  {
+   "id": "moon-rally",
+   "title": "Moon Rally",
+   "desc": "Take the wheel on the Moon and float over jumps in one-sixth gravity. The entire game fits in a single 14.7 MB HTML file.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@tang_mew43539",
+   "likes": 43,
+   "url": "https://moonrally.racing/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "driving",
+   "topic": "driving",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2026-12-30",
+   "addedLabel": "30 Dec 2026",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-30T14:20:08+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 30 Dec 2026",
+    "source": "https://moonrally.racing/",
+    "file": "thumbs/moon-rally.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-30T14:20:08+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 11.35,
+     "std": 9.22,
+     "colors": 20,
+     "dominant": 0.987
+    }
+   }
+  },
+  {
+   "id": "rift-downhill",
+   "title": "Rift Downhill",
+   "desc": "Eight riders start at the summit. Take shortcuts and jump a broken bridge in a mountain bike race to the bottom.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@LoreAndLag",
+   "likes": 46,
+   "url": "https://rift.loreandlag.com/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "driving",
+   "topic": "driving",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2026-12-30",
+   "addedLabel": "30 Dec 2026",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-30T14:20:02+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 30 Dec 2026",
+    "source": "https://rift.loreandlag.com/",
+    "file": "thumbs/rift-downhill.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-30T14:20:02+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 14.92,
+     "std": 21.52,
+     "colors": 20,
+     "dominant": 0.976
+    }
+   }
+  },
+  {
+   "id": "four-hours",
+   "title": "Four Hours",
+   "desc": "Complete all 58 steps of a simulated heart transplant before the clock runs out.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@Alexxcastlee",
+   "likes": 95,
+   "url": "https://four-hours.vercel.app/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "scenes",
+   "topic": "scenes",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2026-12-30",
+   "addedLabel": "30 Dec 2026",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-30T14:18:29+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 30 Dec 2026",
+    "source": "https://four-hours.vercel.app/",
+    "file": "thumbs/four-hours.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-30T14:18:29+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 128.63,
+     "std": 54.43,
+     "colors": 46,
+     "dominant": 0.643
+    }
+   }
+  },
+  {
+   "id": "call-of-roque-2",
+   "title": "Call of Roque",
+   "desc": "A multiplayer tactical shooter in the browser.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@R0qu3R1b31r0",
+   "likes": 117,
+   "url": "https://callofroque.roqueos.com/en/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "shooters",
+   "topic": "shooters",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2026-12-30",
+   "addedLabel": "30 Dec 2026",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-30T14:18:21+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 30 Dec 2026",
+    "source": "https://callofroque.roqueos.com/en/",
+    "file": "thumbs/call-of-roque-2.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-30T14:18:21+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 39.68,
+     "std": 29.69,
+     "colors": 54,
+     "dominant": 0.38
+    }
+   }
+  },
+  {
+   "id": "apex-riviera",
+   "title": "APEX Riviera",
+   "desc": "Drift along the coast to recharge your nitro, then boost into rivals to knock them aside.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@ektelligence",
+   "likes": 203,
+   "url": "https://apex-riviera.vercel.app/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "driving",
+   "topic": "driving",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2026-12-30",
+   "addedLabel": "30 Dec 2026",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-30T14:16:53+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 30 Dec 2026",
+    "source": "https://apex-riviera.vercel.app/",
+    "file": "thumbs/apex-riviera.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-30T14:16:53+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 73.39,
+     "std": 61.54,
+     "colors": 129,
+     "dominant": 0.176
+    }
+   }
+  },
+  {
+   "id": "yellow-shift-midtown-taxi",
+   "title": "Yellow Shift: Midtown Taxi",
+   "desc": "Take a yellow cab from Times Square to Grand Central in 60 seconds.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@ektelligence",
+   "likes": 509,
+   "url": "https://yellow-shift-nyc.vercel.app/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "driving",
+   "topic": "driving",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2026-12-30",
+   "addedLabel": "30 Dec 2026",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-30T14:16:09+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 30 Dec 2026",
+    "source": "https://yellow-shift-nyc.vercel.app/",
+    "file": "thumbs/yellow-shift-midtown-taxi.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-30T14:16:09+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 56.53,
+     "std": 57.66,
+     "colors": 87,
+     "dominant": 0.407
+    }
+   }
+  },
+  {
+   "id": "napoleon-x-locke",
+   "title": "Napoleon x Locke",
+   "desc": "Ride Napoleon's winged horse through Egypt, Italy, Paris and Saint Helena. Claim the crown, fly the roadster, pop the balloons.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@lockeorca",
+   "likes": 9,
+   "url": "https://www.napolehim.com/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "flight",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-30",
+   "addedLabel": "30 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-30T14:14:17+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 30 Dec 2026",
+    "source": "https://www.napolehim.com/",
+    "file": "thumbs/napoleon-x-locke.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-30T14:14:17+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 131.15,
+     "std": 46.62,
+     "colors": 80,
+     "dominant": 0.141
+    }
+   }
+  },
+  {
+   "id": "paletterider-cycle-through-famous-paintings",
+   "title": "PaletteRider — cycle through famous paintings",
+   "desc": "Ride a bicycle through cities from Klee's Castle and Sun and Van Gogh's Café Terrace at Night; the music was made by Fable 5.2 too.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@Aashish_Tiwari_",
+   "likes": 10,
+   "url": "https://aashishgtbit.github.io/PaletteRider/?chapter=3&spot=merge",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "driving",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-30",
+   "addedLabel": "30 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-30T14:13:39+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 30 Dec 2026",
+    "source": "https://aashishgtbit.github.io/PaletteRider/?chapter=3&spot=merge",
+    "file": "thumbs/paletterider-cycle-through-famous-paintings.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-30T14:13:39+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 64.28,
+     "std": 49.35,
+     "colors": 104,
+     "dominant": 0.21
+    }
+   }
+  },
+  {
+   "id": "poke-dodge",
+   "title": "Poke Dodge",
+   "desc": "A 2v2 Pokemon x dodgeball mashup with NBA Jam flavor: gym ladder, type matchups and held items, on a Three.js stage.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@crtvTeknologist",
+   "likes": 14,
+   "url": "https://poke-jam.vercel.app/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "shooters",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-30",
+   "addedLabel": "30 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-30T14:13:25+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 30 Dec 2026",
+    "source": "https://poke-jam.vercel.app/",
+    "file": "thumbs/poke-dodge.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-30T14:13:25+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 42.87,
+     "std": 13.51,
+     "colors": 65,
+     "dominant": 0.756
+    }
+   }
+  },
+  {
+   "id": "pattinson-verse",
+   "title": "Pattinson-Verse",
+   "desc": "An arcade brawler that puts Robert Pattinson's roles in one game: James Bond, Batman, Hogwarts, Twilight and Dune. Built with GPT-6.2 Astra and Fable 5.2.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@noclipepe",
+   "likes": 17,
+   "url": "https://noclipepe.com/pattinson-verse/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "shooters",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-30",
+   "addedLabel": "30 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-30T14:13:19+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 30 Dec 2026",
+    "source": "https://noclipepe.com/pattinson-verse/",
+    "file": "thumbs/pattinson-verse.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-30T14:13:19+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 491.1875,
+     "x": 0,
+     "y": 64,
+     "visible": true
+    },
+    "image": {
+     "mean": 124.69,
+     "std": 76.57,
+     "colors": 89,
+     "dominant": 0.157
+    }
+   }
+  },
+  {
+   "id": "rambo-dino-2",
+   "title": "Rambo Dino",
+   "desc": "The Chrome T-Rex game, rebuilt. Compared against Opus 5.5, Gemini 4 Carbon and GPT-6 Astra.",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@noclipepe",
+   "likes": 183,
+   "url": "https://noclipepe.com/dino/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "driving",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-30",
+   "addedLabel": "30 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-30T14:13:12+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 30 Dec 2026",
+    "source": "https://noclipepe.com/dino/",
+    "file": "thumbs/rambo-dino-2.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-30T14:13:12+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 172.47,
+     "std": 31.14,
+     "colors": 80,
+     "dominant": 0.408
+    }
+   }
+  },
+  {
+   "id": "childhood-rug-racer-2",
+   "title": "Childhood Rug Racer",
+   "desc": "A racing game on your childhood play rug, same prompt as GPT-6.2 Sol. The author calls the model \"Fable 5.5 (routing)\".",
+   "model": "Claude Fable 5.2",
+   "modelFamily": "Claude Fable 5.2",
+   "models": [
+    "Claude Fable 5.2"
+   ],
+   "creator": "@noclipepe",
+   "likes": 429,
+   "url": "https://noclipepe.com/rug/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "driving",
+   "stylised": true,
+   "source": "Auto-added from BeatAPI / awesome-ai-games",
+   "autoAdded": true,
+   "addedOn": "2026-12-30",
+   "addedLabel": "30 Dec 2026",
+   "discoveredVia": "beatapi",
+   "sourceListing": "https://github.com/BeatAPI/awesome-ai-games",
+   "modelEvidence": "BeatAPI awesome-ai-games listing (modelLabel field)",
+   "sourceAdded": null,
+   "verifiedAt": "2026-12-30T14:13:02+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 30 Dec 2026",
+    "source": "https://noclipepe.com/rug/",
+    "file": "thumbs/childhood-rug-racer-2.webp"
+   },
+   "verification": {
+    "checkedAt": "2026-12-30T14:13:02+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 145.81,
+     "std": 26.71,
+     "colors": 181,
+     "dominant": 0.108
+    }
+   }
+  },
   {
    "id": "sidecut",
    "title": "Sidecut",
