@@ -1,6 +1,6 @@
 {
- "startedAt": "2027-01-01T07:45:54+00:00",
- "finishedAt": "2027-01-01T07:46:41+00:00",
+ "startedAt": "2027-01-01T14:53:28+00:00",
+ "finishedAt": "2027-01-01T15:12:17+00:00",
  "date": "2027-01-01",
  "dryRun": false,
  "sources": [
@@ -13,7 +13,7 @@
    "playable": 135
   },
   "awesome-opus": {
-   "cards": 454
+   "cards": 464
   },
   "agentplugins": {
    "models": 2,
@@ -23,19 +23,59 @@
   }
  },
  "sourceErrors": [],
- "candidatesDiscovered": 589,
- "queue": 206,
- "skippedDuplicates": 227,
- "skippedPending": 156,
- "processed": 4,
- "remainingUnprocessed": 202,
- "addedCount": 4,
+ "candidatesDiscovered": 599,
+ "queue": 214,
+ "skippedDuplicates": 230,
+ "skippedPending": 155,
+ "processed": 36,
+ "remainingUnprocessed": 178,
+ "addedCount": 21,
  "plannedAdditions": [],
  "added": [
   {
-   "id": "bliss-exe",
-   "title": "bliss.exe",
-   "url": "https://anstap-bliss.pages.dev/",
+   "id": "foreign-strands",
+   "title": "Foreign Strands",
+   "url": "https://foreignstrands.com/",
+   "model": "Claude Opus 5.6",
+   "chapter": "scenes",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "boxing-time",
+   "title": "Boxing Time",
+   "url": "https://boxing-time-pi.vercel.app/",
+   "model": "Claude Opus 5.6",
+   "chapter": "sports",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "last-second",
+   "title": "Last Second",
+   "url": "https://skydiveshot.vercel.app/",
+   "model": "Claude Opus 5.6",
+   "chapter": "scenes",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "lagos-run",
+   "title": "Lagos Run",
+   "url": "https://lagos-run.ayyoweb3.workers.dev/",
+   "model": "Claude Opus 5.6",
+   "chapter": "scenes",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "fetch-the-midtown-sprint",
+   "title": "FETCH: The Midtown Sprint",
+   "url": "https://fetch-midtown.vercel.app/",
    "model": "Claude Opus 5.6",
    "chapter": "driving",
    "stylised": false,
@@ -43,19 +83,19 @@
    "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
   },
   {
-   "id": "call-of-roque-2",
-   "title": "Call of Roque",
-   "url": "https://callofroque.roqueos.com/en/",
+   "id": "a4-racer",
+   "title": "A4 Racer",
+   "url": "https://a4-racer.vercel.app/",
    "model": "Claude Opus 5.6",
-   "chapter": "shooters",
+   "chapter": "driving",
    "stylised": false,
    "source": "awesome-opus",
    "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
   },
   {
-   "id": "bread-and-bolts",
-   "title": "Bread and Bolts",
-   "url": "https://breadandbolts.dmytrokrasun.com/",
+   "id": "echoes-of-the-monsoon",
+   "title": "Echoes of the Monsoon",
+   "url": "https://play-echoes-of-the-monsoon.vercel.app/",
    "model": "Claude Opus 5.6",
    "chapter": "scenes",
    "stylised": false,
@@ -63,31 +103,162 @@
    "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
   },
   {
-   "id": "nobody-pick-up-the-phone",
-   "title": "Nobody Pick Up the Phone",
-   "url": "https://nobody.gavinpurcell.com/",
+   "id": "last-rinse-block-13",
+   "title": "Last Rinse: Block 13",
+   "url": "https://last-rinse-30.vercel.app/",
    "model": "Claude Opus 5.6",
    "chapter": "scenes",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "offline",
+   "title": "OFFLINE",
+   "url": "https://offline-dino.pages.dev/",
+   "model": "Claude Opus 5.6",
+   "chapter": "scenes",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "fireline-air-ground-rescue",
+   "title": "FIRELINE: Air & Ground Rescue",
+   "url": "https://fireline-rescue-27.vercel.app/",
+   "model": "Claude Opus 5.6",
+   "chapter": "driving",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "slipstream",
+   "title": "Slipstream",
+   "url": "https://slipstream-tags.vercel.app/",
+   "model": "Claude Opus 5.6",
+   "chapter": "driving",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "the-last-penguin",
+   "title": "The Last Penguin",
+   "url": "https://penguin-last-ice.vercel.app/",
+   "model": "Claude Opus 5.6",
+   "chapter": "water",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "sky-post",
+   "title": "Sky Post",
+   "url": "https://sky.kensei-ai.com/",
+   "model": "Claude Opus 5.6",
+   "chapter": "flight",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "the-beast",
+   "title": "The Beast",
+   "url": "https://play-the-beast.vercel.app/",
+   "model": "Claude Opus 5.6",
+   "chapter": "driving",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "kuangcao",
+   "title": "狂草",
+   "url": "https://kuangcao.zan-n3n.chatgpt.site/",
+   "model": "Claude Opus 5.6",
+   "chapter": "driving",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "breakwater-nine",
+   "title": "Breakwater Nine",
+   "url": "https://www.siavashmemar.com/breakwaternine",
+   "model": "Claude Opus 5.6",
+   "chapter": "water",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "what-the-water-gives-back",
+   "title": "What the Water Gives Back",
+   "url": "https://water-boat-ride.vercel.app/",
+   "model": "Claude Opus 5.6",
+   "chapter": "water",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "back-of-the-head",
+   "title": "Back of the Head",
+   "url": "https://kerem-turhan.github.io/back-of-the-head/",
+   "model": "Claude Opus 5.6",
+   "chapter": "scenes",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "nonrox-bike",
+   "title": "nonRox Bike",
+   "url": "https://nonrox.com/browser-games/bike-game/",
+   "model": "Claude Opus 5.6",
+   "chapter": "driving",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "starship-recovery-simulator",
+   "title": "Starship Recovery Simulator",
+   "url": "https://meshy.land/games/starship-recovery-simulator",
+   "model": "Claude Opus 5.6",
+   "chapter": "flight",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
+  },
+  {
+   "id": "gangster-city",
+   "title": "Gangster City",
+   "url": "https://gangstercity.pages.dev/",
+   "model": "Claude Opus 5.6",
+   "chapter": "cities",
    "stylised": false,
    "source": "awesome-opus",
    "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
   }
  ],
- "pendingTotal": 159,
+ "pendingTotal": 174,
  "pendingReasons": {
-  "no-playable-canvas": 87,
-  "screenshot-failed": 42,
+  "no-playable-canvas": 93,
+  "screenshot-failed": 47,
+  "not-a-game-link": 7,
   "sign-in": 7,
-  "not-a-game-link": 6,
   "http-status": 5,
   "title-mismatch": 5,
+  "timeout": 4,
   "navigation-error": 2,
   "not-https": 2,
-  "timeout": 2,
-  "url-unresolved-or-private": 1
+  "url-unresolved-or-private": 1,
+  "blank-screenshot": 1
  },
  "deployAttempted": false,
  "deployOk": null,
  "deployMessage": "",
- "durationSec": 47.0
+ "durationSec": 1129.4
 }

@@ -4,8 +4,8 @@
   "checkedOn": "23 Dec 2026",
   "report": "research/ai-made-realistic-games.md",
   "counts": {
-   "playable": 360,
-   "realistic": 283,
+   "playable": 381,
+   "realistic": 304,
    "stylised": 77,
    "watchOnly": 14,
    "downloads": 2,
@@ -81,7 +81,7 @@
   "modelCounts": [
    {
     "name": "Claude Opus 5.6",
-    "count": 145
+    "count": 166
    },
    {
     "name": "Claude Fable 5.2",
@@ -139,23 +139,23 @@
   "topicCounts": [
    {
     "name": "driving",
-    "count": 101
+    "count": 108
    },
    {
     "name": "cities",
-    "count": 35
+    "count": 36
    },
    {
     "name": "scenes",
-    "count": 73
+    "count": 80
    },
    {
     "name": "flight",
-    "count": 37
+    "count": 39
    },
    {
     "name": "water",
-    "count": 20
+    "count": 23
    },
    {
     "name": "shooters",
@@ -163,12 +163,12 @@
    },
    {
     "name": "sports",
-    "count": 42
+    "count": 43
    }
   ],
   "stats": {
-   "playable": 360,
-   "realistic": 283,
+   "playable": 381,
+   "realistic": 304,
    "stylised": 77,
    "watch": 14,
    "downloads": 2,
@@ -176,21 +176,21 @@
    "failed": 4,
    "models": 14,
    "signIn": 10,
-   "browserHeaders": 30,
-   "withLikes": 289,
-   "withCreator": 302,
+   "browserHeaders": 31,
+   "withLikes": 310,
+   "withCreator": 323,
    "featured": 19,
-   "previews": 376
+   "previews": 397
   },
   "previewKinds": {
-   "capture": 262,
+   "capture": 283,
    "social": 88,
    "gallery": 8,
    "listing": 2
   },
   "updatedOn": "1 Jan 2027",
   "updatedOnIso": "2027-01-01",
-  "autoAddedCount": 137
+  "autoAddedCount": 158
  },
  "games": [
   {
@@ -6255,6 +6255,1079 @@
     "label": "Live screenshot captured 23 Dec 2026",
     "source": "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/1-sled/glm/",
     "file": "thumbs/tube-rush.webp"
+   }
+  },
+  {
+   "id": "gangster-city",
+   "title": "Gangster City",
+   "desc": "Explore three connected cities by sports car or helicopter, or jump onto a speeding train.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@daisyblossom575",
+   "likes": 13,
+   "url": "https://gangstercity.pages.dev/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "cities",
+   "topic": "cities",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-01",
+   "addedLabel": "1 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-01T15:12:17+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 1 Jan 2027",
+    "source": "https://gangstercity.pages.dev/",
+    "file": "thumbs/gangster-city.webp"
+   },
+   "listedUrl": "https://three-cities.vercel.app",
+   "verification": {
+    "checkedAt": "2027-01-01T15:12:17+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 81.61,
+     "std": 51.8,
+     "colors": 112,
+     "dominant": 0.146
+    }
+   }
+  },
+  {
+   "id": "starship-recovery-simulator",
+   "title": "Starship Recovery Simulator",
+   "desc": "Flip Starship, fire its engines to slow down and guide it into the tower’s arms.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@Robin_QQQ",
+   "likes": 14,
+   "url": "https://meshy.land/games/starship-recovery-simulator",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "flight",
+   "topic": "flight",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-01",
+   "addedLabel": "1 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-01T15:11:09+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 1 Jan 2027",
+    "source": "https://meshy.land/games/starship-recovery-simulator",
+    "file": "thumbs/starship-recovery-simulator.webp"
+   },
+   "listedUrl": "https://meshy.land/games/starship-recovery-simulator-t7zebzli4sd5",
+   "verification": {
+    "checkedAt": "2027-01-01T15:11:09+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 453.5285949707031,
+     "h": 264.3523864746094,
+     "x": 268.2633972167969,
+     "y": 131.72540283203125,
+     "visible": true
+    },
+    "image": {
+     "mean": 58.41,
+     "std": 52.54,
+     "colors": 90,
+     "dominant": 0.323
+    }
+   }
+  },
+  {
+   "id": "nonrox-bike",
+   "title": "nonRox Bike",
+   "desc": "Cycle downhill, drift through turns and flip in midair.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@HosamAPK",
+   "likes": 14,
+   "url": "https://nonrox.com/browser-games/bike-game/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "driving",
+   "topic": "driving",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-01",
+   "addedLabel": "1 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-01T15:10:46+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 1 Jan 2027",
+    "source": "https://nonrox.com/browser-games/bike-game/",
+    "file": "thumbs/nonrox-bike.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-01T15:10:46+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 143.9,
+     "std": 33.65,
+     "colors": 61,
+     "dominant": 0.201
+    }
+   }
+  },
+  {
+   "id": "back-of-the-head",
+   "title": "Back of the Head",
+   "desc": "Throw a ball all the way around Earth and hit yourself in the back of the head.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@mkeremturhan",
+   "likes": 14,
+   "url": "https://kerem-turhan.github.io/back-of-the-head/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "scenes",
+   "topic": "scenes",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-01",
+   "addedLabel": "1 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-01T15:09:44+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 1 Jan 2027",
+    "source": "https://kerem-turhan.github.io/back-of-the-head/",
+    "file": "thumbs/back-of-the-head.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-01T15:09:44+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 139.61,
+     "std": 40.25,
+     "colors": 178,
+     "dominant": 0.125
+    }
+   }
+  },
+  {
+   "id": "what-the-water-gives-back",
+   "title": "What the Water Gives Back",
+   "desc": "Row through eight fantasy worlds past an upside-down sea and a castle. The creator used Opus 5.6, fal and Blender.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@Densitylucky",
+   "likes": 14,
+   "url": "https://water-boat-ride.vercel.app/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "water",
+   "topic": "water",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-01",
+   "addedLabel": "1 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-01T15:09:28+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 1 Jan 2027",
+    "source": "https://water-boat-ride.vercel.app/",
+    "file": "thumbs/what-the-water-gives-back.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-01T15:09:28+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 147.03,
+     "std": 47.3,
+     "colors": 109,
+     "dominant": 0.103
+    }
+   }
+  },
+  {
+   "id": "breakwater-nine",
+   "title": "Breakwater Nine",
+   "desc": "Defend the beach from a fixed gun emplacement against attacks by sea and air.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@designersiavash",
+   "likes": 15,
+   "url": "https://www.siavashmemar.com/breakwaternine",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "water",
+   "topic": "water",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-01",
+   "addedLabel": "1 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-01T15:06:56+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 1 Jan 2027",
+    "source": "https://www.siavashmemar.com/breakwaternine",
+    "file": "thumbs/breakwater-nine.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-01T15:06:56+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 11.47,
+     "std": 16.78,
+     "colors": 21,
+     "dominant": 0.974
+    }
+   }
+  },
+  {
+   "id": "kuangcao",
+   "title": "狂草",
+   "desc": "Race through a snow-covered village on a wintry track.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@xiaozhang0218",
+   "likes": 15,
+   "url": "https://kuangcao.zan-n3n.chatgpt.site/",
+   "status": "200",
+   "needsBrowserHeaders": true,
+   "auth": null,
+   "chapter": "driving",
+   "topic": "driving",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-01",
+   "addedLabel": "1 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-01T15:04:09+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 1 Jan 2027",
+    "source": "https://kuangcao.zan-n3n.chatgpt.site/",
+    "file": "thumbs/kuangcao.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-01T15:04:09+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 175.85,
+     "std": 51.35,
+     "colors": 90,
+     "dominant": 0.14
+    }
+   }
+  },
+  {
+   "id": "the-beast",
+   "title": "The Beast",
+   "desc": "After an attack on the motorcade, drive the president to safety in an armored car. Use smoke and EMP bursts to shake off pursuers.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@defisensei7",
+   "likes": 16,
+   "url": "https://play-the-beast.vercel.app/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "driving",
+   "topic": "driving",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-01",
+   "addedLabel": "1 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-01T15:03:44+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 1 Jan 2027",
+    "source": "https://play-the-beast.vercel.app/",
+    "file": "thumbs/the-beast.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-01T15:03:44+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 73.9,
+     "std": 48.39,
+     "colors": 73,
+     "dominant": 0.221
+    }
+   }
+  },
+  {
+   "id": "sky-post",
+   "title": "Sky Post",
+   "desc": "Bounce from platform to platform through the clouds, lining up the next jump as you land.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@0xKense1",
+   "likes": 18,
+   "url": "https://sky.kensei-ai.com/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "flight",
+   "topic": "flight",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-01",
+   "addedLabel": "1 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-01T15:01:57+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 1 Jan 2027",
+    "source": "https://sky.kensei-ai.com/",
+    "file": "thumbs/sky-post.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-01T15:01:57+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 192.84,
+     "std": 32.26,
+     "colors": 60,
+     "dominant": 0.21
+    }
+   }
+  },
+  {
+   "id": "the-last-penguin",
+   "title": "The Last Penguin",
+   "desc": "Lead 100 penguins across the water to the far ice shelf without leaving anyone behind.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@ektelligence",
+   "likes": 21,
+   "url": "https://penguin-last-ice.vercel.app/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "water",
+   "topic": "water",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-01",
+   "addedLabel": "1 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-01T15:01:49+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 1 Jan 2027",
+    "source": "https://penguin-last-ice.vercel.app/",
+    "file": "thumbs/the-last-penguin.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-01T15:01:49+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 720,
+     "x": 0,
+     "y": 40,
+     "visible": true
+    },
+    "image": {
+     "mean": 105.8,
+     "std": 51.58,
+     "colors": 55,
+     "dominant": 0.104
+    }
+   }
+  },
+  {
+   "id": "slipstream",
+   "title": "Slipstream",
+   "desc": "Race over Cappadocia in a wingsuit. Fly through the rings behind rivals to steal ribbons and finish with the longest one.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@ektelligence",
+   "likes": 22,
+   "url": "https://slipstream-tags.vercel.app/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "driving",
+   "topic": "driving",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-01",
+   "addedLabel": "1 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-01T15:01:28+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 1 Jan 2027",
+    "source": "https://slipstream-tags.vercel.app/",
+    "file": "thumbs/slipstream.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-01T15:01:28+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 122.63,
+     "std": 53.47,
+     "colors": 96,
+     "dominant": 0.134
+    }
+   }
+  },
+  {
+   "id": "fireline-air-ground-rescue",
+   "title": "FIRELINE: Air & Ground Rescue",
+   "desc": "Drive a rescue truck, then fly a water bomber. Skim the lake to fight the fire and cross the bridge before time runs out.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@ektelligence",
+   "likes": 26,
+   "url": "https://fireline-rescue-27.vercel.app/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "driving",
+   "topic": "driving",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-01",
+   "addedLabel": "1 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-01T14:58:47+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 1 Jan 2027",
+    "source": "https://fireline-rescue-27.vercel.app/",
+    "file": "thumbs/fireline-air-ground-rescue.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-01T14:58:47+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 76.74,
+     "std": 55.72,
+     "colors": 93,
+     "dominant": 0.214
+    }
+   }
+  },
+  {
+   "id": "offline",
+   "title": "OFFLINE",
+   "desc": "Guide a dinosaur through canyons and forests, jumping over obstacles along the way.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@seeconvm",
+   "likes": 39,
+   "url": "https://offline-dino.pages.dev/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "scenes",
+   "topic": "scenes",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-01",
+   "addedLabel": "1 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-01T14:58:32+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 1 Jan 2027",
+    "source": "https://offline-dino.pages.dev/",
+    "file": "thumbs/offline.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-01T14:58:32+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 235.19,
+     "std": 42.52,
+     "colors": 22,
+     "dominant": 0.903
+    }
+   }
+  },
+  {
+   "id": "last-rinse-block-13",
+   "title": "Last Rinse: Block 13",
+   "desc": "Balance a bar of soap as you walk down a creepy prison corridor. You have 30 seconds to reach the exit.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@ektelligence",
+   "likes": 39,
+   "url": "https://last-rinse-30.vercel.app/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "scenes",
+   "topic": "scenes",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-01",
+   "addedLabel": "1 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-01T14:58:26+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 1 Jan 2027",
+    "source": "https://last-rinse-30.vercel.app/",
+    "file": "thumbs/last-rinse-block-13.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-01T14:58:26+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 29.87,
+     "std": 39.84,
+     "colors": 62,
+     "dominant": 0.671
+    }
+   }
+  },
+  {
+   "id": "echoes-of-the-monsoon",
+   "title": "Echoes of the Monsoon",
+   "desc": "Glide between floating islands, wake a sleeping forest and fly into a storm to bring back the rain.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@AlfinCodes",
+   "likes": 46,
+   "url": "https://play-echoes-of-the-monsoon.vercel.app/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "scenes",
+   "topic": "scenes",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-01",
+   "addedLabel": "1 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-01T14:58:03+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 1 Jan 2027",
+    "source": "https://play-echoes-of-the-monsoon.vercel.app/",
+    "file": "thumbs/echoes-of-the-monsoon.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-01T14:58:03+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 110.92,
+     "std": 45.76,
+     "colors": 37,
+     "dominant": 0.196
+    }
+   }
+  },
+  {
+   "id": "a4-racer",
+   "title": "A4 Racer",
+   "desc": "Drive 9.6 km along the Dutch A4 from Schiphol to Den Ruygen Hoek in thunderstorms, snow or the dark.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@basst85",
+   "likes": 51,
+   "url": "https://a4-racer.vercel.app/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "driving",
+   "topic": "driving",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-01",
+   "addedLabel": "1 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-01T14:56:43+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 1 Jan 2027",
+    "source": "https://a4-racer.vercel.app/",
+    "file": "thumbs/a4-racer.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-01T14:56:43+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 102.29,
+     "std": 66.1,
+     "colors": 98,
+     "dominant": 0.102
+    }
+   }
+  },
+  {
+   "id": "fetch-the-midtown-sprint",
+   "title": "FETCH: The Midtown Sprint",
+   "desc": "Race through Times Square as Maple the golden retriever. Leap over taxis and scaffolding to catch the ball at the finish.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@ektelligence",
+   "likes": 60,
+   "url": "https://fetch-midtown.vercel.app/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "driving",
+   "topic": "driving",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-01",
+   "addedLabel": "1 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-01T14:54:55+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 1 Jan 2027",
+    "source": "https://fetch-midtown.vercel.app/",
+    "file": "thumbs/fetch-the-midtown-sprint.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-01T14:54:55+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 57.27,
+     "std": 51.5,
+     "colors": 80,
+     "dominant": 0.297
+    }
+   }
+  },
+  {
+   "id": "lagos-run",
+   "title": "Lagos Run",
+   "desc": "You jumped off a minibus without paying. Vault over obstacles in Lagos to outrun the conductor.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@ayyowebb3",
+   "likes": 63,
+   "url": "https://lagos-run.ayyoweb3.workers.dev/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "scenes",
+   "topic": "scenes",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-01",
+   "addedLabel": "1 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-01T14:54:49+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 1 Jan 2027",
+    "source": "https://lagos-run.ayyoweb3.workers.dev/",
+    "file": "thumbs/lagos-run.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-01T14:54:49+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 119.83,
+     "std": 56.81,
+     "colors": 99,
+     "dominant": 0.244
+    }
+   }
+  },
+  {
+   "id": "last-second",
+   "title": "Last Second",
+   "desc": "Aim for the orange smoke and wait as long as you can to open your parachute and still land safely.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@HelloVyom",
+   "likes": 64,
+   "url": "https://skydiveshot.vercel.app/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "scenes",
+   "topic": "scenes",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-01",
+   "addedLabel": "1 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-01T14:54:37+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 1 Jan 2027",
+    "source": "https://skydiveshot.vercel.app/",
+    "file": "thumbs/last-second.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-01T14:54:37+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 43.02,
+     "std": 46.15,
+     "colors": 20,
+     "dominant": 0.906
+    }
+   }
+  },
+  {
+   "id": "boxing-time",
+   "title": "Boxing Time",
+   "desc": "Box against other players online, with physics simulations for knockouts and the movement of the boxers’ shorts.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@fedeluba",
+   "likes": 133,
+   "url": "https://boxing-time-pi.vercel.app/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "sports",
+   "topic": "sports",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-01",
+   "addedLabel": "1 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-01T14:54:27+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 1 Jan 2027",
+    "source": "https://boxing-time-pi.vercel.app/",
+    "file": "thumbs/boxing-time.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-01T14:54:27+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 40.4,
+     "std": 51.67,
+     "colors": 89,
+     "dominant": 0.561
+    }
+   }
+  },
+  {
+   "id": "foreign-strands",
+   "title": "Foreign Strands",
+   "desc": "Collect traits from alien animals, combine them into new species and release them on Earth.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@dad_was_here",
+   "likes": 692,
+   "url": "https://foreignstrands.com/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "scenes",
+   "topic": "scenes",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-01",
+   "addedLabel": "1 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-01T14:53:35+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 1 Jan 2027",
+    "source": "https://foreignstrands.com/",
+    "file": "thumbs/foreign-strands.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-01T14:53:35+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 62.31,
+     "std": 51.5,
+     "colors": 79,
+     "dominant": 0.3
+    }
    }
   },
   {
