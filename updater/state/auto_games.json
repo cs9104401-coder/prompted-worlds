@@ -1,6 +1,211 @@
 {
- "updatedAt": "2027-01-01T07:44:48+00:00",
+ "updatedAt": "2027-01-01T07:46:41+00:00",
  "items": [
+  {
+   "id": "nobody-pick-up-the-phone",
+   "title": "Nobody Pick Up the Phone",
+   "desc": "It’s Christmas night in 1998. Try to get online while the family sleeps and there’s just one phone line. Desktop only.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@gavinpurcell",
+   "likes": 58,
+   "url": "https://nobody.gavinpurcell.com/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "scenes",
+   "topic": "scenes",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-01",
+   "addedLabel": "1 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-01T07:46:41+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 1 Jan 2027",
+    "source": "https://nobody.gavinpurcell.com/",
+    "file": "thumbs/nobody-pick-up-the-phone.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-01T07:46:41+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 47.31,
+     "std": 36.12,
+     "colors": 45,
+     "dominant": 0.394
+    }
+   }
+  },
+  {
+   "id": "bread-and-bolts",
+   "title": "Bread and Bolts",
+   "desc": "Defend a stranded Roman salt caravan with a crossbow until dawn.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@DmytroKrasun",
+   "likes": 73,
+   "url": "https://breadandbolts.dmytrokrasun.com/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "scenes",
+   "topic": "scenes",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-01",
+   "addedLabel": "1 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-01T07:46:36+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 1 Jan 2027",
+    "source": "https://breadandbolts.dmytrokrasun.com/",
+    "file": "thumbs/bread-and-bolts.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-01T07:46:36+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 117.26,
+     "std": 59.89,
+     "colors": 46,
+     "dominant": 0.212
+    }
+   }
+  },
+  {
+   "id": "call-of-roque-2",
+   "title": "Call of Roque",
+   "desc": "A multiplayer tactical shooter in the browser.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@R0qu3R1b31r0",
+   "likes": 116,
+   "url": "https://callofroque.roqueos.com/en/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "shooters",
+   "topic": "shooters",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-01",
+   "addedLabel": "1 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-01T07:46:19+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 1 Jan 2027",
+    "source": "https://callofroque.roqueos.com/en/",
+    "file": "thumbs/call-of-roque-2.webp"
+   },
+   "listedUrl": "https://callofroque.roqueos.com",
+   "verification": {
+    "checkedAt": "2027-01-01T07:46:19+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 39.96,
+     "std": 29.47,
+     "colors": 53,
+     "dominant": 0.384
+    }
+   }
+  },
+  {
+   "id": "bliss-exe",
+   "title": "bliss.exe",
+   "desc": "Ride a bike over the green hill in the Windows XP wallpaper and see what’s on the other side.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@anstapnever",
+   "likes": 476,
+   "url": "https://anstap-bliss.pages.dev/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "driving",
+   "topic": "driving",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-01",
+   "addedLabel": "1 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-01T07:46:05+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 1 Jan 2027",
+    "source": "https://anstap-bliss.pages.dev/",
+    "file": "thumbs/bliss-exe.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-01T07:46:05+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 128.54,
+     "std": 50.63,
+     "colors": 129,
+     "dominant": 0.14
+    }
+   }
+  },
   {
    "id": "poke-dodge",
    "title": "Poke Dodge",

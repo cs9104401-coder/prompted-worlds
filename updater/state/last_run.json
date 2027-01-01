@@ -1,6 +1,6 @@
 {
- "startedAt": "2027-01-01T07:37:56+00:00",
- "finishedAt": "2027-01-01T07:38:42+00:00",
+ "startedAt": "2027-01-01T07:45:54+00:00",
+ "finishedAt": "2027-01-01T07:46:41+00:00",
  "date": "2027-01-01",
  "dryRun": false,
  "sources": [
@@ -24,53 +24,53 @@
  },
  "sourceErrors": [],
  "candidatesDiscovered": 589,
- "queue": 212,
- "skippedDuplicates": 221,
+ "queue": 206,
+ "skippedDuplicates": 227,
  "skippedPending": 156,
  "processed": 4,
- "remainingUnprocessed": 208,
+ "remainingUnprocessed": 202,
  "addedCount": 4,
  "plannedAdditions": [],
  "added": [
   {
-   "id": "childhood-rug-racer-2",
-   "title": "Childhood Rug Racer",
-   "url": "https://noclipepe.com/rug/",
-   "model": "Claude Fable 5.2",
-   "chapter": "stylised",
-   "stylised": true,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+   "id": "bliss-exe",
+   "title": "bliss.exe",
+   "url": "https://anstap-bliss.pages.dev/",
+   "model": "Claude Opus 5.6",
+   "chapter": "driving",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
   },
   {
-   "id": "rambo-dino-2",
-   "title": "Rambo Dino",
-   "url": "https://noclipepe.com/dino/",
-   "model": "Claude Fable 5.2",
-   "chapter": "stylised",
-   "stylised": true,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+   "id": "call-of-roque-2",
+   "title": "Call of Roque",
+   "url": "https://callofroque.roqueos.com/en/",
+   "model": "Claude Opus 5.6",
+   "chapter": "shooters",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
   },
   {
-   "id": "pattinson-verse",
-   "title": "Pattinson-Verse",
-   "url": "https://noclipepe.com/pattinson-verse/",
-   "model": "Claude Fable 5.2",
-   "chapter": "stylised",
-   "stylised": true,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+   "id": "bread-and-bolts",
+   "title": "Bread and Bolts",
+   "url": "https://breadandbolts.dmytrokrasun.com/",
+   "model": "Claude Opus 5.6",
+   "chapter": "scenes",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
   },
   {
-   "id": "poke-dodge",
-   "title": "Poke Dodge",
-   "url": "https://poke-jam.vercel.app/",
-   "model": "Claude Fable 5.2",
-   "chapter": "stylised",
-   "stylised": true,
-   "source": "beatapi",
-   "listing": "https://github.com/BeatAPI/awesome-ai-games"
+   "id": "nobody-pick-up-the-phone",
+   "title": "Nobody Pick Up the Phone",
+   "url": "https://nobody.gavinpurcell.com/",
+   "model": "Claude Opus 5.6",
+   "chapter": "scenes",
+   "stylised": false,
+   "source": "awesome-opus",
+   "listing": "https://github.com/fengyiqicoder/awesome-opus-5.6"
   }
  ],
  "pendingTotal": 159,
@@ -89,5 +89,5 @@
  "deployAttempted": false,
  "deployOk": null,
  "deployMessage": "",
- "durationSec": 46.0
+ "durationSec": 47.0
 }
