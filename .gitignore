@@ -20,5 +20,7 @@ report.md
 data/games.json
 data/games.js
 
-# Internal working log, not part of the published project.
+# Internal working notes, not part of the published project.
 PROGRESS.md
+AGENTS.md
+HANDOFF.md
