@@ -74,4 +74,5 @@ The first runs are a catch-up: the sources already list more than 150 candidates
 - Topic (`driving`, `cities`, `scenes`, `flight`, `water`, `shooters`, `sports`) and the stylised flag are keyword heuristics. Frontier families (GPT, Claude, numbered Gemini) go in topic chapters, other labs in `othermodels`, anything stylised in `stylised`.
 - Likes and creator are the gallery's recorded snapshot at discovery time, not live counts. BeatAPI's `BeatAPI Arcade` self-hosted builds show no likes.
 - Auto-added entries have no `featuredRank`, so the original curated picks stay first and new finds appear after them (newest first) in the curated sort.
+- When a source-listed URL (for example `http://…` or a `*.pages.dev` alias) redirects to a different final play URL, the entry also stores `listedUrl`. The queue treats both URLs as already listed, so the same find is not re-verified and re-added under a new id on later runs.
 - Server-rendered counts, meta descriptions and "updated" timestamps in `index.html` are refreshed on every merge; `app.js` also fills live counts from `data/site.js`.

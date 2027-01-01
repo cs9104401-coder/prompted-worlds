@@ -29,6 +29,7 @@ from .common import (
     looks_stylised,
     normalize_model_label,
     normalize_title,
+    normalize_url,
 )
 
 SCREENSHOT_SIZE = (800, 500)
@@ -537,7 +538,8 @@ def build_game_entry(cand, gid: str, models: list[str], *, today_label: str, tod
         chapter = "othermodels"
     likes = cand.likes if isinstance(cand.likes, int) and cand.likes > 0 else None
     creator = clean_text(cand.creator, 60) or None
-    return {
+    listed_url = str(getattr(cand, "url", "") or "").strip()
+    entry = {
         "id": gid,
         "title": title,
         "desc": desc,
@@ -569,3 +571,8 @@ def build_game_entry(cand, gid: str, models: list[str], *, today_label: str, tod
             "file": f"thumbs/{gid}.webp",
         },
     }
+    if listed_url and normalize_url(listed_url) != normalize_url(play_url):
+        # The source-listed URL redirected or upgraded to a different play URL; keep it so
+        # later runs recognise the same source candidate as already listed.
+        entry["listedUrl"] = listed_url[:500]
+    return entry

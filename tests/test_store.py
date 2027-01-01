@@ -137,5 +137,28 @@ class IdAndPendingTests(unittest.TestCase):
         self.assertEqual(list(out["agentplugins"].keys()), ["/new/"])
 
 
+class CatalogueKeyTests(unittest.TestCase):
+    def test_keys_cover_play_urls_and_auto_listed_urls(self):
+        item = sample_auto_item()
+        item["listedUrl"] = "http://auto-test.example/old-home/"
+        site = {"games": [{"url": "https://base.example/game/"}, {"url": ""}, {}]}
+        keys = store.catalogue_url_keys(site, [item])
+        self.assertEqual(
+            keys,
+            {
+                "https://base.example/game",
+                "https://auto-test.example/game",
+                "http://auto-test.example/old-home",
+            },
+        )
+
+    def test_listed_source_url_prevents_re_adding_the_same_source_candidate(self):
+        item = sample_auto_item(url="https://auto-test.example/game/")
+        cand = Candidate(source="beatapi", source_id="auto-test", title="Auto Test Racer", url="http://auto-test.example/old-home")
+        self.assertNotEqual(store.pending_key(cand.url), store.normalize_url(item["url"]))
+        keys = store.catalogue_url_keys({"games": []}, [{**item, "listedUrl": cand.url}])
+        self.assertIn(store.pending_key(cand.url), keys)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -110,6 +110,19 @@ def pending_key(url: str) -> str:
     return normalize_url(url)
 
 
+def catalogue_url_keys(site: dict[str, Any], auto_items: list[dict[str, Any]] | None = None) -> set[str]:
+    """Normalized URLs already listed: play URLs plus each auto entry's source-listed URL."""
+    keys: set[str] = set()
+    for item in list(site.get("games") or []) + list(auto_items or []):
+        for field in ("url", "listedUrl"):
+            raw = str(item.get(field) or "").strip()
+            if raw:
+                key = normalize_url(raw)
+                if key:
+                    keys.add(key)
+    return keys
+
+
 def should_skip_pending(record: dict[str, Any], today: date) -> bool:
     reason = str(record.get("reason") or "")
     if any(reason.startswith(p) for p in PERMANENT_PREFIXES):

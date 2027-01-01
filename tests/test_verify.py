@@ -185,6 +185,28 @@ class BuildEntryTests(unittest.TestCase):
         blank = self.entry(desc="")
         self.assertIn("Claude Opus 5.6", blank["desc"])
 
+    def test_entry_keeps_listed_url_only_when_source_url_differs_from_play_url(self):
+        self.assertNotIn("listedUrl", self.entry())
+        moved = verify.build_game_entry(
+            self.make_cand(url="http://game.example/old"),
+            "neon-drift-3d",
+            ["Claude Opus 5.6"],
+            today_label="24 Dec 2026",
+            today_iso="2026-12-24",
+            url="https://game.example/play/",
+        )
+        self.assertEqual(moved["url"], "https://game.example/play/")
+        self.assertEqual(moved["listedUrl"], "http://game.example/old")
+        same = verify.build_game_entry(
+            self.make_cand(url="http://game.example/play"),
+            "neon-drift-3d",
+            ["Claude Opus 5.6"],
+            today_label="24 Dec 2026",
+            today_iso="2026-12-24",
+            url="http://game.example/play",
+        )
+        self.assertNotIn("listedUrl", same)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -31,7 +31,6 @@ from .common import (
     date_label,
     is_public_http_url,
     iso_now,
-    normalize_url,
     today_utc,
 )
 from .sources import DEFAULT_SOURCES, collect_all, make_session
@@ -153,8 +152,7 @@ def main(argv=None) -> int:
     deploy_state = copy.deepcopy(state["deploy_pending"])
 
     existing_ids = {g.get("id") for g in site.get("games", []) if g.get("id")}
-    catalogue_keys = {normalize_url(g.get("url", "")) for g in site.get("games", []) if g.get("url")}
-    catalogue_keys |= {normalize_url(g.get("url", "")) for g in auto_work.get("items", []) if g.get("url")}
+    catalogue_keys = store.catalogue_url_keys(site, auto_work.get("items"))
     pending_items = pending_work.setdefault("items", {})
     seen_ap = seen_work.setdefault("agentplugins", {})
 
@@ -205,8 +203,11 @@ def main(argv=None) -> int:
             if processed >= max_verify:
                 remaining.append(cand.title)
                 continue
-            processed += 1
             key = store.pending_key(cand.url)
+            if key in catalogue_keys:
+                log(f"skip {cand.title[:60]} ({cand.source}): already listed")
+                continue
+            processed += 1
             label = f"[{processed}/{min(len(queue), max_verify)}] {cand.title[:60]} ({cand.source})"
             models, model_error = resolve_models(cand.models, cand.model_label)
             gate = host_gate(cand.url)
@@ -265,6 +266,8 @@ def main(argv=None) -> int:
             os.replace(tmp, thumbs / f"{gid}.webp")
             auto_work.setdefault("items", []).insert(0, entry)
             auto_work["updatedAt"] = iso_now()
+            catalogue_keys.add(key)
+            catalogue_keys.update(store.catalogue_url_keys({}, [entry]))
             new_entries.append(
                 {
                     "id": gid,
