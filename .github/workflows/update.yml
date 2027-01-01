@@ -10,9 +10,21 @@ on:
         description: "Maximum new candidates to verify in this run"
         default: "36"
         required: false
+  push:
+    branches: [main]
+    paths:
+      - "index.html"
+      - "styles.css"
+      - "app.js"
+      - "report.html"
+      - "data/site.js"
+      - "thumbs/**"
+      - "assets/**"
+      - "_build/stage_pages.py"
+      - ".github/workflows/update.yml"
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: prompted-catalogue-update
@@ -20,8 +32,11 @@ concurrency:
 
 jobs:
   update:
+    if: github.event_name != 'push'
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    permissions:
+      contents: write
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -41,12 +56,11 @@ jobs:
       - name: Run tests
         run: python -m unittest discover -s tests -v
 
-      - name: Discover, verify and publish
+      - name: Discover, verify and update catalogue
         env:
-          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
-          NETLIFY_SITE_ID: ${{ vars.NETLIFY_SITE_ID }}
           PROMPTED_MAX_VERIFY: ${{ inputs.max_verify || '36' }}
-        run: python -m updater.run --deploy
+          PROMPTED_PAGES_DEPLOY: "1"
+        run: python -m updater.run
 
       - name: Write run summary
         if: always()
@@ -62,7 +76,10 @@ jobs:
           print("## Catalogue updater")
           print()
           print(f"- Date: {d.get('date')} | processed: {d.get('processed')} | added: {d.get('addedCount')} | pending: {d.get('pendingTotal')} | remaining queue: {d.get('remainingUnprocessed')}")
-          print(f"- Deploy attempted: {d.get('deployAttempted')} | ok: {d.get('deployOk')} | {d.get('deployMessage') or ''}")
+          if d.get("deployAttempted"):
+              print(f"- Legacy Netlify deploy attempted: {d.get('deployAttempted')} | ok: {d.get('deployOk')} | {d.get('deployMessage') or ''}")
+          else:
+              print("- Site deploy: GitHub Pages (deploy job below)")
           if d.get("added"):
               print("- New games:")
               for g in d["added"]:
@@ -85,3 +102,40 @@ jobs:
             git commit -m "Auto-update catalogue: $(date -u +%Y-%m-%d)"
             git push || (git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push)
           fi
+
+  deploy:
+    needs: update
+    if: ${{ always() && !cancelled() && (needs.update.result == 'success' || needs.update.result == 'skipped') }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Stage public site
+        run: python _build/stage_pages.py _site
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v6
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

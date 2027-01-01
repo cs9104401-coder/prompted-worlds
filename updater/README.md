@@ -1,6 +1,6 @@
 # Prompted auto-updater
 
-Finds newly published AI-made browser games, checks them in a real headless browser, and adds the ones that pass straight to the live catalogue. Runs daily in GitHub Actions; nothing needs to be running on your PC.
+Finds newly published AI-made browser games, checks them in a real headless browser, and adds the ones that pass straight to the live catalogue. Runs daily in GitHub Actions, which then deploys the site to GitHub Pages (https://cs9104401-coder.github.io/prompted-worlds/); nothing needs to be running on your PC.
 
 ## What gets published
 
@@ -34,37 +34,37 @@ AgentPlugins detail pages are fetched once per entry (tracked in `state/seen.jso
 - `updater/state/auto_games.json` — published auto-added entries (source of truth; replayed on every merge).
 - `updater/state/pending.json`, `updater/PENDING.md` — not-published finds and reasons.
 - `updater/state/seen.json` — AgentPlugins entries already inspected.
-- `updater/state/deploy_pending.json` — set when auto-added games exist locally but the last Netlify deploy failed; the next `--deploy` run retries automatically.
+- `updater/state/deploy_pending.json` — legacy Netlify retry flag used only by `--deploy`; CI leaves it alone (`PROMPTED_PAGES_DEPLOY=1`) because the workflow's deploy job publishes every successful run from `main`.
 - `updater/state/last_run.json` — latest run summary (also shown on the Actions run page).
-- `_build/deploy_netlify.py` — existing Netlify REST deploy script, now reading `NETLIFY_AUTH_TOKEN` / `NETLIFY_SITE_ID`.
+- `_build/stage_pages.py` — stages only the public site files into `_site/` for the GitHub Pages artifact (the workflow's deploy job runs it).
+- `_build/deploy_netlify.py` — legacy Netlify REST deploy script (optional local fallback; CI no longer uses it).
 
 `thumbs/<id>.webp` files for auto-added games are written next to the original previews and deployed with the site.
 
 ## Run locally
 
 ```powershell
-cd "D:\OPENCODE PROJECT V2\prompted"
+cd "D:\OPENCODE PROJECT V2\prompted website"
 python -m unittest discover -s tests -v
 python -m updater.run --dry-run --max 5          # test a few, write nothing
 python -m updater.run --max 10                   # update local files, no deploy
-python -m updater.run --deploy --max 10          # verify and publish if something new passed
+python _build/stage_pages.py                     # build _site/ for GitHub Pages locally
+python -m updater.run --deploy --max 10          # legacy: verify and deploy to Netlify if something new passed
 ```
 
-Options: `--max N` (default 36 or `PROMPTED_MAX_VERIFY`), `--sources beatapi,awesome-opus,agentplugins`, `--date YYYY-MM-DD`, `--agentplugins-cap N`, `--settle-ms N`. Exit codes: `0` success, `1` deploy failed (state is kept and the next `--deploy` run retries), `2` fatal (all sources failed or browser unavailable).
+Options: `--max N` (default 36 or `PROMPTED_MAX_VERIFY`), `--sources beatapi,awesome-opus,agentplugins`, `--date YYYY-MM-DD`, `--agentplugins-cap N`, `--settle-ms N`. Exit codes: `0` success, `1` legacy Netlify deploy failed (state is kept and the next `--deploy` run retries), `2` fatal (all sources failed or browser unavailable).
 
-Locally the deploy script uses the token stored by `netlify login` (or `NETLIFY_AUTH_TOKEN` if set); in CI only the env var is used. Chromium: locally system Chrome (`channel="chrome"`) with a bundled-Playwright fallback; in CI the Playwright Chromium installed by the workflow.
+In CI the updater runs without `--deploy` and with `PROMPTED_PAGES_DEPLOY=1`; the workflow's deploy job then stages `main` with `_build/stage_pages.py` and publishes it to GitHub Pages. The legacy Netlify script uses the token stored by `netlify login` (or `NETLIFY_AUTH_TOKEN` if set) and is not called by CI. Chromium: locally system Chrome (`channel="chrome"`) with a bundled-Playwright fallback; in CI the Playwright Chromium installed by the workflow.
 
-## Enable the daily cloud run (one-time setup)
+## Daily cloud run (GitHub Pages)
 
-The workflow is `.github/workflows/update.yml` (daily 06:17 UTC + manual **Run workflow**). To switch it on:
+The workflow is `.github/workflows/update.yml` (daily 06:17 UTC, manual **Run workflow**, and deploy-only runs on pushes to `main` that touch public site files).
 
-1. Create an empty GitHub repository and push the contents of this `prompted/` folder to it (the folder is the repo root, so `.github/` sits at the top level).
-2. Create a Netlify personal access token (Netlify → User settings → Applications → Personal access tokens).
-3. In the GitHub repo: **Settings → Secrets and variables → Actions → New repository secret**, name `NETLIFY_AUTH_TOKEN`, value = the Netlify token. Never commit the token.
-4. Optional: add a repository **variable** `NETLIFY_SITE_ID` to override the site id recorded in `_build/deploy_state.json` (`prompted-worlds`, id `2126a73f-eddd-45aa-ac02-71709f996008`).
-5. Open **Actions → Update catalogue → Run workflow** once to check the setup. Later runs are automatic.
+1. Push this folder to a GitHub repository (the folder is the repo root, so `.github/` sits at the top level).
+2. Enable Pages: **Settings → Pages → Build and deployment → Source = GitHub Actions**. No Netlify token or other secret is needed.
+3. Open **Actions → Update catalogue → Run workflow** once to check the setup. Later runs are automatic.
 
-The workflow has `contents: write` so it can commit new games, screenshots, state and `_build/deploy_state.json`, and it uses `concurrency` so two runs never race. It only triggers on `schedule` and `workflow_dispatch` — never on pull requests or untrusted input. If the deploy step fails, the verified additions are still committed and `deploy_pending.json` makes the next run retry the deploy.
+The `update` job has `contents: write` so it can commit new games, screenshots and state; the `deploy` job has `pages: write` and `id-token: write`, checks out the latest `main` (including the commit just pushed by the update job) and deploys it with `actions/deploy-pages`. Workflow `concurrency` keeps two runs from racing. It only triggers on `schedule`, `workflow_dispatch` and pushes to `main` — never on pull requests or untrusted input. If the updater fails, the deploy job is skipped; if only the deploy fails, the verified additions stay committed and the next run (or a push) deploys the latest `main`.
 
 The first runs are a catch-up: the sources already list more than 150 candidates that are not in the original report (mostly older BeatAPI and awesome-opus entries). At the default 36 verifications per run it takes several daily runs to work through them; you can start a manual run with `max_verify` 50–60 if you want to catch up faster.
 

@@ -2,9 +2,13 @@
 
 Usage:
   python -m updater.run                     # update local catalogue files, no deploy
-  python -m updater.run --deploy            # also deploy to Netlify when something new passed
+  python -m updater.run --deploy            # legacy: also deploy to Netlify when something new passed
   python -m updater.run --dry-run --max 5   # verify a few candidates, write nothing
   python -m updater.run --sources beatapi,awesome-opus --max 10
+
+In GitHub Actions the workflow's deploy job publishes the merged catalogue to
+GitHub Pages after this command; it sets PROMPTED_PAGES_DEPLOY=1 so no Netlify
+deploy is attempted and deploy_pending is left alone.
 
 Exit codes: 0 success; 1 deploy failed; 2 fatal (all sources failed / browser unavailable).
 """
@@ -78,7 +82,7 @@ def reason_group(reason: str) -> str:
 
 def parse_args(argv=None):
     ap = argparse.ArgumentParser(description="Prompted auto-updater")
-    ap.add_argument("--deploy", action="store_true", help="deploy to Netlify when new entries passed verification")
+    ap.add_argument("--deploy", action="store_true", help="legacy: deploy to Netlify when new entries passed verification (CI deploys to GitHub Pages separately)")
     ap.add_argument("--dry-run", action="store_true", help="verify candidates but do not write files, state or deploy")
     ap.add_argument("--max", type=int, default=int(os.environ.get("PROMPTED_MAX_VERIFY", "36") or 36),
                     help="maximum new candidates to verify in this run (default 36 or PROMPTED_MAX_VERIFY)")
@@ -360,15 +364,18 @@ def main(argv=None) -> int:
                 store.save_state(root, deploy_pending=deploy_state)
                 log("DEPLOY FAILED: " + message)
         elif new_entries:
-            # Local-only run: remember that the merged catalogue is not live yet so
-            # the next `--deploy` run publishes it even if that run adds nothing new.
-            deploy_state = {
-                "pending": True,
-                "since": deploy_state.get("since") or iso_now(),
-                "added": int(deploy_state.get("added") or 0) + len(new_entries),
-            }
-            store.save_state(root, deploy_pending=deploy_state)
-            log("not deploying (run with --deploy to publish); flagged for the next --deploy run")
+            if os.environ.get("PROMPTED_PAGES_DEPLOY") == "1":
+                log("site deploy is handled by the workflow's GitHub Pages deploy job")
+            else:
+                # Local-only run: remember that the merged catalogue is not live yet so
+                # the next `--deploy` run publishes it even if that run adds nothing new.
+                deploy_state = {
+                    "pending": True,
+                    "since": deploy_state.get("since") or iso_now(),
+                    "added": int(deploy_state.get("added") or 0) + len(new_entries),
+                }
+                store.save_state(root, deploy_pending=deploy_state)
+                log("not deploying (run with --deploy to publish); flagged for the next --deploy run")
 
     summary["finishedAt"] = iso_now()
     summary["durationSec"] = round(time.time() - started, 1)

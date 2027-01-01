@@ -73,7 +73,9 @@ class VisitorCounterTests(unittest.TestCase):
         )
         self.assertIn('<span id="visitorCount"></span>', self.html)
         self.assertEqual(self.html.count('id="visitorCount"'), 1)
-        self.assertNotIn("abacus.jasoncameron.dev", self.html)
+        # The origin appears only in the CSP meta tag; the badge markup must not hardcode the API.
+        csp_meta = re.search(r'<meta http-equiv="Content-Security-Policy"[^>]+>', self.html).group(0)
+        self.assertNotIn("abacus.jasoncameron.dev", self.html.replace(csp_meta, ""))
 
     def test_counter_targets_production_namespace_and_counts_once(self):
         for expected in [

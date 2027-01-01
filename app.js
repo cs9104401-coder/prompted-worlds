@@ -697,6 +697,7 @@
 
   // ------------------------------------------------------------ visitor count
   var VISITOR_API = 'https://abacus.jasoncameron.dev';
+  // Legacy namespace kept after the GitHub Pages move so the visitor total carries over.
   var VISITOR_NAMESPACE = 'prompted-worlds.netlify.app';
   var VISITOR_KEY = 'visitors';
   var VISITOR_STORAGE_KEY = 'prompted_visitor_counted_v1';

@@ -8,6 +8,10 @@ __pycache__/
 _build/*
 !_build/deploy_netlify.py
 !_build/deploy_state.json
+!_build/stage_pages.py
+
+# GitHub Pages artifact built by _build/stage_pages.py.
+_site/
 
 # Copy of the research report kept locally for assemble.py; the public page is report.html.
 report.md
