@@ -4,9 +4,9 @@
   "checkedOn": "23 Dec 2026",
   "report": "research/ai-made-realistic-games.md",
   "counts": {
-   "playable": 381,
-   "realistic": 304,
-   "stylised": 77,
+   "playable": 396,
+   "realistic": 316,
+   "stylised": 80,
    "watchOnly": 14,
    "downloads": 2,
    "featured": 19
@@ -81,7 +81,7 @@
   "modelCounts": [
    {
     "name": "Claude Opus 5.6",
-    "count": 166
+    "count": 181
    },
    {
     "name": "Claude Fable 5.2",
@@ -139,19 +139,19 @@
   "topicCounts": [
    {
     "name": "driving",
-    "count": 108
+    "count": 112
    },
    {
     "name": "cities",
-    "count": 36
+    "count": 39
    },
    {
     "name": "scenes",
-    "count": 80
+    "count": 87
    },
    {
     "name": "flight",
-    "count": 39
+    "count": 40
    },
    {
     "name": "water",
@@ -167,30 +167,30 @@
    }
   ],
   "stats": {
-   "playable": 381,
-   "realistic": 304,
-   "stylised": 77,
+   "playable": 396,
+   "realistic": 316,
+   "stylised": 80,
    "watch": 14,
    "downloads": 2,
    "galleries": 7,
    "failed": 4,
    "models": 14,
    "signIn": 10,
-   "browserHeaders": 31,
-   "withLikes": 310,
-   "withCreator": 323,
+   "browserHeaders": 32,
+   "withLikes": 325,
+   "withCreator": 338,
    "featured": 19,
-   "previews": 397
+   "previews": 412
   },
   "previewKinds": {
-   "capture": 283,
+   "capture": 298,
    "social": 88,
    "gallery": 8,
    "listing": 2
   },
-  "updatedOn": "1 Jan 2027",
-  "updatedOnIso": "2027-01-01",
-  "autoAddedCount": 158
+  "updatedOn": "2 Jan 2027",
+  "updatedOnIso": "2027-01-02",
+  "autoAddedCount": 173
  },
  "games": [
   {
@@ -6255,6 +6255,772 @@
     "label": "Live screenshot captured 23 Dec 2026",
     "source": "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/1-sled/glm/",
     "file": "thumbs/tube-rush.webp"
+   }
+  },
+  {
+   "id": "play",
+   "title": "ねこは液体",
+   "desc": "Stretch and squash a squishy cat to fit through holes in walls, then pour it into a container.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@yuru_se_kou",
+   "likes": 10,
+   "url": "https://sorairo-neko.com/ennichi/neko-ekitai/play/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "scenes",
+   "topic": "scenes",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-02",
+   "addedLabel": "2 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-02T13:49:47+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 2 Jan 2027",
+    "source": "https://sorairo-neko.com/ennichi/neko-ekitai/play/",
+    "file": "thumbs/play.webp"
+   },
+   "listedUrl": "https://sorairo-neko.pages.dev/ennichi/neko-ekitai/play/",
+   "verification": {
+    "checkedAt": "2027-01-02T13:49:47+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 92.26,
+     "std": 50.41,
+     "colors": 123,
+     "dominant": 0.292
+    }
+   }
+  },
+  {
+   "id": "barnacle-cay",
+   "title": "Barnacle Cay",
+   "desc": "Explore six locations, trade insults in sword fights and let a parrot rate your pirate skills.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@RipArtistNFT",
+   "likes": 10,
+   "url": "https://itsmeripley.github.io/barnacle-cay/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "scenes",
+   "topic": "scenes",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-02",
+   "addedLabel": "2 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-02T13:49:18+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 2 Jan 2027",
+    "source": "https://itsmeripley.github.io/barnacle-cay/",
+    "file": "thumbs/barnacle-cay.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-02T13:49:18+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 720,
+     "x": 0,
+     "y": 40,
+     "visible": true
+    },
+    "image": {
+     "mean": 143.56,
+     "std": 62.14,
+     "colors": 134,
+     "dominant": 0.165
+    }
+   }
+  },
+  {
+   "id": "nine-lives-home",
+   "title": "Nine Lives Home",
+   "desc": "A cat falls off a moving van asleep in a box. Guide it home through a pixel-art city.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@prasenx",
+   "likes": 10,
+   "url": "https://starknightt.github.io/nine-lives-home/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "cities",
+   "stylised": true,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-02",
+   "addedLabel": "2 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-02T13:49:12+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 2 Jan 2027",
+    "source": "https://starknightt.github.io/nine-lives-home/",
+    "file": "thumbs/nine-lives-home.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-02T13:49:12+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1282.5,
+     "h": 801,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 137.4,
+     "std": 61.48,
+     "colors": 146,
+     "dominant": 0.204
+    }
+   }
+  },
+  {
+   "id": "fly-santa-s-route",
+   "title": "Fly Santa’s Route",
+   "desc": "Enter a town to see when Santa arrives, or take the reins and deliver the presents before sunrise.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@tomreilly_ai",
+   "likes": 10,
+   "url": "https://tomreilly.dev/santa/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "flight",
+   "topic": "flight",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-02",
+   "addedLabel": "2 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-02T13:49:06+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 2 Jan 2027",
+    "source": "https://tomreilly.dev/santa/",
+    "file": "thumbs/fly-santa-s-route.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-02T13:49:06+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 36.9,
+     "std": 53.29,
+     "colors": 84,
+     "dominant": 0.632
+    }
+   }
+  },
+  {
+   "id": "santa-s-vc-run",
+   "title": "Santa’s VC Run",
+   "desc": "Help Santa deliver gifts to as many Indian venture capital offices as possible in 30 seconds.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@pavithran_pc",
+   "likes": 10,
+   "url": "https://www.indianvcs.com/christmas/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "scenes",
+   "topic": "scenes",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-02",
+   "addedLabel": "2 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-02T13:48:45+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 2 Jan 2027",
+    "source": "https://www.indianvcs.com/christmas/",
+    "file": "thumbs/santa-s-vc-run.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-02T13:48:45+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 142.04,
+     "std": 45.19,
+     "colors": 124,
+     "dominant": 0.139
+    }
+   }
+  },
+  {
+   "id": "wild-run",
+   "title": "Wild Run",
+   "desc": "Use your camera to control the runner. Jump over logs and duck under banners.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@depi",
+   "likes": 10,
+   "url": "https://options-wisdom-campaigns-pricing.trycloudflare.com/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "scenes",
+   "topic": "scenes",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-02",
+   "addedLabel": "2 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-02T13:47:53+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 2 Jan 2027",
+    "source": "https://options-wisdom-campaigns-pricing.trycloudflare.com/",
+    "file": "thumbs/wild-run.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-02T13:47:53+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 104.48,
+     "std": 43.14,
+     "colors": 109,
+     "dominant": 0.115
+    }
+   }
+  },
+  {
+   "id": "swish-kringle",
+   "title": "Swish Kringle",
+   "desc": "Shoot through hoops on a Christmas tree and sink 25 clean shots to unlock a snowball.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@databallr",
+   "likes": 12,
+   "url": "https://databallr.com/iso/explore/swish-kringle",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "scenes",
+   "topic": "scenes",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-02",
+   "addedLabel": "2 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-02T13:43:31+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 2 Jan 2027",
+    "source": "https://databallr.com/iso/explore/swish-kringle",
+    "file": "thumbs/swish-kringle.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-02T13:43:31+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 100.98,
+     "std": 57.58,
+     "colors": 219,
+     "dominant": 0.17
+    }
+   }
+  },
+  {
+   "id": "medalla",
+   "title": "Medalla",
+   "desc": "Defend your medal in four rooms. Tap incoming threats as the board starts to wobble.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@nicoproducto",
+   "likes": 12,
+   "url": "https://productprepa.com/medalla",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "scenes",
+   "topic": "scenes",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-02",
+   "addedLabel": "2 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-02T13:43:08+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 2 Jan 2027",
+    "source": "https://productprepa.com/medalla",
+    "file": "thumbs/medalla.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-02T13:43:08+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 744,
+     "x": 0,
+     "y": 57,
+     "visible": true
+    },
+    "image": {
+     "mean": 64.01,
+     "std": 58.57,
+     "colors": 120,
+     "dominant": 0.181
+    }
+   }
+  },
+  {
+   "id": "tsuyatt",
+   "title": "ぷるぷる文字レース",
+   "desc": "Pick a character and watch it wobble through a 10-meter race.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@tsuyatsuyatt",
+   "likes": 12,
+   "url": "https://tsuyatt.com/games/moji-race/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "driving",
+   "topic": "driving",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-02",
+   "addedLabel": "2 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-02T13:42:56+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 2 Jan 2027",
+    "source": "https://tsuyatt.com/games/moji-race/",
+    "file": "thumbs/tsuyatt.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-02T13:42:56+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 798,
+     "h": 657,
+     "x": 241,
+     "y": 163,
+     "visible": true
+    },
+    "image": {
+     "mean": 224.63,
+     "std": 35.19,
+     "colors": 76,
+     "dominant": 0.656
+    }
+   }
+  },
+  {
+   "id": "lee-shore",
+   "title": "Lee Shore",
+   "desc": "Play pinball under rain-streaked glass. Hit targets in quick succession to stir up a storm.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@AsumaCodes",
+   "likes": 13,
+   "url": "https://pinball.asumacodes.xyz/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "scenes",
+   "stylised": true,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-02",
+   "addedLabel": "2 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-02T13:42:34+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 2 Jan 2027",
+    "source": "https://pinball.asumacodes.xyz/",
+    "file": "thumbs/lee-shore.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-02T13:42:34+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 37.21,
+     "std": 33.18,
+     "colors": 78,
+     "dominant": 0.395
+    }
+   }
+  },
+  {
+   "id": "pixel-town",
+   "title": "Pixel Town",
+   "desc": "Manage a pixel art town, listen to its ambient sounds and try the minigames along the way.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@diegoarias941",
+   "likes": 13,
+   "url": "https://pixel-town-demo.diego-arias94.chatgpt.site/",
+   "status": "200",
+   "needsBrowserHeaders": true,
+   "auth": null,
+   "chapter": "stylised",
+   "topic": "cities",
+   "stylised": true,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-02",
+   "addedLabel": "2 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-02T13:42:18+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 2 Jan 2027",
+    "source": "https://pixel-town-demo.diego-arias94.chatgpt.site/",
+    "file": "thumbs/pixel-town.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-02T13:42:18+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 61.44,
+     "std": 52.54,
+     "colors": 24,
+     "dominant": 0.881
+    }
+   }
+  },
+  {
+   "id": "fogline",
+   "title": "Fogline",
+   "desc": "Race seven rivals over a single lap through the streets of San Francisco at sunset after the rain.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@AsumaCodes",
+   "likes": 24,
+   "url": "https://fogline.asumacodes.xyz/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "driving",
+   "topic": "driving",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-02",
+   "addedLabel": "2 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-02T13:39:31+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 2 Jan 2027",
+    "source": "https://fogline.asumacodes.xyz/",
+    "file": "thumbs/fogline.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-02T13:39:31+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 16.21,
+     "std": 18.81,
+     "colors": 27,
+     "dominant": 0.959
+    }
+   }
+  },
+  {
+   "id": "highwire",
+   "title": "Highwire",
+   "desc": "Ride a swing 1,600 feet above Central Park and look down on Manhattan.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@ektelligence",
+   "likes": 24,
+   "url": "https://highwire-1600.vercel.app/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "cities",
+   "topic": "cities",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-02",
+   "addedLabel": "2 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-02T13:39:23+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 2 Jan 2027",
+    "source": "https://highwire-1600.vercel.app/",
+    "file": "thumbs/highwire.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-02T13:39:23+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 104.53,
+     "std": 71.55,
+     "colors": 58,
+     "dominant": 0.156
+    }
+   }
+  },
+  {
+   "id": "vegas-strip-run",
+   "title": "Vegas Strip Run",
+   "desc": "Choose a sports car and race the clock under the neon lights of the Las Vegas Strip.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@ddavis",
+   "likes": 61,
+   "url": "https://vegasstriprun.com/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "driving",
+   "topic": "driving",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-02",
+   "addedLabel": "2 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-02T13:37:57+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 2 Jan 2027",
+    "source": "https://vegasstriprun.com/",
+    "file": "thumbs/vegas-strip-run.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-02T13:37:57+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 57.56,
+     "std": 49.36,
+     "colors": 116,
+     "dominant": 0.328
+    }
+   }
+  },
+  {
+   "id": "redwood-racer",
+   "title": "Redwood Racer",
+   "desc": "Race through a trackless redwood forest. Skim past trunks to charge your boost, but one collision ends the run.",
+   "model": "Claude Opus 5.6",
+   "modelFamily": "Claude Opus 5.6",
+   "models": [
+    "Claude Opus 5.6"
+   ],
+   "creator": "@EpicVogel",
+   "likes": 276,
+   "url": "https://redwood.incodicelux.com/",
+   "status": "200",
+   "needsBrowserHeaders": false,
+   "auth": null,
+   "chapter": "driving",
+   "topic": "driving",
+   "stylised": false,
+   "source": "Auto-added from awesome-opus-5.6",
+   "autoAdded": true,
+   "addedOn": "2027-01-02",
+   "addedLabel": "2 Jan 2027",
+   "discoveredVia": "awesome-opus",
+   "sourceListing": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+   "modelEvidence": "awesome-opus-5.6 list ('Things people built with Claude Opus 5.6')",
+   "sourceAdded": null,
+   "verifiedAt": "2027-01-02T13:36:20+00:00",
+   "preview": {
+    "kind": "capture",
+    "label": "Live screenshot captured 2 Jan 2027",
+    "source": "https://redwood.incodicelux.com/",
+    "file": "thumbs/redwood-racer.webp"
+   },
+   "verification": {
+    "checkedAt": "2027-01-02T13:36:20+00:00",
+    "status": 200,
+    "canvas": {
+     "w": 1280,
+     "h": 800,
+     "x": 0,
+     "y": 0,
+     "visible": true
+    },
+    "image": {
+     "mean": 74.48,
+     "std": 54.82,
+     "colors": 53,
+     "dominant": 0.283
+    }
    }
   },
   {
